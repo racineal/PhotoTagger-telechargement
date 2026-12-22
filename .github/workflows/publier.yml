@@ -1,0 +1,28 @@
+# Publie le programme : rassemble les morceaux déposés dans la branche « fichiers », vérifie l'empreinte, puis crée la page de téléchargement.
+# Se lance seulement à la main : onglet Actions > « Publier la version » > Run workflow.
+name: Publier la version
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publication
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fichiers
+      - name: Rassembler, vérifier et publier
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cat PhotoTagger.zip.part-* > PhotoTagger.zip
+          sha256sum -c PhotoTagger.zip.sha256
+          python3 -c "import zipfile,sys; sys.exit(zipfile.ZipFile('PhotoTagger.zip').testzip() is not None)"
+          V=$(cat version.txt)
+          gh release delete "v$V" --yes --cleanup-tag --repo "$GITHUB_REPOSITORY" 2>/dev/null || true
+          gh release create "v$V" PhotoTagger.zip "PhotoTagger - Guide de demarrage rapide.pdf" --repo "$GITHUB_REPOSITORY" --target main --latest --title "PhotoTagger $V" --notes-file notes.md
