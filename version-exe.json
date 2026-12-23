@@ -1,24 +1,21 @@
 {
- "version": "4.92.0",
+ "version": "4.93.0",
  "date": "23 décembre 2026",
  "notes": [
-  "🔗 Flèches entre photos : semblables en orange, ressemblantes en bleu, avec une proximité réglable, dans le livre et dans le diaporama ; un clic sur une flèche compare les photos côte à côte",
-  "📅 Séances des studios : date et heures en gras, chemin complet du dossier, nombre de photos ; recherche par dossier et réglette pour la taille des vignettes",
-  "🖼 La bulle de neuf photos s'ouvre contre la séance, la collection ou le dossier survolé",
-  "🎵 Fondus de musique : les points restent sur la courbe pendant qu'on les déplace ; deux musiques s'enchaînent sans trou au milieu, et la vidéo suit exactement la courbe affichée",
-  "💾 Sauvegarde des données : barre d'avancement en haut de l'écran, avec le temps restant, et arrêt possible",
-  "🔎 Recherche de mise à jour : symbole animé jusqu'au vrai résultat, puis verdict clair",
-  "⬇ Mises à jour plus légères : seuls les fichiers qui ont changé sont téléchargés, à partir de la prochaine version",
-  "🪟 PhotoTagger s'ouvre toujours dans sa propre fenêtre, même depuis un lecteur réseau ou cloud ; un bouton l'installe sur le PC",
-  "📖 Plus de fausse alerte « Fichier modifié ailleurs » quand un dossier cloud change la date d'un livre ou d'un diaporama",
-  "🏠 Adresses des photos : l'arrêt est pris en compte aussitôt, même quand des milliers de photos partagent le même lieu",
-  "⚡ Mesure du processeur et de la carte graphique plus longue et plus régulière",
-  "🖥 Le nom du PC s'affiche à côté de la version ; Chrome n'est plus regroupé sous l'icône de PhotoTagger",
-  "🌱 Les données d'avant la 4.90.0 ne sont plus reprises : PhotoTagger propose de repartir de zéro"
+  "📖 Une seule lecture par photo : PhotoTagger garde un aperçu de travail sur ce PC ; vignette, doublons, netteté, visages, couleurs et mots-clés par l'IA partent tous de lui, sans rouvrir la photo d'un dossier cloud ou réseau",
+  "✍ Une seule écriture par photo : mots-clés, étoiles, couleur, position et adresse sont réunis, puis écrits en une fois quand tout est prêt ; le résultat est visible et trouvable tout de suite",
+  "⚙ Deux nouveaux réglages : place réservée aux aperçus de travail, et moment de l'écriture (réunies, à ma demande, immédiates)",
+  "↻ Livre et diaporama : bouton « Refaire les propositions » à côté de « Votre idée », qui s'allume quand l'idée ou la place du texte a changé",
+  "💡 Livre : les textes proposés parlent des photos de la page où se trouve le texte, les plus proches d'abord ; une personne nommée est le modèle, pas le photographe",
+  "🖱 Livre : sélection de plusieurs photos avec un cadre dessiné à la souris, éléments touchés ou entièrement entourés au choix",
+  "🟧 Livre : cadres de sélection plus épais, et poignées pour agrandir ou réduire tout un ensemble en gardant ses proportions",
+  "📐 Livre : aligner, répartir et égaliser les éléments choisis, dans une petite barre, au clic droit, dans le menu Page et dans le volet Photo",
+  "🔴 Livre : interrupteur « Voir les alignements » sous la double page ; traits rouges entre les bords alignés, pointillés orange avec l'écart quand ils le sont presque",
+  "📏 Livre : 100 % affiche la page à sa taille imprimée, d'après les points par pouce de chaque écran ; choix entre 100 % et Ajuster, aussi dans le feuilletage en plein écran ; vérification avec une carte bancaire"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.92.0/PhotoTagger.zip",
- "sha256": "11d228c2926419cb4f0b1c862e3ba406d46faf5dcff2bc76cd121db93d7f56fc",
- "size": 210512617,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.93.0/PhotoTagger.zip",
+ "sha256": "d98ef3f95c0912d52f488f293eebdd949b1047b56fd1062593a04d07d9ac5921",
+ "size": 211928534,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -41,7 +38,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.92.0.json.gz",
-  "sha256": "1c338dbc8a874df6881186ce4beffcf94ab674c90901cf38e6d28efaacd058e2"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.93.0.json.gz",
+  "sha256": "dbc54aa7110007b1197beeec84cee7aaed8119b10c7de13f83561f2a3ce7f2bb"
  }
 }
