@@ -1,21 +1,25 @@
 {
- "version": "4.93.0",
+ "version": "4.94.0",
  "date": "23 décembre 2026",
  "notes": [
-  "📖 Une seule lecture par photo : PhotoTagger garde un aperçu de travail sur ce PC ; vignette, doublons, netteté, visages, couleurs et mots-clés par l'IA partent tous de lui, sans rouvrir la photo d'un dossier cloud ou réseau",
-  "✍ Une seule écriture par photo : mots-clés, étoiles, couleur, position et adresse sont réunis, puis écrits en une fois quand tout est prêt ; le résultat est visible et trouvable tout de suite",
-  "⚙ Deux nouveaux réglages : place réservée aux aperçus de travail, et moment de l'écriture (réunies, à ma demande, immédiates)",
-  "↻ Livre et diaporama : bouton « Refaire les propositions » à côté de « Votre idée », qui s'allume quand l'idée ou la place du texte a changé",
-  "💡 Livre : les textes proposés parlent des photos de la page où se trouve le texte, les plus proches d'abord ; une personne nommée est le modèle, pas le photographe",
-  "🖱 Livre : sélection de plusieurs photos avec un cadre dessiné à la souris, éléments touchés ou entièrement entourés au choix",
-  "🟧 Livre : cadres de sélection plus épais, et poignées pour agrandir ou réduire tout un ensemble en gardant ses proportions",
-  "📐 Livre : aligner, répartir et égaliser les éléments choisis, dans une petite barre, au clic droit, dans le menu Page et dans le volet Photo",
-  "🔴 Livre : interrupteur « Voir les alignements » sous la double page ; traits rouges entre les bords alignés, pointillés orange avec l'écart quand ils le sont presque",
-  "📏 Livre : 100 % affiche la page à sa taille imprimée, d'après les points par pouce de chaque écran ; choix entre 100 % et Ajuster, aussi dans le feuilletage en plein écran ; vérification avec une carte bancaire"
+  "⏸ Tout mettre en pause, depuis la barre des opérations : lecture, IA, visages, écritures et vidéo attendent, puis reprennent au même endroit ; la pause dure même si PhotoTagger est fermé",
+  "▶ Une seule passe : un seul bouton « Tout compléter » lit chaque photo une fois, calcule tout ce qui manque et écrit une fois ; « Chercher les nouveautés » repère d'abord les photos nouvelles ou changées",
+  "✍ Écritures dans les photos : un vrai total du début à la fin, la nature de ce qui est écrit, un compte rendu et un historique",
+  "🗂 Planche contact, nouveau module : grille, rangées ou colonnes, même photo partout pour les photos d'identité, légendes automatiques, textes libres, JPEG ou TIFF 8 et 16 bits, cinq profils de couleurs",
+  "🎬 Diaporama : chaque vignette est faite de couches, photos et titres, dans l'ordre voulu ; chaque photo a son flou, son opacité, son filtre, sa taille et son mouvement ; « Fond flou » en un clic ; « Vider le contenu »",
+  "▦ Diaporama : trieuse de diapositives (F6), trois qualités de lecture, photos chargées en avance, y compris en plein écran",
+  "📈 Diaporama : courbe de volume avec points clés, tangentes et cinq formes de passage, grand éditeur ; Suppr retire un son",
+  "🎧 Mes musiques : tempo, énergie et ambiance mesurés sur le PC, recherche, tri, corrections et morceaux proches",
+  "📋 Ctrl + C, Ctrl + X et Ctrl + V dans le diaporama, le livre photo et la planche contact, et de l'un à l'autre",
+  "↝ Flèches entre photos : une couleur par groupe ; tirets pour les identiques, pointillé pour la même image dans une autre résolution, trait plein pour les ressemblantes",
+  "🖼 Une vignette noire est refaite dès que PhotoTagger ouvre la photo",
+  "Corrigé : Ctrl + Z dans un module annulait aussi des notes données dans la fenêtre principale",
+  "Corrigé : une écriture interrompue laissait un fichier provisoire qui empêchait ensuite de modifier la photo ; il est effacé et l'écriture recommence",
+  "Corrigé : le total de photos à analyser par l'IA pendant l'indexation était trop petit"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.93.0/PhotoTagger.zip",
- "sha256": "d98ef3f95c0912d52f488f293eebdd949b1047b56fd1062593a04d07d9ac5921",
- "size": 211928534,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.94.0/PhotoTagger.zip",
+ "sha256": "4eade6c62df6de60ec38586a532902ae08af61a6f04f18c07b35fffda33cb218",
+ "size": 215985653,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -38,7 +42,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.93.0.json.gz",
-  "sha256": "dbc54aa7110007b1197beeec84cee7aaed8119b10c7de13f83561f2a3ce7f2bb"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.94.0.json.gz",
+  "sha256": "c951c03fba1d875b14441ab11d352cdb764dc9cbec5e0874de4fd1b6e4442d6f"
  }
 }
