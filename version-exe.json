@@ -1,0 +1,36 @@
+{
+ "version": "4.89.1",
+ "date": "23 décembre 2026",
+ "notes": [
+  "🧹 Édition Python : l'ancien lanceur PhotoTagger.exe, aux bibliothèques figées, est retiré tout seul au démarrage quand un Python en état de marche est installé",
+  "🖱 Les raccourcis et l'icône épinglée suivent automatiquement ; vos données ne sont pas touchées",
+  "🏢 Sans Python sur le PC, rien ne change ; sur un réseau d'entreprise, préférez l'édition compilée",
+  "📖 Studio Livre photo entièrement repris : création selon vos critères classés, dont « toujours une photo par page », 18 ambiances et 19 couvertures",
+  "🖼 Masques, effets, ombres, glows, textes décorés, fonds tirés des photos, cartes de voyage et QR codes",
+  "📍 Géolocalisation par une adresse, un point sur la carte ou vos trajets ; tagage, note et position pendant l'indexation"
+ ],
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.89.1/PhotoTagger.zip",
+ "sha256": "3612e498abce6a5235d2ba251ae318c268a804cea5dec64b078e381fde3f3765",
+ "size": 198639935,
+ "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
+ "models": [
+  {
+   "url": "https://drive.google.com/file/d/1wR4DLlZF7xT6m5qEjMpSrcfua8uzudNt/view?usp=sharing",
+   "size": 351685917,
+   "files": [
+    "vision.onnx"
+   ]
+  },
+  {
+   "url": "https://drive.google.com/file/d/1-TT6IyMdGi9ktTULkiOvGDFDLLubbKk6/view?usp=sharing",
+   "size": 177842604,
+   "files": [
+    "texte.onnx",
+    "tokenizer.json",
+    "dense.safetensors",
+    "face_detection_yunet_2023mar.onnx",
+    "face_recognition_sface_2021dec.onnx"
+   ]
+  }
+ ]
+}
