@@ -1,17 +1,24 @@
 {
- "version": "4.96.1",
+ "version": "4.96.2",
  "date": "24 décembre 2026",
  "notes": [
-  "☁ Dossier cloud à bout de quota : PhotoTagger reconnaît le refus, l'écrit clairement en haut de l'écran avec l'heure du prochain essai, garde tout en attente et reprend seul. Il n'affiche plus « Format error » pour des fichiers en bon état",
-  "🩹 Réparation automatique : les photos lues pendant un refus avaient pu recevoir une fiche vide, sans date ni dimensions. Elles sont repérées au démarrage et redeviennent « à indexer ». Cela ne peut plus se produire",
-  "✍ Les écritures abandonnées après plusieurs échecs sont de nouveau essayées à chaque démarrage, et les messages d'erreur sont en français courant",
-  "💡 Un bouton enfoncé s'allume de la même façon partout, Explorer compris, avec une écriture plus fine et plus nette ; les boutons qui lancent une action gardent leur propre aspect",
-  "🔧 Corrigé : les titres du bandeau étaient rognés en haut",
-  "🔧 Corrigé : dans le diaporama, les flèches entre photos passaient par-dessus les réglages de la colonne ; elles se cachent maintenant dessous"
+  "🔎 Corrigé : la recherche par le sens ne fonctionnait plus depuis la 4.96.0 (« object has no attribute enable_truncation »). Les versions des composants sont maintenant figées, et cette recherche est essayée avant chaque publication",
+  "📨 Signaler un bug : un vrai bouton « Envoyer au support ». Le message, les journaux et vos captures (Ctrl + V) partent directement, sans messagerie ; vous pouvez lire tout ce qui part, et les clés et adresses sont masquées",
+  "💬 Recherche en langage courant : « Je recherche une photo dans laquelle on ressent beaucoup de solitude » cherche bien « beaucoup de solitude » ; la formule de demande n'est plus cherchée dans les images",
+  "📌 Barre des tâches : une seule icône. La fenêtre prend l'identité de l'icône épinglée, et son icône est nette sur les écrans 4K",
+  "↝ Flèches entre photos : elles suivent les photos quand on change la taille des vignettes. Vers une photo éloignée, un petit repère (« ↓ 5 » : 5 lignes plus bas) remplace la grande flèche",
+  "🟩 Mosaïque des jours : chaque mois forme un bloc à part, arrêté à son dernier jour, et l'année tient sur une seule ligne, dans l'Explorer comme dans le diaporama, le livre photo et la planche contact. Dans ces trois modules, « ▦ Éclater les mois » les range sur plusieurs lignes",
+  "🎵 Inspiration musicale : seuls les titres vérifiés s'affichent, et l'IA en cherche d'autres s'il en manque. YouTube s'ouvre dans une fenêtre d'écoute toujours réutilisée (ou dans votre navigateur, au choix), et l'adresse de la vidéo choisie s'affiche avec un bouton Copier",
+  "🏠 Nouveau bouton « Compléter sans ouvrir les photos », à côté de « Tout compléter » : il avance doublons, netteté, recherche par le sens, positions, visages et texte avec ce qui est déjà sur ce PC. Utile quand le dossier cloud refuse l'accès ou que le disque est débranché",
+  "🎯 « Garde-m'en 40 » devient « Présélection automatique ». Les six outils d'aide au choix expliquent leur utilité à l'ouverture, et calculent beaucoup plus vite : quelques secondes sur 225 000 photos",
+  "⏹ Quitter un outil d'aide au choix arrête aussitôt son calcul, qui continuait en arrière-plan et ralentissait tout le logiciel. Cohérence et Coach répondent toujours, même sur une grande photothèque",
+  "🎬 Diaporama, Livre photo, Planche contact : si l'ouverture tarde ou échoue, un message en donne la raison",
+  "⠿ Volets : ils se déplacent de nouveau partout, et leur ordre est retenu d'un lancement à l'autre",
+  "▦ Modes d'affichage : un clic sur la liste ouvre le panneau complet ; le bouton ☰, en double, disparaît"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.96.1/PhotoTagger.zip",
- "sha256": "a4577bc99c1b1a534f6fa2086d5e8e2cceeda43fb6fa17343ecad0cf0bc3e17a",
- "size": 222506089,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.96.2/PhotoTagger.zip",
+ "sha256": "8c83ae17610598fb5289c1e0e400298fe035048c462f52c161e2838adb3db13d",
+ "size": 224229175,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -34,7 +41,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.96.1.json.gz",
-  "sha256": "d21eaba864d78db1a3f8b57dd96be49b5f61e540ed54aa233eb778238ff47737"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.96.2.json.gz",
+  "sha256": "a2ebc6baef20f18cb58a8efecf01b2ec194c5866cdb874cde77722cfc66309fd"
  }
 }
