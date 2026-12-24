@@ -1,32 +1,27 @@
 {
- "version": "4.95.0",
+ "version": "4.96.0",
  "date": "24 décembre 2026",
  "notes": [
-  "🎯 Analyses de photo refaites sur un même repérage du sujet, fait sur le PC : visages, silhouettes, mains, jambes, puis zones qui tranchent ; chaque résultat dit son niveau de confiance",
-  "🧲 Attraction et bords : un verdict clair (le sujet domine, est concurrencé ou est dominé), les distractions situées et décrites, les coupes du corps mesurées sans IA en ligne, et un recadrage proposé seulement s'il fait vraiment mieux",
-  "🔍 Netteté et bruit mesurés sur la photo à 100 % : visage par visage, mise au point manquée, sens d'un bougé ; peau analysée seulement sur les personnes",
-  "👁 Parcours du regard plus juste : visages, mains, silhouette, jambe levée, gestes ; plus d'arrêt sur une zone vide",
-  "🎥 Eye tracking a son propre onglet, avec le parcours prévu et le parcours observé côte à côte",
-  "🌙 L'IA connaît l'heure, la hauteur du soleil, le lieu et les réglages avant de parler de lumière ; ses contradictions (« lumière naturelle » en pleine nuit) sont corrigées et signalées",
-  "📷 Photo agrandie : l'onglet Prise de vue passe en premier ; 🔮 Ressemblantes ouvre un panneau sans quitter la photo",
-  "📊 Explorer : frise à la molette avec tous les mois lisibles, années de la mosaïque repliables, curseur de zoom des séances, noms des visages classés par ressemblance",
-  "🎞 Rafales à partir de 0,05 seconde d'écart ; les versions d'une même photo (couleur et noir et blanc) ne sont plus prises pour une rafale",
-  "🎵 Recherche d'inspiration musicale : décrivez une ambiance, l'IA propose des titres, PhotoTagger vérifie qu'ils existent, les ouvre sur YouTube et reconnaît le fichier dès qu'il arrive dans votre dossier",
-  "🎬 Diaporama : fondus en vrais points clés avec tangentes, aimantation des photos et des titres, rotation autour d'un point au choix, recadrage direct dans le cadre, retour à la photo d'origine",
-  "🎨 770 dessins vectoriels par thèmes et par saisons, avec recherche, dans le livre photo et le diaporama",
-  "🗺 Cartes du livre : plan détaillé en sept styles, vue satellite, votre propre image de carte, trajets courbes et un moyen de transport par étape",
-  "📖 Livre photo : ambiances sobres et rangées par thème, éditeur choisi en premier, plein écran, compositions sans fin, contrôle des pages vides",
-  "🗂 Planche contact : grille entre les photos, à plat ou en relief, et une barre de menus comme dans les autres modules",
-  "▾ Ctrl + clic sur un chevron plie ou déplie tout le groupe, partout ; 🔲 taille des cadres de sélection au choix",
-  "Corrigé : le message « PhotoTagger s'est arrêté » apparaissait alors que le programme était seulement occupé",
-  "Corrigé : la bulle d'aide de « Tout compléter » clignotait pendant une opération",
-  "Corrigé : le fond « Noir » d'une vignette n'était pas vraiment noir, et les fonds en dégradé du livre avaient un grain",
-  "Corrigé : le bouton « Autre composition » du livre ne faisait rien ; le bouton de la trieuse reste allumé et ramène au livre",
-  "Corrigé : les flèches des titres étaient inversées ; cliquer un titre ne change plus d'onglet"
+  "⚡ Plus rapide sur les très grandes photothèques : séances, dossiers et compteurs sont préparés d'avance, les rafales ne sont calculées qu'une fois, et la carte rend toute sa mémoire quand on la quitte",
+  "🗜 Index compact : le bouton « Compacter l'index » l'allège en général de plus d'un tiers, en laissant de côté les données techniques que PhotoTagger n'utilise pas",
+  "☁ Dossier cloud ménagé : chaque accès est compté et affiché, les vérifications inutiles ont disparu, et vous pouvez fixer un rythme et un plafond par jour ; si le service refuse, PhotoTagger se repose au lieu d'insister",
+  "🛡 Santé des données : contrôle automatique chaque semaine, et marche à suivre si un fichier est abîmé",
+  "💲 Consommation de Claude : chaque appel est compté, avec le coût par jour, par usage et par photo ; budget mensuel, essai chiffré sur des photos prises au hasard, comparaison avec votre facture. Les tarifs sont à jour : l'estimation était dix fois trop élevée avec Haiku",
+  "🎯 « Garde-m'en 40 » : PhotoTagger propose un choix équilibré entre les moments d'une séance, et explique chaque photo retenue",
+  "⚡ Tri rapide refait : les visages en gros plan, avec leur netteté et les yeux ouverts ou fermés ; les mêmes touches partout, sans Maj sur un clavier français ; retour en arrière et reprise au même endroit. Dans la photo agrandie, 1 à 5 donnent maintenant des étoiles : l'affichage à 100 % passe sur la touche Z",
+  "⌨ Ctrl + K : tapez quelques lettres (« planche », « exporter »…) et lancez n'importe quelle commande ; au démarrage, « Reprendre » rouvre votre dernier travail",
+  "🎨 Cohérence d'une série : les photos trop claires, trop jaunes ou cadrées autrement que leurs voisines sont repérées",
+  "🎓 Coach personnel : ce que vos photos retenues ont en commun, et les défauts qui reviennent",
+  "🔤 Texte dans les photos : panneaux, affiches et dossards sont lus sur ce PC et rejoignent la recherche",
+  "👥 Une galerie par personne, à partir des noms que vous avez donnés, avec le rappel de l'accord à obtenir",
+  "🖥 Le bandeau du haut reste affiché dans le diaporama, le livre photo et la planche contact : on passe de l'un à l'autre d'un clic, le module ouvert est bien allumé, et PhotoTagger prévient si un travail n'est pas enregistré",
+  "🔲 Cadre facultatif autour de la page ou de la vignette dans la grande image, et couleur du pourtour au choix",
+  "💎 Diaporama en qualité maximale : la photo d'origine, un point calculé pour chaque pixel de l'écran, pendant la lecture comme à l'arrêt",
+  "🔧 Corrigé : un fichier occupé un instant n'arrête plus l'IA, les aperçus de travail ne sont plus perdus, et une panne de la mise à jour ne peut plus empêcher les suivantes"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.95.0/PhotoTagger.zip",
- "sha256": "d77e86e8a27ccc83aa171c3df197ddde88a4cc3c2304d20e5ccdf13571aaf8fb",
- "size": 230531574,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.96.0/PhotoTagger.zip",
+ "sha256": "4c1d3c4ee2e7121b8297b934c662f4d54723063c1c8a69ac39a6e3e577e043d6",
+ "size": 222554714,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -49,7 +44,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.95.0.json.gz",
-  "sha256": "e4898e2d72edb4db594ec6fcbc2901909a501ec8c80dc3f73d13a3d0a69f8f73"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.96.0.json.gz",
+  "sha256": "eff1fda7481d3f1678a0420106cc366bdf0ca2c82ca0456ec20e2466bfca1c30"
  }
 }
