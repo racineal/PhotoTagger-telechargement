@@ -1,17 +1,17 @@
 {
- "version": "4.96.6",
+ "version": "4.96.7",
  "date": "24 décembre 2026",
  "notes": [
-  "🛟 Corrigé : le bouton « retour » de la souris ou du clavier quittait la page de PhotoTagger, et la fenêtre devenait blanche. Il ferme maintenant la photo agrandie, ou revient à la vue précédente",
-  "☁ Photo refusée par le dossier cloud (limite du jour atteinte, disque débranché) : sa vignette s'affiche, avec un message clair et un bouton « Réessayer ». Fini l'image barrée",
-  "⏳ Corrigé : plusieurs photos laissées sans réponse par le dossier cloud pouvaient figer toute l'interface. PhotoTagger n'en attend plus qu'une à la fois, abandonne celles que vous avez quittées, et n'attend jamais plus de 20 secondes. Une photo arrivée en retard est gardée pour la fois suivante",
-  "🔁 Si l'affichage tombe malgré tout, PhotoTagger revient tout seul, et la croix de la fenêtre ferme toujours le logiciel. La cause est notée dans le journal, joint aux signalements",
-  "🔎 Zoom à 100 % sur une photo inaccessible : un message le dit, au lieu d'attendre sans fin",
-  "🎵 Diaporama, Mes fichiers : un morceau glissé dans votre dossier de musiques apparaît tout seul, en haut de la liste, avec l'étiquette « nouveau ». Bouton « Relire le dossier » pour ne pas attendre, et « Ouvrir » pour afficher le dossier"
+  "👯 Tableau de bord : une nouvelle case compte vos doublons, une unité par copie en trop, et la place à libérer",
+  "🖼 Nouvel écran Doublons : chaque image, tous les dossiers où elle se trouve, et l'exemplaire gardé. Les photos sont réunies par dossiers concernés, pour décider d'un coup",
+  "★ L'exemplaire à garder : conseillé par PhotoTagger, choisi par dossier, ou photo par photo",
+  "🔎 Un doublon est la même image, au pixel près, même si ses mots-clés ou sa position diffèrent",
+  "🛡 Effacement protégé : rien n'est coché d'avance, nombre à retaper, compte à rebours, images comparées juste avant, copies envoyées dans la corbeille. Mots-clés, note et collections passent à la photo gardée",
+  "🤝 Une sauvegarde volontaire ? « Copies voulues » : ces doublons ne sont plus comptés"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.96.6/PhotoTagger.zip",
- "sha256": "4c59b70d5efdf0b140ce24b1870cc6a409925db85c31142c402089011d5fad62",
- "size": 233978348,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.96.7/PhotoTagger.zip",
+ "sha256": "586675e74b9a78d146785e9aef186501bfc46dc9ed9ee9cee89fc34d58a70a21",
+ "size": 234485440,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -34,7 +34,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.96.6.json.gz",
-  "sha256": "0ad1865f96e53e0431deeef8d25c15c5ee9201f5527186f5fbc43cd224063d80"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.96.7.json.gz",
+  "sha256": "11fe7547ecbf2c711967c842ae3397ec1189c36b01097eea2dacad7a9a888054"
  }
 }
