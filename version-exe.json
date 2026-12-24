@@ -1,27 +1,17 @@
 {
- "version": "4.96.0",
+ "version": "4.96.1",
  "date": "24 décembre 2026",
  "notes": [
-  "⚡ Plus rapide sur les très grandes photothèques : séances, dossiers et compteurs sont préparés d'avance, les rafales ne sont calculées qu'une fois, et la carte rend toute sa mémoire quand on la quitte",
-  "🗜 Index compact : le bouton « Compacter l'index » l'allège en général de plus d'un tiers, en laissant de côté les données techniques que PhotoTagger n'utilise pas",
-  "☁ Dossier cloud ménagé : chaque accès est compté et affiché, les vérifications inutiles ont disparu, et vous pouvez fixer un rythme et un plafond par jour ; si le service refuse, PhotoTagger se repose au lieu d'insister",
-  "🛡 Santé des données : contrôle automatique chaque semaine, et marche à suivre si un fichier est abîmé",
-  "💲 Consommation de Claude : chaque appel est compté, avec le coût par jour, par usage et par photo ; budget mensuel, essai chiffré sur des photos prises au hasard, comparaison avec votre facture. Les tarifs sont à jour : l'estimation était dix fois trop élevée avec Haiku",
-  "🎯 « Garde-m'en 40 » : PhotoTagger propose un choix équilibré entre les moments d'une séance, et explique chaque photo retenue",
-  "⚡ Tri rapide refait : les visages en gros plan, avec leur netteté et les yeux ouverts ou fermés ; les mêmes touches partout, sans Maj sur un clavier français ; retour en arrière et reprise au même endroit. Dans la photo agrandie, 1 à 5 donnent maintenant des étoiles : l'affichage à 100 % passe sur la touche Z",
-  "⌨ Ctrl + K : tapez quelques lettres (« planche », « exporter »…) et lancez n'importe quelle commande ; au démarrage, « Reprendre » rouvre votre dernier travail",
-  "🎨 Cohérence d'une série : les photos trop claires, trop jaunes ou cadrées autrement que leurs voisines sont repérées",
-  "🎓 Coach personnel : ce que vos photos retenues ont en commun, et les défauts qui reviennent",
-  "🔤 Texte dans les photos : panneaux, affiches et dossards sont lus sur ce PC et rejoignent la recherche",
-  "👥 Une galerie par personne, à partir des noms que vous avez donnés, avec le rappel de l'accord à obtenir",
-  "🖥 Le bandeau du haut reste affiché dans le diaporama, le livre photo et la planche contact : on passe de l'un à l'autre d'un clic, le module ouvert est bien allumé, et PhotoTagger prévient si un travail n'est pas enregistré",
-  "🔲 Cadre facultatif autour de la page ou de la vignette dans la grande image, et couleur du pourtour au choix",
-  "💎 Diaporama en qualité maximale : la photo d'origine, un point calculé pour chaque pixel de l'écran, pendant la lecture comme à l'arrêt",
-  "🔧 Corrigé : un fichier occupé un instant n'arrête plus l'IA, les aperçus de travail ne sont plus perdus, et une panne de la mise à jour ne peut plus empêcher les suivantes"
+  "☁ Dossier cloud à bout de quota : PhotoTagger reconnaît le refus, l'écrit clairement en haut de l'écran avec l'heure du prochain essai, garde tout en attente et reprend seul. Il n'affiche plus « Format error » pour des fichiers en bon état",
+  "🩹 Réparation automatique : les photos lues pendant un refus avaient pu recevoir une fiche vide, sans date ni dimensions. Elles sont repérées au démarrage et redeviennent « à indexer ». Cela ne peut plus se produire",
+  "✍ Les écritures abandonnées après plusieurs échecs sont de nouveau essayées à chaque démarrage, et les messages d'erreur sont en français courant",
+  "💡 Un bouton enfoncé s'allume de la même façon partout, Explorer compris, avec une écriture plus fine et plus nette ; les boutons qui lancent une action gardent leur propre aspect",
+  "🔧 Corrigé : les titres du bandeau étaient rognés en haut",
+  "🔧 Corrigé : dans le diaporama, les flèches entre photos passaient par-dessus les réglages de la colonne ; elles se cachent maintenant dessous"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.96.0/PhotoTagger.zip",
- "sha256": "4c1d3c4ee2e7121b8297b934c662f4d54723063c1c8a69ac39a6e3e577e043d6",
- "size": 222554714,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.96.1/PhotoTagger.zip",
+ "sha256": "a4577bc99c1b1a534f6fa2086d5e8e2cceeda43fb6fa17343ecad0cf0bc3e17a",
+ "size": 222506089,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -44,7 +34,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.96.0.json.gz",
-  "sha256": "eff1fda7481d3f1678a0420106cc366bdf0ca2c82ca0456ec20e2466bfca1c30"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.96.1.json.gz",
+  "sha256": "d21eaba864d78db1a3f8b57dd96be49b5f61e540ed54aa233eb778238ff47737"
  }
 }
