@@ -1,13 +1,15 @@
 {
- "version": "4.96.4",
+ "version": "4.96.5",
  "date": "24 décembre 2026",
  "notes": [
-  "🟩 Mosaïque des jours : chaque mois se lit maintenant comme un calendrier habituel. Lundi à gauche, dimanche à droite, une ligne par semaine. Les douze mois restent côte à côte sur une seule ligne. C'est vrai partout : Explorer, diaporama, livre photo et planche contact",
-  "🌈 Mosaïque des jours : une palette bien plus large. Une petite journée est sourde, une grosse journée est éclatante et rayonne ; entre les deux, la couleur change en continu, sans palier, pour distinguer deux journées proches"
+  "✕ Case de recherche : une croix efface d'un clic ce qui est écrit, pour taper ou dicter une nouvelle recherche. Elle remplace le ✓ de correction, peu utile à cet endroit, dans les cases où l'on cherche ou filtre. Ctrl + Z fait revenir le texte",
+  "🎚 Curseur « Exigence » : il est de nouveau toujours visible en mode Automatique. Il disparaissait quand vos mots existaient dans vos mots-clés, par exemple « la joie ». Tout à gauche : les photos qui portent exactement ces mots-clés. Vers la droite : une recherche par le sens, de plus en plus large. Votre choix est retenu",
+  "🎤 Dicter une recherche ne lance plus de correction d'orthographe par l'IA : le texte dicté est cherché tel quel",
+  "✍ Recherche par le sens : les accents de votre phrase sont gardés (« bientôt la naissance d'un bébé », et non « bientot… bebe »), et les mots avec œ, comme « cœur », sont bien reconnus"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.96.4/PhotoTagger.zip",
- "sha256": "855635af190ca8aa927bf3793344c7f45c9dde3ff0d3b24e4f104bacd4f311eb",
- "size": 233740095,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.96.5/PhotoTagger.zip",
+ "sha256": "302a58f7216b927efd087de064c93b2eef52dabc511205f9f47dc6d9a80f793f",
+ "size": 233770382,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -30,7 +32,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.96.4.json.gz",
-  "sha256": "c2cc626e52d2f3ff4e25c3cf7e6d1dd9e6994686a2c1a56236393b6f784bc6a6"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.96.5.json.gz",
+  "sha256": "72d3158c191ea313d5d7271bad23ca979c195a10aaace9b96ccfd32392233051"
  }
 }
