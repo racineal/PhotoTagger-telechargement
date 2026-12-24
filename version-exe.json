@@ -1,15 +1,17 @@
 {
- "version": "4.96.5",
+ "version": "4.96.6",
  "date": "24 décembre 2026",
  "notes": [
-  "✕ Case de recherche : une croix efface d'un clic ce qui est écrit, pour taper ou dicter une nouvelle recherche. Elle remplace le ✓ de correction, peu utile à cet endroit, dans les cases où l'on cherche ou filtre. Ctrl + Z fait revenir le texte",
-  "🎚 Curseur « Exigence » : il est de nouveau toujours visible en mode Automatique. Il disparaissait quand vos mots existaient dans vos mots-clés, par exemple « la joie ». Tout à gauche : les photos qui portent exactement ces mots-clés. Vers la droite : une recherche par le sens, de plus en plus large. Votre choix est retenu",
-  "🎤 Dicter une recherche ne lance plus de correction d'orthographe par l'IA : le texte dicté est cherché tel quel",
-  "✍ Recherche par le sens : les accents de votre phrase sont gardés (« bientôt la naissance d'un bébé », et non « bientot… bebe »), et les mots avec œ, comme « cœur », sont bien reconnus"
+  "🛟 Corrigé : le bouton « retour » de la souris ou du clavier quittait la page de PhotoTagger, et la fenêtre devenait blanche. Il ferme maintenant la photo agrandie, ou revient à la vue précédente",
+  "☁ Photo refusée par le dossier cloud (limite du jour atteinte, disque débranché) : sa vignette s'affiche, avec un message clair et un bouton « Réessayer ». Fini l'image barrée",
+  "⏳ Corrigé : plusieurs photos laissées sans réponse par le dossier cloud pouvaient figer toute l'interface. PhotoTagger n'en attend plus qu'une à la fois, abandonne celles que vous avez quittées, et n'attend jamais plus de 20 secondes. Une photo arrivée en retard est gardée pour la fois suivante",
+  "🔁 Si l'affichage tombe malgré tout, PhotoTagger revient tout seul, et la croix de la fenêtre ferme toujours le logiciel. La cause est notée dans le journal, joint aux signalements",
+  "🔎 Zoom à 100 % sur une photo inaccessible : un message le dit, au lieu d'attendre sans fin",
+  "🎵 Diaporama, Mes fichiers : un morceau glissé dans votre dossier de musiques apparaît tout seul, en haut de la liste, avec l'étiquette « nouveau ». Bouton « Relire le dossier » pour ne pas attendre, et « Ouvrir » pour afficher le dossier"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.96.5/PhotoTagger.zip",
- "sha256": "302a58f7216b927efd087de064c93b2eef52dabc511205f9f47dc6d9a80f793f",
- "size": 233770382,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.96.6/PhotoTagger.zip",
+ "sha256": "4c59b70d5efdf0b140ce24b1870cc6a409925db85c31142c402089011d5fad62",
+ "size": 233978348,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -32,7 +34,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.96.5.json.gz",
-  "sha256": "72d3158c191ea313d5d7271bad23ca979c195a10aaace9b96ccfd32392233051"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.96.6.json.gz",
+  "sha256": "0ad1865f96e53e0431deeef8d25c15c5ee9201f5527186f5fbc43cd224063d80"
  }
 }
