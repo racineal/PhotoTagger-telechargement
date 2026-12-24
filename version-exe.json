@@ -1,24 +1,20 @@
 {
- "version": "4.96.2",
+ "version": "4.96.3",
  "date": "24 décembre 2026",
  "notes": [
-  "🔎 Corrigé : la recherche par le sens ne fonctionnait plus depuis la 4.96.0 (« object has no attribute enable_truncation »). Les versions des composants sont maintenant figées, et cette recherche est essayée avant chaque publication",
-  "📨 Signaler un bug : un vrai bouton « Envoyer au support ». Le message, les journaux et vos captures (Ctrl + V) partent directement, sans messagerie ; vous pouvez lire tout ce qui part, et les clés et adresses sont masquées",
-  "💬 Recherche en langage courant : « Je recherche une photo dans laquelle on ressent beaucoup de solitude » cherche bien « beaucoup de solitude » ; la formule de demande n'est plus cherchée dans les images",
-  "📌 Barre des tâches : une seule icône. La fenêtre prend l'identité de l'icône épinglée, et son icône est nette sur les écrans 4K",
-  "↝ Flèches entre photos : elles suivent les photos quand on change la taille des vignettes. Vers une photo éloignée, un petit repère (« ↓ 5 » : 5 lignes plus bas) remplace la grande flèche",
-  "🟩 Mosaïque des jours : chaque mois forme un bloc à part, arrêté à son dernier jour, et l'année tient sur une seule ligne, dans l'Explorer comme dans le diaporama, le livre photo et la planche contact. Dans ces trois modules, « ▦ Éclater les mois » les range sur plusieurs lignes",
-  "🎵 Inspiration musicale : seuls les titres vérifiés s'affichent, et l'IA en cherche d'autres s'il en manque. YouTube s'ouvre dans une fenêtre d'écoute toujours réutilisée (ou dans votre navigateur, au choix), et l'adresse de la vidéo choisie s'affiche avec un bouton Copier",
-  "🏠 Nouveau bouton « Compléter sans ouvrir les photos », à côté de « Tout compléter » : il avance doublons, netteté, recherche par le sens, positions, visages et texte avec ce qui est déjà sur ce PC. Utile quand le dossier cloud refuse l'accès ou que le disque est débranché",
-  "🎯 « Garde-m'en 40 » devient « Présélection automatique ». Les six outils d'aide au choix expliquent leur utilité à l'ouverture, et calculent beaucoup plus vite : quelques secondes sur 225 000 photos",
-  "⏹ Quitter un outil d'aide au choix arrête aussitôt son calcul, qui continuait en arrière-plan et ralentissait tout le logiciel. Cohérence et Coach répondent toujours, même sur une grande photothèque",
-  "🎬 Diaporama, Livre photo, Planche contact : si l'ouverture tarde ou échoue, un message en donne la raison",
-  "⠿ Volets : ils se déplacent de nouveau partout, et leur ordre est retenu d'un lancement à l'autre",
-  "▦ Modes d'affichage : un clic sur la liste ouvre le panneau complet ; le bouton ☰, en double, disparaît"
+  "📖 Livre photo : photos, cartes, textes, QR codes et décors ont maintenant le même clic droit. Cadre, coins arrondis, masque, effets, ombre, glow, opacité, noir et blanc : tout ce qui se faisait sur une photo se fait sur les autres objets",
+  "🖌 Copier un style, le coller n'importe où : le cadre doré et le halo d'une photo passent sur une carte, un titre ou un décor, et inversement. « Donner ce style à » l'étend à la page, à la vignette ou à tout le projet",
+  "🎬 Diaporama : la même logique. Clic droit sur une photo ou sur un titre de l'aperçu, ou sur une ligne des couches : cadre, coins, masque, ombre, glow, opacité, ordre, copie du style. L'aperçu montre exactement ce que donnera la vidéo",
+  "🔁 Un style copié dans le livre photo se colle dans le diaporama, et dans l'autre sens",
+  "🖼 Nouveau : un cadre autour d'un texte, avec son épaisseur, sa couleur, ses coins, son ombre et son halo. L'ombre et le halo des lettres se règlent à part",
+  "📕 Corrigé : couverture écrasée quand on choisissait, chez Saal Digital, une couverture « verre acrylique » ou « métal brossé ». Ces modèles n'ont qu'une face à remplir ; PhotoTagger ne garde que le devant, sans le déformer, et remet le dos et l'arrière si vous revenez à une couverture dépliée. Un livre déjà abîmé est réparé à l'ouverture",
+  "🏭 Imprimeurs : exigences relues sur les sites de Saal Digital, Blurb, CEWE, Pixum et Photoweb. Les PDF ont été contrôlés sur les 218 combinaisons de format, de papier et de couverture de Saal Digital et Blurb : toutes les tailles sont exactes. L'onglet Couverture dit s'il y a une seule face ou une couverture dépliée",
+  "🟩 Mosaïque des jours : plus facile à lire. Les jours de la semaine (L M M J V S D) sont écrits à gauche, le 1er et le dernier jour de chaque mois portent leur numéro, et les jours sans photo se détachent mieux du fond",
+  "📷 Nouveau logo : sur le raccourci, dans la barre des tâches, en haut à gauche et dans toute la documentation. Au survol, il s'affiche trois fois plus grand qu'avant. Vos raccourcis prennent la nouvelle icône tout seuls au premier lancement"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.96.2/PhotoTagger.zip",
- "sha256": "8c83ae17610598fb5289c1e0e400298fe035048c462f52c161e2838adb3db13d",
- "size": 224229175,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.96.3/PhotoTagger.zip",
+ "sha256": "1c62ba1d71968c12821a7cea3f389570ca1ea107b66171b5d3f55fdc68f9d711",
+ "size": 233734643,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -41,7 +37,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.96.2.json.gz",
-  "sha256": "a2ebc6baef20f18cb58a8efecf01b2ec194c5866cdb874cde77722cfc66309fd"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.96.3.json.gz",
+  "sha256": "c4ccfcedd0dd20099ba7bdccde21a200b127ad21f7f93efc9b89f217c0fc44c4"
  }
 }
