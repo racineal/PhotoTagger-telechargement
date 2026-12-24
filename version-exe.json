@@ -1,17 +1,16 @@
 {
- "version": "4.96.7",
+ "version": "4.96.8",
  "date": "24 décembre 2026",
  "notes": [
-  "👯 Tableau de bord : une nouvelle case compte vos doublons, une unité par copie en trop, et la place à libérer",
-  "🖼 Nouvel écran Doublons : chaque image, tous les dossiers où elle se trouve, et l'exemplaire gardé. Les photos sont réunies par dossiers concernés, pour décider d'un coup",
-  "★ L'exemplaire à garder : conseillé par PhotoTagger, choisi par dossier, ou photo par photo",
-  "🔎 Un doublon est la même image, au pixel près, même si ses mots-clés ou sa position diffèrent",
-  "🛡 Effacement protégé : rien n'est coché d'avance, nombre à retaper, compte à rebours, images comparées juste avant, copies envoyées dans la corbeille. Mots-clés, note et collections passent à la photo gardée",
-  "🤝 Une sauvegarde volontaire ? « Copies voulues » : ces doublons ne sont plus comptés"
+  "📗 Guide rapide entièrement réécrit : l'installation pas à pas, puis chaque fonction de PhotoTagger en deux ou trois gestes, avec des images et des mots simples",
+  "📘 Manuel complet relu de bout en bout : passages dépassés retirés, fonctions récentes ajoutées, plus de 50 images refaites",
+  "🌙 Analyse programmée : ce réglage n'apparaissait plus nulle part ; il est de retour dans le Tableau de bord, étape ③",
+  "🎬 Paramétrer › Diaporama : le chemin du dossier des projets s'affiche en entier",
+  "🔮 Recherche par le sens pas encore installée : le lien mène directement à la bonne étape du Tableau de bord"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.96.7/PhotoTagger.zip",
- "sha256": "586675e74b9a78d146785e9aef186501bfc46dc9ed9ee9cee89fc34d58a70a21",
- "size": 234485440,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.96.8/PhotoTagger.zip",
+ "sha256": "63d0d7dca1f8266c3fe26815aed5b45b4677f9f80afad8e1edd766b91d5e859c",
+ "size": 234818306,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -34,7 +33,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.96.7.json.gz",
-  "sha256": "11fe7547ecbf2c711967c842ae3397ec1189c36b01097eea2dacad7a9a888054"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.96.8.json.gz",
+  "sha256": "a4afe636a730c8d295740a667247a56ae20a281c41d9adca2488d6dd6d15b892"
  }
 }
