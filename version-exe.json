@@ -1,20 +1,13 @@
 {
- "version": "4.96.3",
+ "version": "4.96.4",
  "date": "24 décembre 2026",
  "notes": [
-  "📖 Livre photo : photos, cartes, textes, QR codes et décors ont maintenant le même clic droit. Cadre, coins arrondis, masque, effets, ombre, glow, opacité, noir et blanc : tout ce qui se faisait sur une photo se fait sur les autres objets",
-  "🖌 Copier un style, le coller n'importe où : le cadre doré et le halo d'une photo passent sur une carte, un titre ou un décor, et inversement. « Donner ce style à » l'étend à la page, à la vignette ou à tout le projet",
-  "🎬 Diaporama : la même logique. Clic droit sur une photo ou sur un titre de l'aperçu, ou sur une ligne des couches : cadre, coins, masque, ombre, glow, opacité, ordre, copie du style. L'aperçu montre exactement ce que donnera la vidéo",
-  "🔁 Un style copié dans le livre photo se colle dans le diaporama, et dans l'autre sens",
-  "🖼 Nouveau : un cadre autour d'un texte, avec son épaisseur, sa couleur, ses coins, son ombre et son halo. L'ombre et le halo des lettres se règlent à part",
-  "📕 Corrigé : couverture écrasée quand on choisissait, chez Saal Digital, une couverture « verre acrylique » ou « métal brossé ». Ces modèles n'ont qu'une face à remplir ; PhotoTagger ne garde que le devant, sans le déformer, et remet le dos et l'arrière si vous revenez à une couverture dépliée. Un livre déjà abîmé est réparé à l'ouverture",
-  "🏭 Imprimeurs : exigences relues sur les sites de Saal Digital, Blurb, CEWE, Pixum et Photoweb. Les PDF ont été contrôlés sur les 218 combinaisons de format, de papier et de couverture de Saal Digital et Blurb : toutes les tailles sont exactes. L'onglet Couverture dit s'il y a une seule face ou une couverture dépliée",
-  "🟩 Mosaïque des jours : plus facile à lire. Les jours de la semaine (L M M J V S D) sont écrits à gauche, le 1er et le dernier jour de chaque mois portent leur numéro, et les jours sans photo se détachent mieux du fond",
-  "📷 Nouveau logo : sur le raccourci, dans la barre des tâches, en haut à gauche et dans toute la documentation. Au survol, il s'affiche trois fois plus grand qu'avant. Vos raccourcis prennent la nouvelle icône tout seuls au premier lancement"
+  "🟩 Mosaïque des jours : chaque mois se lit maintenant comme un calendrier habituel. Lundi à gauche, dimanche à droite, une ligne par semaine. Les douze mois restent côte à côte sur une seule ligne. C'est vrai partout : Explorer, diaporama, livre photo et planche contact",
+  "🌈 Mosaïque des jours : une palette bien plus large. Une petite journée est sourde, une grosse journée est éclatante et rayonne ; entre les deux, la couleur change en continu, sans palier, pour distinguer deux journées proches"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.96.3/PhotoTagger.zip",
- "sha256": "1c62ba1d71968c12821a7cea3f389570ca1ea107b66171b5d3f55fdc68f9d711",
- "size": 233734643,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.96.4/PhotoTagger.zip",
+ "sha256": "855635af190ca8aa927bf3793344c7f45c9dde3ff0d3b24e4f104bacd4f311eb",
+ "size": 233740095,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -37,7 +30,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.96.3.json.gz",
-  "sha256": "c4ccfcedd0dd20099ba7bdccde21a200b127ad21f7f93efc9b89f217c0fc44c4"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.96.4.json.gz",
+  "sha256": "c2cc626e52d2f3ff4e25c3cf7e6d1dd9e6994686a2c1a56236393b6f784bc6a6"
  }
 }
