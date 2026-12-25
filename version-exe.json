@@ -1,7 +1,13 @@
 {
- "version": "4.98.0",
+ "version": "4.98.1",
  "date": "25 décembre 2026",
  "notes": [
+  "🏠 Adresses des photos géolocalisées : un seul passage, avec le vrai total dès le départ, au lieu de plusieurs séries à la suite. Une autre opération lancée entre-temps passe devant, puis la recherche reprend toute seule. Même chose pour le nommage des lieux",
+  "🗜 Compactage de l'index : la fenêtre n'annonce plus « Index compacté, 0 Mo » avant que le travail ait démarré, et elle explique pourquoi la barre reste longtemps à 0 %. Le résultat tient en trois lignes, avec la place libérée",
+  "📏 Tailles de l'index : en Go, et identiques partout (⚙ Paramétrer, bandeau du haut, Santé des données)",
+  "📝 Journal : « adresse trouvée » quand l'écriture dans les photos attend encore, « écrite » seulement quand le fichier l'a reçue",
+  "🎚 Réglettes : un double clic sur le rond remet la valeur par défaut, partout dans PhotoTagger (0 au milieu quand le réglage va du négatif au positif)",
+  "💬 Aide › Poser une question, et la bulle des commandes vocales : elles s'ouvraient derrière le diaporama, le livre photo et la planche contact ; elles passent maintenant devant",
   "🎬 Vidéos dans le diaporama : glissez un MP4 ou un MOV sur la timeline, découpez-le, ralentissez-le, réglez son volume. Rien n'est indexé",
   "◆ Animations par points clés : placez la photo au début, puis à la fin ; le mouvement se fait tout seul. Trajectoires courbes, 40 vitesses, 15 entrées et sorties",
   "🎭 Effets de couche : masques, 18 mélanges, groupes, 104 formes, dégradés, cadres-images, calques de réglage, puzzle, 3D, miroir, fichiers Photoshop",
@@ -17,9 +23,9 @@
   "↶ Un geste à la souris s'annule en une seule fois, même s'il a duré longtemps",
   "🚀 Démarrage plus rapide sur une grande photothèque : le journal de la base, qui pouvait atteindre plusieurs gigaoctets, est rangé au calme"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.98.0/PhotoTagger.zip",
- "sha256": "7d3317e55356f23463c660a50df851b33ed116406b9d28a12dbf57246be626f4",
- "size": 242054842,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.98.1/PhotoTagger.zip",
+ "sha256": "e3230836af51c340fa491b47726b5c7c63db7d147a0408795a245a5fa9407bba",
+ "size": 242054231,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -42,7 +48,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.98.0.json.gz",
-  "sha256": "292a8132ae9ce75184f8830a743e9ed3350721bfab0282cb81356804a9028745"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.98.1.json.gz",
+  "sha256": "485b3133c90ceaa288ea231b35edc88a074baa03ee9d4f8bd878b062973dd39e"
  }
 }
