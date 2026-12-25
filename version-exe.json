@@ -1,16 +1,17 @@
 {
- "version": "4.96.8",
- "date": "24 décembre 2026",
+ "version": "4.97.0",
+ "date": "25 décembre 2026",
  "notes": [
-  "📗 Guide rapide entièrement réécrit : l'installation pas à pas, puis chaque fonction de PhotoTagger en deux ou trois gestes, avec des images et des mots simples",
-  "📘 Manuel complet relu de bout en bout : passages dépassés retirés, fonctions récentes ajoutées, plus de 50 images refaites",
-  "🌙 Analyse programmée : ce réglage n'apparaissait plus nulle part ; il est de retour dans le Tableau de bord, étape ③",
-  "🎬 Paramétrer › Diaporama : le chemin du dossier des projets s'affiche en entier",
-  "🔮 Recherche par le sens pas encore installée : le lien mène directement à la bonne étape du Tableau de bord"
+  "🛡 Visages garantis : vous certifiez qu'un visage est bien une personne ; l'étiquette est définitive, survit à une nouvelle recherche et sert de modèle pour tous les autres",
+  "🎠 Carrousel pour garantir ou rejeter les visages un par un, au clavier ; PhotoTagger montre à chaque fois l'allure la plus utile, et la part du paquet déjà reconnue",
+  "🧼 Nettoyer une personne : ses visages sont triés d'après les garantis, les intrus sortent, ses visages rangés ailleurs par erreur reviennent ; rien ne bouge avant votre accord, et tout s'annule, même après une fermeture",
+  "🧼 Remettre de l'ordre : la liste de vos personnes, les plus mélangées en premier",
+  "🙂 Reconnaissance stabilisée : un visage n'est plus comparé qu'à des visages sûrs, une erreur n'en attire plus d'autres, et une personne n'est jamais rangée deux fois sur la même photo",
+  "🔄 Revérifier est remplacé par 🧼 Nettoyer ; Reclasser reste pour les visages non affectés"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.96.8/PhotoTagger.zip",
- "sha256": "63d0d7dca1f8266c3fe26815aed5b45b4677f9f80afad8e1edd766b91d5e859c",
- "size": 234818306,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.97.0/PhotoTagger.zip",
+ "sha256": "e6e9ede38b9d44bcd1fbeb5b6a348c940d764f44d3ef1f659425fcaa94a3de15",
+ "size": 237124568,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -33,7 +34,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.96.8.json.gz",
-  "sha256": "a4afe636a730c8d295740a667247a56ae20a281c41d9adca2488d6dd6d15b892"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.97.0.json.gz",
+  "sha256": "021727653f547d0c5f400616d164848f8c8a4ff5d97924a66e452bc3b333514a"
  }
 }
