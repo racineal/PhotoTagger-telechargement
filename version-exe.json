@@ -1,24 +1,25 @@
 {
- "version": "4.97.2",
+ "version": "4.98.0",
  "date": "25 décembre 2026",
  "notes": [
-  "🚀 Démarrage : le message « PhotoTagger n'a pas pu démarrer » n'apparaît plus quand le PC met longtemps à tout charger",
-  "🙂 Visages et analyses : plusieurs recherches de visages au même instant sur la carte graphique pouvaient arrêter le logiciel ; elles passent maintenant l'une après l'autre",
-  "🎁 Nouvelle version prête : un clic sur la barre verte installe vraiment la nouvelle version ; il rouvrait parfois l'annonce de la version précédente, sans rien installer",
-  "⏳ Si une opération est en cours, PhotoTagger l'explique au lieu de rester sans réponse",
-  "💾 Un diaporama, un livre photo ou une planche contact non enregistré est proposé à l'enregistrement avant le redémarrage",
-  "🌙 Gros lots en différé : la bulle d'aide explique comment les réponses sont récupérées, et pourquoi la case figure à deux endroits",
-  "🧪 Essai chiffré : si des photos n'aboutissent pas, leur nombre est indiqué (« 98 photos analysées sur 100 »)",
-  "🛡 Visages garantis : vous certifiez qu'un visage est bien une personne ; l'étiquette est définitive, survit à une nouvelle recherche et sert de modèle pour tous les autres",
-  "🎠 Carrousel pour garantir ou rejeter les visages un par un, au clavier ; PhotoTagger montre à chaque fois l'allure la plus utile, et la part du paquet déjà reconnue",
-  "🧼 Nettoyer une personne : ses visages sont triés d'après les garantis, les intrus sortent, ses visages rangés ailleurs par erreur reviennent ; rien ne bouge avant votre accord, et tout s'annule, même après une fermeture",
-  "🧼 Remettre de l'ordre : la liste de vos personnes, les plus mélangées en premier",
-  "🙂 Reconnaissance stabilisée : un visage n'est plus comparé qu'à des visages sûrs, une erreur n'en attire plus d'autres, et une personne n'est jamais rangée deux fois sur la même photo",
-  "🔄 Revérifier est remplacé par 🧼 Nettoyer ; Reclasser reste pour les visages non affectés"
+  "🎬 Vidéos dans le diaporama : glissez un MP4 ou un MOV sur la timeline, découpez-le, ralentissez-le, réglez son volume. Rien n'est indexé",
+  "◆ Animations par points clés : placez la photo au début, puis à la fin ; le mouvement se fait tout seul. Trajectoires courbes, 40 vitesses, 15 entrées et sorties",
+  "🎭 Effets de couche : masques, 18 mélanges, groupes, 104 formes, dégradés, cadres-images, calques de réglage, puzzle, 3D, miroir, fichiers Photoshop",
+  "🅣 Titres mot par mot ou lettre par lettre, en or ou remplis d'une photo, avec date et ville automatiques",
+  "✨ Un diaporama en trois choix, 10 thèmes à changer d'un clic, 23 styles de vignette, vos propres styles, thèmes, transitions et modèles",
+  "📑 Chapitres, notes, drapeaux, fond commun, zones de sécurité, réunion de plusieurs diaporamas, ouverture dans Photoshop ou Lightroom",
+  "🎙 Voix enregistrée au micro, sons coupés en deux ou attachés à leur vignette",
+  "📤 Plusieurs appareils en une fois, file d'attente et historique, préparation pour YouTube, Vimeo et Facebook, diaporama à emporter sur une clé, archive complète avec les photos",
+  "🎬 32 transitions de plus : coupe franche, secteur tournant, volets, fractionnement, glissements et recouvrements dans tous les sens, page tournée, photo-pliage, remplacement 3D, taches, couleurs postérisées, panoramiques…",
+  "↕ Trier par extension, par date ou par taille du fichier, dans les deux sens : dans l'Explorer, le diaporama, le livre photo et la planche contact",
+  "🗂 Planche contact : la colonne de photos a maintenant sa liste « Ranger par »",
+  "📖 Livre photo : la liste « Ranger par » ne faisait plus rien ; elle fonctionne de nouveau, avec un bouton ⇅ pour inverser",
+  "↶ Un geste à la souris s'annule en une seule fois, même s'il a duré longtemps",
+  "🚀 Démarrage plus rapide sur une grande photothèque : le journal de la base, qui pouvait atteindre plusieurs gigaoctets, est rangé au calme"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.97.2/PhotoTagger.zip",
- "sha256": "6d7cea2f1cab6969b8794b92ae6a7a117237d8f8110cf431847009453f0afcef",
- "size": 237140140,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.98.0/PhotoTagger.zip",
+ "sha256": "7d3317e55356f23463c660a50df851b33ed116406b9d28a12dbf57246be626f4",
+ "size": 242054842,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -41,7 +42,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.97.2.json.gz",
-  "sha256": "f281b88e1ff318415356a8bb416cbf12c83146f442582f8d462cd86f30e5d247"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.98.0.json.gz",
+  "sha256": "292a8132ae9ce75184f8830a743e9ed3350721bfab0282cb81356804a9028745"
  }
 }
