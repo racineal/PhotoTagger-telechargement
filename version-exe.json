@@ -1,7 +1,11 @@
 {
- "version": "4.99.0",
+ "version": "4.99.1",
  "date": "25 décembre 2026",
  "notes": [
+  "🌫 Diaporama : les images de fond, floues ou non, ont le même statut que les photos et les vidéos. Un clic dans l'aperçu les choisit ; elles se déplacent, s'agrandissent, se rapetissent, tournent et ont leurs propres points clés",
+  "◆ Points clés à glisser dans le temps, d'un bout à l'autre de la vignette, en passant s'il le faut par-dessus les autres : dans la barre, sur la timeline en temps réel et dans les courbes. Une image immobile montre aussi un point au début et un à la fin",
+  "⟳ Rotation : la flèche ronde apparaît à chaque coin de l'image telle qu'elle est affichée, même en mouvement, encadrée, penchée ou en 3D. Le cadre de sélection suit exactement l'image",
+  "🖱 Déplacer ou agrandir une photo pendant un mouvement : elle reste collée au pointeur, et le coin opposé ne bouge plus. Le bas de l'aperçu répond de nouveau aux clics",
   "◆ Tous les mouvements du diaporama sont des points clés : mouvement du projet, mouvements enchaînés, recadrage, mouvements tout prêts, arrivées et départs. L'image ne change pas ; chaque point se déplace, se courbe ou se retire, et « ↺ » remet le mouvement d'origine",
   "🎚 Barre des points clés juste sous l'image, au-dessus de la timeline : couche, points, forme du passage, courbes et mouvements types, sans passer par les menus",
   "📈 Courbes avec tangentes à gauche et à droite, comme pour le son : une courbe par réglage (position, taille, rotation, zoom, opacité…)",
@@ -28,9 +32,9 @@
   "↶ Un geste à la souris s'annule en une seule fois, même s'il a duré longtemps",
   "🚀 Démarrage plus rapide sur une grande photothèque : le journal de la base, qui pouvait atteindre plusieurs gigaoctets, est rangé au calme"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.99.0/PhotoTagger.zip",
- "sha256": "061f46ef6348ffc2a224d3c76a93bd1095d814dcceaefbc27425eeb399138718",
- "size": 242672476,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.99.1/PhotoTagger.zip",
+ "sha256": "c4296b7aa2aa715814419f95c31539a4bb817ff69c8bdecbb436c25c820fe14d",
+ "size": 243185397,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -53,7 +57,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.99.0.json.gz",
-  "sha256": "0a01aeb3caeb1b2495c9b776675dc8e6b38ccec3fcfa356a471c92c24fbc3636"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.99.1.json.gz",
+  "sha256": "bf715ad66aff0443da4374c9a816cb7e7421daced2ce57ff6b5f28d295259de1"
  }
 }
