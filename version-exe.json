@@ -1,7 +1,12 @@
 {
- "version": "5.0.6",
+ "version": "5.0.7",
  "date": "26 décembre 2026",
  "notes": [
+  "— 5.0.7 —",
+  "⚡ PhotoTagger ne ralentit plus au fil des heures : pendant une longue indexation, le journal de l'index grossissait sans fin (plusieurs gigaoctets) et chaque lecture devait le parcourir. Il est maintenant rangé en continu",
+  "🔎 Recherches, carte, indexation et analyses gardent la même vitesse du début à la fin d'une longue opération",
+  "🗺 Carte géographique : elle s'ouvre tout de suite, sans attendre la liste des photos",
+  "💾 Moins de place occupée sur le disque pendant les longues opérations",
   "— 5.0.6 —",
   "🔧 Diaporama : les photos rétrécissaient après plusieurs changements de forme de la vidéo (16:9, 21:9, 2:3…). Revenir à la forme de départ redonne maintenant exactement votre composition",
   "🎞 Même image à toutes les résolutions, de 720p à 8K : mêmes tailles, mêmes places, simplement plus de points",
@@ -16,24 +21,11 @@
   "🔧 Corrigé : les barres des doublons et du sens restaient vertes alors que seuls les visages étaient calculés",
   "📁 Le tableau de bord dit quand un seul dossier est en cours, et combien de photos doivent d'abord être lues",
   "🗺 Carte géographique : elle s'ouvre tout de suite, même avec des dizaines de milliers de photos. Seuls les groupes visibles à l'écran sont calculés",
-  "📍 Carte : un clic sur des photos prises exactement au même endroit ouvre un volet avec toutes leurs vignettes",
-  "— 5.0.4 —",
-  "🔧 Corrigé : le diaporama restait bloqué sur « prend un peu d'avance ». Cela arrivait en revenant au début, en qualité maximale : la mémoire était pleine de photos plus lointaines. Elles laissent maintenant leur place",
-  "🅣 Un titre peut couvrir toute sa vignette, transitions comprises : tirez son bord sur la timeline. La transition s'applique alors aussi à lui, et un fondu fond le tout ensemble",
-  "◆ Un nouveau point clé est « Lisse » : le mouvement passe par lui sans s'arrêter. Les points déjà posés ne changent pas",
-  "🔧 Corrigé : « Compléter sans ouvrir les photos » annonçait des photos sans vignette, qu'il ne pouvait pas traiter, et s'arrêtait aussitôt. Il ne compte plus que ce qu'il peut vraiment calculer",
-  "🖼 Photos sans vignette : la fenêtre dit combien, pourquoi, et propose « Tout compléter », qui les ouvre une fois et fait les calculs dans la foulée",
-  "🖼 Une vignette manquante est refaite sans ouvrir la photo, si son aperçu est déjà sur le PC",
-  "🔧 Corrigé : au premier affichage, cette fenêtre montrait des chiffres périmés",
-  "🩺 Photos à contrôler : la liste des fichiers abîmés ou illisibles, avec leur chemin complet en deux couleurs, à copier ou à exporter",
-  "🗑 Depuis cette liste : supprimer le fichier du dossier (corbeille, avec avertissement), retirer la photo de l'index, ou les deux. Une ligne à la fois, ou toutes les lignes cochées",
-  "☁ Dossiers indexés : chaque ligne dit combien de photos le dossier cloud refuse, avec la liste. « Compléter » ne s'allume plus quand il ne reste qu'elles",
-  "🔧 Corrigé : une photo illisible faisait passer un dossier à 100 % pendant le travail, avant de revenir à 99,9 %",
-  "☁ La liste des photos refusées par le dossier cloud comprend aussi celles dont la fiche a été lue, mais pas l'image"
+  "📍 Carte : un clic sur des photos prises exactement au même endroit ouvre un volet avec toutes leurs vignettes"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.0.6/PhotoTagger.zip",
- "sha256": "016c76ff2a66723052d9d36c1b67f46d3d0521a26233b2de3fc5b3d851b4825f",
- "size": 248908093,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.0.7/PhotoTagger.zip",
+ "sha256": "ec18c8986fd404b3e1e94e0d894fbd024b8e979d5a1b5214f1a9bc8f1973f8ee",
+ "size": 248933029,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -56,7 +48,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.0.6.json.gz",
-  "sha256": "33e761e0a348163743833699572ddc6ce5af3c4af70c8e4c4fd5385d4b711648"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.0.7.json.gz",
+  "sha256": "f7b73591d6deecc8fd1943191d30e0129f8c5618628de74e71f69453bad65c24"
  }
 }
