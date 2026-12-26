@@ -1,7 +1,13 @@
 {
- "version": "5.0.5",
+ "version": "5.0.6",
  "date": "26 décembre 2026",
  "notes": [
+  "— 5.0.6 —",
+  "🔧 Diaporama : les photos rétrécissaient après plusieurs changements de forme de la vidéo (16:9, 21:9, 2:3…). Revenir à la forme de départ redonne maintenant exactement votre composition",
+  "🎞 Même image à toutes les résolutions, de 720p à 8K : mêmes tailles, mêmes places, simplement plus de points",
+  "🌫 Le flou des fonds et des photos garde la même force à toutes les résolutions",
+  "🎬 Un message annonce tout changement de forme, et les flèches du clavier ne peuvent plus la changer par mégarde",
+  "🕘 Nouveau : Fichier › Copies automatiques. Rouvrez une copie faite pendant votre travail, ou reprenez seulement la taille de ses photos en gardant vos titres et réglages",
   "— 5.0.5 —",
   "🔧 Diaporama : le moniteur ne reste plus figé pendant la lecture. Une photo en retard ne bloque plus les autres, elle apparaît dès qu'elle arrive",
   "🖥 Si le moniteur s'arrête malgré tout, il redémarre tout seul au bout de quelques secondes, et la raison est notée dans le journal",
@@ -23,22 +29,11 @@
   "🗑 Depuis cette liste : supprimer le fichier du dossier (corbeille, avec avertissement), retirer la photo de l'index, ou les deux. Une ligne à la fois, ou toutes les lignes cochées",
   "☁ Dossiers indexés : chaque ligne dit combien de photos le dossier cloud refuse, avec la liste. « Compléter » ne s'allume plus quand il ne reste qu'elles",
   "🔧 Corrigé : une photo illisible faisait passer un dossier à 100 % pendant le travail, avant de revenir à 99,9 %",
-  "☁ La liste des photos refusées par le dossier cloud comprend aussi celles dont la fiche a été lue, mais pas l'image",
-  "— 5.0.3 —",
-  "🖥 Deuxième écran : un bouton « 2e écran » dans l'Explorer, le diaporama, le livre photo et la planche contact. L'essentiel s'affiche en plein écran sur l'autre écran, et suit quand vous changez de module",
-  "🔍 Explorer sur deux écrans : cliquez une vignette, la photo agrandie s'affiche sur l'autre écran. Elle change dès que vous en cliquez une autre, ou avec les flèches du clavier. Ou bien l'inverse : les vignettes sur le deuxième écran",
-  "🎬 Diaporama sur deux écrans : le moniteur en grand de l'autre côté ; ici, il se fait petit et les pistes deviennent plus hautes",
-  "🔧 Corrigé : quelques photos illisibles dans un dossier cloud faisaient croire à une limite du service, et arrêtaient toute l'indexation. PhotoTagger vérifie maintenant avec d'autres photos : si elles arrivent, il continue",
-  "☁ Les photos refusées par le dossier cloud sont listées dans le tableau de bord, avec la marche à suivre",
-  "🟢 Tableau de bord : une barre verte et animée est en cours, une barre orange est à l'arrêt. Les chiffres avancent en direct",
-  "🔧 Corrigé : pendant l'attente du dossier cloud, aucune barre ne bougeait, même pour les calculs qui continuaient",
-  "🏠 « Compléter sans ouvrir les photos » dit ce qu'il calcule à cet instant, et ce qu'il a déjà obtenu",
-  "⏳ « Lecture de l'avancement » a sa barre de progression, avec l'étape et le temps restant",
-  "← Thèmes distinctifs : « Retour aux thèmes » et « Fermer » restent visibles en haut. Échap et le bouton Retour de la souris fonctionnent aussi"
+  "☁ La liste des photos refusées par le dossier cloud comprend aussi celles dont la fiche a été lue, mais pas l'image"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.0.5/PhotoTagger.zip",
- "sha256": "844894402140e3ccf54edf256b30230ec619b13e0194634e9ca4345039b80d04",
- "size": 248921102,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.0.6/PhotoTagger.zip",
+ "sha256": "016c76ff2a66723052d9d36c1b67f46d3d0521a26233b2de3fc5b3d851b4825f",
+ "size": 248908093,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -61,7 +56,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.0.5.json.gz",
-  "sha256": "229ab4a4e74e906939dea5a9b88a9805e3863df161938d117f75306724e3f93e"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.0.6.json.gz",
+  "sha256": "33e761e0a348163743833699572ddc6ce5af3c4af70c8e4c4fd5385d4b711648"
  }
 }
