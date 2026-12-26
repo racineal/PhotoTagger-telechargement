@@ -1,7 +1,13 @@
 {
- "version": "4.99.2",
+ "version": "5.0.0",
  "date": "26 décembre 2026",
  "notes": [
+  "✨ Nouvelle vue « Mes thèmes distinctifs » : PhotoTagger trouve ce qui revient dans vos photos sans que vous l'ayez toujours décidé. Une distance, une palette, une lumière, une humeur, ou plusieurs à la fois",
+  "📊 Une quinzaine de thèmes, classés par fréquence, par singularité face au reste de votre photothèque, ou par constance au fil des séances. Une rafale ne compte que pour une prise",
+  "▫ Les genres classiques (portrait, paysage, mariage…) sont à part, avec leur part en pourcentage",
+  "🏷 L'IA nomme et explique chaque thème, écarte les intrus et rédige un court portrait de votre regard. Le prix est affiché avant de lancer. Sans IA, l'analyse est gratuite et tout reste sur votre PC",
+  "🖐 Chaque thème s'ouvre : photos des plus typiques aux plus éloignées, réglage plus strict ou plus large, titre modifiable, photos à écarter, thèmes à réunir ou à croiser",
+  "🧵 « Composer une série » choisit une douzaine de photos, puis en fait une collection, un livre photo, un diaporama ou une planche contact",
   "◆ Diaporama : un seul panneau pour les points clés, au-dessus de la timeline. Points, courbes, tangentes et mouvements types au même endroit ; il se replie et sa hauteur se règle",
   "🎯 Points clés synchronisés : mêmes numéros, même point choisi, plus gros et lumineux, sur l'image, dans le panneau et sur la timeline. Le point est toujours au centre de l'image",
   "🌈 Le chemin sur l'image et la courbe du panneau partagent un dégradé qui dit l'heure : à une même couleur correspond le même instant",
@@ -42,9 +48,9 @@
   "↶ Un geste à la souris s'annule en une seule fois, même s'il a duré longtemps",
   "🚀 Démarrage plus rapide sur une grande photothèque : le journal de la base, qui pouvait atteindre plusieurs gigaoctets, est rangé au calme"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.99.2/PhotoTagger.zip",
- "sha256": "56e367fc308f985ae6babf25cd995bded2cdf67d5208ef88a2c52b4a0c167eca",
- "size": 242677134,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.0.0/PhotoTagger.zip",
+ "sha256": "08f0252903d8bbd3002f37b2e67031dc8e6b421670a19844145cbdc058b11998",
+ "size": 244971418,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -67,7 +73,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.99.2.json.gz",
-  "sha256": "8c01005956c41584615ec7b1f7b6e03118ce3ffdb4e6890cbf7d796fd41f2a58"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.0.0.json.gz",
+  "sha256": "967aa00cb9dfd156519a0dff9eafc4de8315773ae0e63188a5ff8c77efeb76bc"
  }
 }
