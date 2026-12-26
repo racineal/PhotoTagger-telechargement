@@ -1,7 +1,17 @@
 {
- "version": "4.99.1",
- "date": "25 décembre 2026",
+ "version": "4.99.2",
+ "date": "26 décembre 2026",
  "notes": [
+  "◆ Diaporama : un seul panneau pour les points clés, au-dessus de la timeline. Points, courbes, tangentes et mouvements types au même endroit ; il se replie et sa hauteur se règle",
+  "🎯 Points clés synchronisés : mêmes numéros, même point choisi, plus gros et lumineux, sur l'image, dans le panneau et sur la timeline. Le point est toujours au centre de l'image",
+  "🌈 Le chemin sur l'image et la courbe du panneau partagent un dégradé qui dit l'heure : à une même couleur correspond le même instant",
+  "↗ Flèches au choix entre chaque point du temps et le même point sur l'image. Toutes les couleurs se règlent dans ⚙ Paramétrer",
+  "🖐 Pendant un déplacement, un agrandissement ou une rotation, seul le point choisi bouge : le chemin se déforme en direct autour de lui",
+  "👻 Opacité corrigée : une photo encadrée ou ombrée laisse voir ce qui est derrière elle, sans voile blanc",
+  "▶ Pendant la lecture, la vignette choisie reste celle du curseur jusqu'au passage à la suivante : le dernier point clé se règle facilement",
+  "✕ Une croix sur chaque réglage modifié : il reprend sa valeur d'origine, constante pendant toute la vignette",
+  "📁 Un même dossier ne peut plus être indexé deux fois, même avec deux clics rapprochés ; un doublon déjà présent est réuni au démarrage. Un inventaire arrêté en route garde les photos déjà trouvées, et un dossier qui attend son tour le dit",
+  "📏 Chaque réglage a ses vraies limites : un flou ne descend plus sous 0, une opacité reste entre 0 et 100 %",
   "🌫 Diaporama : les images de fond, floues ou non, ont le même statut que les photos et les vidéos. Un clic dans l'aperçu les choisit ; elles se déplacent, s'agrandissent, se rapetissent, tournent et ont leurs propres points clés",
   "◆ Points clés à glisser dans le temps, d'un bout à l'autre de la vignette, en passant s'il le faut par-dessus les autres : dans la barre, sur la timeline en temps réel et dans les courbes. Une image immobile montre aussi un point au début et un à la fin",
   "⟳ Rotation : la flèche ronde apparaît à chaque coin de l'image telle qu'elle est affichée, même en mouvement, encadrée, penchée ou en 3D. Le cadre de sélection suit exactement l'image",
@@ -32,9 +42,9 @@
   "↶ Un geste à la souris s'annule en une seule fois, même s'il a duré longtemps",
   "🚀 Démarrage plus rapide sur une grande photothèque : le journal de la base, qui pouvait atteindre plusieurs gigaoctets, est rangé au calme"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.99.1/PhotoTagger.zip",
- "sha256": "c4296b7aa2aa715814419f95c31539a4bb817ff69c8bdecbb436c25c820fe14d",
- "size": 243185397,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v4.99.2/PhotoTagger.zip",
+ "sha256": "56e367fc308f985ae6babf25cd995bded2cdf67d5208ef88a2c52b4a0c167eca",
+ "size": 242677134,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -57,7 +67,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.99.1.json.gz",
-  "sha256": "bf715ad66aff0443da4374c9a816cb7e7421daced2ce57ff6b5f28d295259de1"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-4.99.2.json.gz",
+  "sha256": "8c01005956c41584615ec7b1f7b6e03118ce3ffdb4e6890cbf7d796fd41f2a58"
  }
 }
