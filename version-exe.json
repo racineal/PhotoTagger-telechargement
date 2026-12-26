@@ -1,7 +1,18 @@
 {
- "version": "5.0.2",
+ "version": "5.0.3",
  "date": "26 décembre 2026",
  "notes": [
+  "— 5.0.3 —",
+  "🖥 Deuxième écran : un bouton « 2e écran » dans l'Explorer, le diaporama, le livre photo et la planche contact. L'essentiel s'affiche en plein écran sur l'autre écran, et suit quand vous changez de module",
+  "🔍 Explorer sur deux écrans : cliquez une vignette, la photo agrandie s'affiche sur l'autre écran. Elle change dès que vous en cliquez une autre, ou avec les flèches du clavier. Ou bien l'inverse : les vignettes sur le deuxième écran",
+  "🎬 Diaporama sur deux écrans : le moniteur en grand de l'autre côté ; ici, il se fait petit et les pistes deviennent plus hautes",
+  "🔧 Corrigé : quelques photos illisibles dans un dossier cloud faisaient croire à une limite du service, et arrêtaient toute l'indexation. PhotoTagger vérifie maintenant avec d'autres photos : si elles arrivent, il continue",
+  "☁ Les photos refusées par le dossier cloud sont listées dans le tableau de bord, avec la marche à suivre",
+  "🟢 Tableau de bord : une barre verte et animée est en cours, une barre orange est à l'arrêt. Les chiffres avancent en direct",
+  "🔧 Corrigé : pendant l'attente du dossier cloud, aucune barre ne bougeait, même pour les calculs qui continuaient",
+  "🏠 « Compléter sans ouvrir les photos » dit ce qu'il calcule à cet instant, et ce qu'il a déjà obtenu",
+  "⏳ « Lecture de l'avancement » a sa barre de progression, avec l'étape et le temps restant",
+  "← Thèmes distinctifs : « Retour aux thèmes » et « Fermer » restent visibles en haut. Échap et le bouton Retour de la souris fonctionnent aussi",
   "— 5.0.2 —",
   "✨ « Mes thèmes distinctifs » cherche maintenant de vraies idées, pas des mots-clés : ce qui se joue dans vos photos et revient dans des sujets différents. Chaque thème dit sa tension, les sujets qu'il traverse et pourquoi ses photos y sont",
   "🧭 Lecture par le sens, gratuite : toutes vos photos préparées sont comparées à 104 idées écrites d'avance. Rien ne quitte votre PC",
@@ -30,18 +41,11 @@
   "⚙ Paramétrer en sept rubriques de couleur, avec une barre toujours visible et un champ « Chercher un réglage ». Les réglages voisins sont alignés",
   "🪟 Fenêtre « Nouvelle version » plus large. Les nouveautés sont rangées par version, et seules celles que vous n'avez pas encore sont affichées",
   "🔧 Corrigé : la barre d'avancement sous le moniteur était réduite à un point",
-  "🔧 Corrigé : le cadre des statistiques débordait en haut de la fenêtre pendant une opération",
-  "— 5.0.0 —",
-  "✨ Nouvelle vue « Mes thèmes distinctifs » : PhotoTagger trouve ce qui revient dans vos photos sans que vous l'ayez toujours décidé. Une distance, une palette, une lumière, une humeur, ou plusieurs à la fois",
-  "📊 Une quinzaine de thèmes, classés par fréquence, par singularité face au reste de votre photothèque, ou par constance au fil des séances. Une rafale ne compte que pour une prise",
-  "▫ Les genres classiques (portrait, paysage, mariage…) sont à part, avec leur part en pourcentage",
-  "🏷 L'IA nomme et explique chaque thème, écarte les intrus et rédige un court portrait de votre regard. Le prix est affiché avant de lancer. Sans IA, l'analyse est gratuite et tout reste sur votre PC",
-  "🖐 Chaque thème s'ouvre : photos des plus typiques aux plus éloignées, réglage plus strict ou plus large, titre modifiable, photos à écarter, thèmes à réunir ou à croiser",
-  "🧵 « Composer une série » choisit une douzaine de photos, puis en fait une collection, un livre photo, un diaporama ou une planche contact"
+  "🔧 Corrigé : le cadre des statistiques débordait en haut de la fenêtre pendant une opération"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.0.2/PhotoTagger.zip",
- "sha256": "8153ffbfd26d842e8566ea0a5a610ac1b6e12da3d9f83f6fe6943c850b8e1c0c",
- "size": 246086438,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.0.3/PhotoTagger.zip",
+ "sha256": "84854e4945cca418c9fbf6bb2006f2becad6d674161bacfdc97e16aea8868ccc",
+ "size": 248456492,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -64,7 +68,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.0.2.json.gz",
-  "sha256": "dd67f199ed5b993296f2e8328c7abe801fc273867b7071d59d7167a37d5e872f"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.0.3.json.gz",
+  "sha256": "da32255d581983b49668bcaed0b92b00ae5e012c3dfc216c0f3138a2802dc439"
  }
 }
