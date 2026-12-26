@@ -1,7 +1,20 @@
 {
- "version": "5.0.3",
+ "version": "5.0.4",
  "date": "26 décembre 2026",
  "notes": [
+  "— 5.0.4 —",
+  "🔧 Corrigé : le diaporama restait bloqué sur « prend un peu d'avance ». Cela arrivait en revenant au début, en qualité maximale : la mémoire était pleine de photos plus lointaines. Elles laissent maintenant leur place",
+  "🅣 Un titre peut couvrir toute sa vignette, transitions comprises : tirez son bord sur la timeline. La transition s'applique alors aussi à lui, et un fondu fond le tout ensemble",
+  "◆ Un nouveau point clé est « Lisse » : le mouvement passe par lui sans s'arrêter. Les points déjà posés ne changent pas",
+  "🔧 Corrigé : « Compléter sans ouvrir les photos » annonçait des photos sans vignette, qu'il ne pouvait pas traiter, et s'arrêtait aussitôt. Il ne compte plus que ce qu'il peut vraiment calculer",
+  "🖼 Photos sans vignette : la fenêtre dit combien, pourquoi, et propose « Tout compléter », qui les ouvre une fois et fait les calculs dans la foulée",
+  "🖼 Une vignette manquante est refaite sans ouvrir la photo, si son aperçu est déjà sur le PC",
+  "🔧 Corrigé : au premier affichage, cette fenêtre montrait des chiffres périmés",
+  "🩺 Photos à contrôler : la liste des fichiers abîmés ou illisibles, avec leur chemin complet en deux couleurs, à copier ou à exporter",
+  "🗑 Depuis cette liste : supprimer le fichier du dossier (corbeille, avec avertissement), retirer la photo de l'index, ou les deux. Une ligne à la fois, ou toutes les lignes cochées",
+  "☁ Dossiers indexés : chaque ligne dit combien de photos le dossier cloud refuse, avec la liste. « Compléter » ne s'allume plus quand il ne reste qu'elles",
+  "🔧 Corrigé : une photo illisible faisait passer un dossier à 100 % pendant le travail, avant de revenir à 99,9 %",
+  "☁ La liste des photos refusées par le dossier cloud comprend aussi celles dont la fiche a été lue, mais pas l'image",
   "— 5.0.3 —",
   "🖥 Deuxième écran : un bouton « 2e écran » dans l'Explorer, le diaporama, le livre photo et la planche contact. L'essentiel s'affiche en plein écran sur l'autre écran, et suit quand vous changez de module",
   "🔍 Explorer sur deux écrans : cliquez une vignette, la photo agrandie s'affiche sur l'autre écran. Elle change dès que vous en cliquez une autre, ou avec les flèches du clavier. Ou bien l'inverse : les vignettes sur le deuxième écran",
@@ -25,27 +38,11 @@
   "👻 Fantômes : l'image à chacun de ses points clés, très transparente, le point actif restant normal. Opacité réglable dans Paramétrer",
   "🔠 Panneau des points clés : le nom de l'image a deux fois plus de place, et s'affiche en entier au survol",
   "👥 Galeries pour vos invités et autres outils : ce qui se prépare est nommé, avec le temps écoulé. La création des galeries s'affiche en haut de l'écran. La recherche des personnes est plus rapide",
-  "🔧 Corrigé : des réponses d'une IA locale étaient mal lues, et les thèmes prenaient des mots-clés pour titres",
-  "— 5.0.1 —",
-  "🖥 La grande image du diaporama s'appelle maintenant le moniteur. Elle a toujours la forme exacte de la vidéo, aussi grande que possible. Les vignettes de la timeline montrent la même vue",
-  "📐 Format de la vidéo choisi juste sous le moniteur : la forme (16:9, 9:16, 3:2, 4:3, 21:9…), puis la résolution entre parenthèses. Dix formes, trente-trois formats",
-  "↕ Chaque piste de la timeline se règle en hauteur : cliquez sur le trait gris sous la piste et glissez. La timeline est collée en bas de l'écran, sans bande vide : la place gagnée va au moniteur",
-  "◆ Double clic sur un point clé : il s'efface. Dans le panneau, sur l'image, sur la timeline et sur la courbe du volume. Ctrl + Z annule",
-  "🔢 Les numéros des points clés sont écrits sur les vignettes de la timeline",
-  "▸ Courbes des points clés repliées : il reste une ligne fine avec les points numérotés, à glisser dans le temps. Dépliées : les courbes, comme avant",
-  "🔍 Image finale n'est plus sous le moniteur : elle se trouve dans le menu Affichage",
-  "📊 Tableau de bord sur toute la largeur de l'écran : un cadre et une couleur par sujet, moins de défilement",
-  "☁ Dossier cloud qui ralentit ou refuse : le tableau de bord et la barre du haut le disent enfin clairement. Rythme en photos par minute, heure du prochain essai, bouton « Réessayer maintenant ». Plus de pourcentage ni de durée trompeurs pendant l'attente",
-  "🔧 Corrigé : après un refus du dossier cloud, PhotoTagger annonçait que tout reprendrait seul, même quand vous aviez arrêté l'opération",
-  "🏷 « Tout, sauf l'IA » : les deux lignes de l'IA indiquent « pas cette fois »",
-  "⚙ Paramétrer en sept rubriques de couleur, avec une barre toujours visible et un champ « Chercher un réglage ». Les réglages voisins sont alignés",
-  "🪟 Fenêtre « Nouvelle version » plus large. Les nouveautés sont rangées par version, et seules celles que vous n'avez pas encore sont affichées",
-  "🔧 Corrigé : la barre d'avancement sous le moniteur était réduite à un point",
-  "🔧 Corrigé : le cadre des statistiques débordait en haut de la fenêtre pendant une opération"
+  "🔧 Corrigé : des réponses d'une IA locale étaient mal lues, et les thèmes prenaient des mots-clés pour titres"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.0.3/PhotoTagger.zip",
- "sha256": "84854e4945cca418c9fbf6bb2006f2becad6d674161bacfdc97e16aea8868ccc",
- "size": 248456492,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.0.4/PhotoTagger.zip",
+ "sha256": "1cc0fc666c91b8e7c26509f698d9d0ebe966b8192279b1fd48400a3dbe603acd",
+ "size": 248744100,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -68,7 +65,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.0.3.json.gz",
-  "sha256": "da32255d581983b49668bcaed0b92b00ae5e012c3dfc216c0f3138a2802dc439"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.0.4.json.gz",
+  "sha256": "246197f8f203424441e22eeaa6c3dda5cecfb4a099bf722dc4d82b0070395269"
  }
 }
