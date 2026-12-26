@@ -1,7 +1,14 @@
 {
- "version": "5.0.7",
+ "version": "5.0.8",
  "date": "26 décembre 2026",
  "notes": [
+  "— 5.0.8 —",
+  "📤 Exporter depuis toutes les vues : clic droit sur n'importe quelle photo, dans l'Explorer, la photo agrandie, le diaporama, le livre photo et la planche contact",
+  "⚙ Paramétrer › Types d'export : créez les vôtres. JPEG, TIFF 8 ou 16 bits, PNG ou copie exacte, avec ou sans profil de couleur, aux dimensions voulues",
+  "📂 Montrer dans l'explorateur de fichiers, partout aussi : Directory Opus ou l'Explorateur Windows s'ouvre sur la photo",
+  "🛡 PhotoTagger ne se ferme plus quand la carte graphique échoue pendant une analyse : ces calculs se font dans un petit programme à part, relancé tout seul",
+  "🔧 Réglages : deux changements enregistrés au même instant ne s'effacent plus l'un l'autre, et un fichier de réglages momentanément illisible n'est plus jamais remplacé",
+  "🙂 Visages : le clic droit ouvre maintenant un menu ; « Sortir ce visage » est en tête",
   "— 5.0.7 —",
   "⚡ PhotoTagger ne ralentit plus au fil des heures : pendant une longue indexation, le journal de l'index grossissait sans fin (plusieurs gigaoctets) et chaque lecture devait le parcourir. Il est maintenant rangé en continu",
   "🔎 Recherches, carte, indexation et analyses gardent la même vitesse du début à la fin d'une longue opération",
@@ -12,20 +19,11 @@
   "🎞 Même image à toutes les résolutions, de 720p à 8K : mêmes tailles, mêmes places, simplement plus de points",
   "🌫 Le flou des fonds et des photos garde la même force à toutes les résolutions",
   "🎬 Un message annonce tout changement de forme, et les flèches du clavier ne peuvent plus la changer par mégarde",
-  "🕘 Nouveau : Fichier › Copies automatiques. Rouvrez une copie faite pendant votre travail, ou reprenez seulement la taille de ses photos en gardant vos titres et réglages",
-  "— 5.0.5 —",
-  "🔧 Diaporama : le moniteur ne reste plus figé pendant la lecture. Une photo en retard ne bloque plus les autres, elle apparaît dès qu'elle arrive",
-  "🖥 Si le moniteur s'arrête malgré tout, il redémarre tout seul au bout de quelques secondes, et la raison est notée dans le journal",
-  "🔧 Qualité Maximale : une photo restait parfois en qualité légère. Elle est maintenant redemandée",
-  "⚡ « Compléter » commence par les calculs rapides : doublons et recherche par le sens des photos qui ont déjà leur vignette, dans tous les dossiers",
-  "🔧 Corrigé : les barres des doublons et du sens restaient vertes alors que seuls les visages étaient calculés",
-  "📁 Le tableau de bord dit quand un seul dossier est en cours, et combien de photos doivent d'abord être lues",
-  "🗺 Carte géographique : elle s'ouvre tout de suite, même avec des dizaines de milliers de photos. Seuls les groupes visibles à l'écran sont calculés",
-  "📍 Carte : un clic sur des photos prises exactement au même endroit ouvre un volet avec toutes leurs vignettes"
+  "🕘 Nouveau : Fichier › Copies automatiques. Rouvrez une copie faite pendant votre travail, ou reprenez seulement la taille de ses photos en gardant vos titres et réglages"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.0.7/PhotoTagger.zip",
- "sha256": "ec18c8986fd404b3e1e94e0d894fbd024b8e979d5a1b5214f1a9bc8f1973f8ee",
- "size": 248933029,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.0.8/PhotoTagger.zip",
+ "sha256": "3e62e76854eef4d95ab577cd8b48a1423dffc4c59356a9a46d24d9adca30d109",
+ "size": 250146094,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -48,7 +46,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.0.7.json.gz",
-  "sha256": "f7b73591d6deecc8fd1943191d30e0129f8c5618628de74e71f69453bad65c24"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.0.8.json.gz",
+  "sha256": "05c14dce0c4a6b45cb12e18ac9bbd83982745d9dd1c025bfacd9b96fac601af2"
  }
 }
