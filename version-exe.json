@@ -1,7 +1,18 @@
 {
- "version": "5.3.2",
+ "version": "5.4.0",
  "date": "27 décembre 2026",
  "notes": [
+  "— 5.4.0 —",
+  "🙂 Visages : trois écrans clairs. « Personnes », avec un niveau de confiance ; la fiche d'une personne, qui met à part les garantis, les doutes et les erreurs probables ; « À nommer », pour les groupes sans nom",
+  "✅ Garantir un visage en un clic, partout où son nom est affiché : un bouclier vert pour les garantis, gris pour les autres",
+  "✕ Un visage écarté repousse ceux qui lui ressemblent. Un refus est retenu tout de suite, et après trois refus dans un groupe sans nom, plus rien de ce groupe n'est proposé pour cette personne",
+  "🎠 Carrousel plus grand : à gauche ce que vous venez de voir, avec vos réponses ; à droite ce qui arrive. L'ordre ne change plus, un même cliché n'est montré qu'une fois, et une réponse se change d'un clic",
+  "🧹 Refaire les groupes sans nom : tous les « Visage 12 » sont défaits d'un coup, puis reformés plus strictement. Les personnes nommées ne bougent pas, et tout s'annule",
+  "💬 Des boutons en phrases claires : « C'est bien elle », « Ce n'est pas elle », « C'est quelqu'un d'autre »",
+  "✍ Une seule écriture dans vos photos, après un écran de contrôle : dossiers à cocher, volume à renvoyer au cloud, limite par départ. Les noms des personnes restent à part",
+  "📍 Deux fichiers de la même prise, dont un seul connaît le lieu : l'autre reçoit sa position",
+  "▶ Tout compléter calcule aussi la netteté et l'exposition, et dit à la fin ce qui reste, et pourquoi",
+  "⇲ Diaporama : « Modifier tous les points » est placé juste après les fantômes, et les réglages animés sont réunis dans un cadre à droite",
   "— 5.3.2 —",
   "🛡 Doublons purs, correction importante : le contenu est comparé pour chaque copie avant de l'effacer. Dans la 5.3.0, il ne l'était que pour la première d'un lot ; les suivantes étaient comparées d'après leurs vignettes. Si vous avez effacé des doublons avec la 5.3.0, contrôlez votre corbeille avant de la vider",
   "🗑 Effacement beaucoup plus rapide : plusieurs photos vérifiées en même temps, et envoyées dans la corbeille par paquets",
@@ -23,14 +34,11 @@
   "▤ Piles : dans la grille, une série de photos semblables n'occupe qu'une place, la meilleure dessus",
   "🧩 Piles : critères combinés (temps, distance, ressemblance, dossier, versions), à garder sous un nom",
   "✋ Piles : empiler à la main (Ctrl + G), choisir la photo du dessus, sortir une photo, défaire une pile",
-  "🎞 Rafales : des photos prises dans la même seconde, dont le nom commence par une date, ne sont plus prises pour des versions d'une même photo",
-  "— 5.2.1 —",
-  "▶ Tout compléter : les visages, les doublons et la recherche par le sens passent en premier, les positions en dernier ; le travail reprend tout de suite après un redémarrage",
-  "👁 La barre du haut affiche toujours l'étape en cours, même pendant la préparation et la recherche des positions, avec l'avancement"
+  "🎞 Rafales : des photos prises dans la même seconde, dont le nom commence par une date, ne sont plus prises pour des versions d'une même photo"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.3.2/PhotoTagger.zip",
- "sha256": "1edb536343eff3bd620ebbe39b2e845ea83e5e841deadd16990c6cb1655907f0",
- "size": 256877199,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.4.0/PhotoTagger.zip",
+ "sha256": "e16e19f719ef3cca9439cd03740c9c23fb5092380f3b0155288dfc8cc889a395",
+ "size": 257409224,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -53,7 +61,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.3.2.json.gz",
-  "sha256": "3ef865ed3cb5068fab0ced864667e29f1e774aa6c72004528a5385b882b9935b"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.4.0.json.gz",
+  "sha256": "c81681c683e31a034c367c4fcb5deeec6da09cee6a5973f6245f587ce6c0a35b"
  }
 }
