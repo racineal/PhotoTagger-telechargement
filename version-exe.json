@@ -1,7 +1,20 @@
 {
- "version": "5.1.0",
+ "version": "5.2.0",
  "date": "27 décembre 2026",
  "notes": [
+  "— 5.2.0 —",
+  "⇲ Diaporama : changer toute une animation d'un coup ; déplacer ou agrandir l'image emporte tous ses points clés",
+  "⇄ Diaporama : inverser un mouvement en un clic, ou une vignette sur deux dans toute la sélection",
+  "⏱ Diaporama : les arrivées et les départs gardent leur durée quand la vignette change de longueur, même convertis en points clés",
+  "☰ Diaporama : titres ligne par ligne, et listes avec points, tirets, coches, étoiles ou numéros",
+  "🖌 Diaporama : chaque style de vignette a ses variantes (miroir, haut et bas, mouvement inversé, autre fond) ; thèmes et montage automatique les alternent",
+  "⚡ Export : plusieurs formats vidéo en une seule passe ; chaque photo n'est lue qu'une fois, le son n'est mixé qu'une fois",
+  "♪ Musiques : une étiquette signale les morceaux déjà utilisés, avec le nom des diaporamas ; ordre « Jamais utilisés d'abord »",
+  "🏭 Livre photo : les six formats WhiteWall, en papier jet d'encre et en papier photo à plat, avec leurs règles et l'assistant de commande",
+  "🔗 Livre photo : styles de texte liés ; changer la police d'une légende change toutes les légendes",
+  "〰 Livre photo : texte en cercle, en vague ou en montée douce, en plus de l'arc",
+  "🔠 Livre photo : typographie fine ; ligatures, variantes de lettres, petites capitales, chiffres anciens, écart réglable entre deux lettres",
+  "🔍 Zoom de l'interface : les grandes fenêtres (doublons, visages, listes) tiennent toujours dans l'écran ; le bouton « Effacer les copies » ne sort plus par le bas",
   "— 5.1.0 —",
   "🔄 Mise à jour ou redémarrage à distance : PhotoTagger s'installe et redémarre seul quand l'éditeur le demande, même si personne n'est devant le PC",
   "▶ Reprise du travail : « Tout compléter », indexation, analyse par l'IA, visages, doublons… repartent là où ils en étaient",
@@ -15,18 +28,11 @@
   "🖼 Photos à contrôler : « Essayer de nouveau » rouvre les fichiers non affichables et crée leur vignette",
   "⭕ Photos à contrôler : les fichiers vides (0 octet) sont signalés à part",
   "✓ Tableau de bord : un dossier terminé indique « Complet », avec une barre bleue, au lieu de rester à 99,9 %",
-  "🖥 Deuxième écran : sa fenêtre ne refait plus les calculs du tableau de bord",
-  "— 5.0.8 —",
-  "📤 Exporter depuis toutes les vues : clic droit sur n'importe quelle photo, dans l'Explorer, la photo agrandie, le diaporama, le livre photo et la planche contact",
-  "⚙ Paramétrer › Types d'export : créez les vôtres. JPEG, TIFF 8 ou 16 bits, PNG ou copie exacte, avec ou sans profil de couleur, aux dimensions voulues",
-  "📂 Montrer dans l'explorateur de fichiers, partout aussi : Directory Opus ou l'Explorateur Windows s'ouvre sur la photo",
-  "🛡 PhotoTagger ne se ferme plus quand la carte graphique échoue pendant une analyse : ces calculs se font dans un petit programme à part, relancé tout seul",
-  "🔧 Réglages : deux changements enregistrés au même instant ne s'effacent plus l'un l'autre, et un fichier de réglages momentanément illisible n'est plus jamais remplacé",
-  "🙂 Visages : le clic droit ouvre maintenant un menu ; « Sortir ce visage » est en tête"
+  "🖥 Deuxième écran : sa fenêtre ne refait plus les calculs du tableau de bord"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.1.0/PhotoTagger.zip",
- "sha256": "900d61ffad4a4af25794e07e1b792511deade196903612c4d9342784ceb867e0",
- "size": 250818816,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.2.0/PhotoTagger.zip",
+ "sha256": "7f8272b0470c8f9df2910a9fbcab0ebe4347138528de20e5f62e70cdb248716e",
+ "size": 252694954,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -49,7 +55,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.1.0.json.gz",
-  "sha256": "0e1bf316640d39dac75f06316f97990d14e1803279c7845727f6db60c975ea18"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.2.0.json.gz",
+  "sha256": "81bfc1295128a5527acb6b60d9d60c82bd507f62dded60e5890ea56583fe5087"
  }
 }
