@@ -1,7 +1,15 @@
 {
- "version": "5.0.8",
- "date": "26 décembre 2026",
+ "version": "5.0.9",
+ "date": "27 décembre 2026",
  "notes": [
+  "— 5.0.9 —",
+  "⚡ Bien plus rapide sur les grandes photothèques : le relevé des vignettes, refait sans cesse, est maintenant gardé en mémoire. Le tableau de bord et « Photos à contrôler » s'ouvrent vite",
+  "📂 Photos à contrôler : sur chaque ligne, « Voir dans l'explorateur » ouvre le bon dossier avec le fichier déjà sélectionné, dans Directory Opus ou l'Explorateur Windows",
+  "🖼 Documents Photoshop (PSD, PSB) en 16 et 32 bits, HDR et panoramas en DNG : PhotoTagger sait maintenant les afficher",
+  "🖼 Photos à contrôler : « Essayer de nouveau » rouvre les fichiers non affichables et crée leur vignette",
+  "⭕ Photos à contrôler : les fichiers vides (0 octet) sont signalés à part",
+  "✓ Tableau de bord : un dossier terminé indique « Complet », avec une barre bleue, au lieu de rester à 99,9 %",
+  "🖥 Deuxième écran : sa fenêtre ne refait plus les calculs du tableau de bord",
   "— 5.0.8 —",
   "📤 Exporter depuis toutes les vues : clic droit sur n'importe quelle photo, dans l'Explorer, la photo agrandie, le diaporama, le livre photo et la planche contact",
   "⚙ Paramétrer › Types d'export : créez les vôtres. JPEG, TIFF 8 ou 16 bits, PNG ou copie exacte, avec ou sans profil de couleur, aux dimensions voulues",
@@ -13,17 +21,11 @@
   "⚡ PhotoTagger ne ralentit plus au fil des heures : pendant une longue indexation, le journal de l'index grossissait sans fin (plusieurs gigaoctets) et chaque lecture devait le parcourir. Il est maintenant rangé en continu",
   "🔎 Recherches, carte, indexation et analyses gardent la même vitesse du début à la fin d'une longue opération",
   "🗺 Carte géographique : elle s'ouvre tout de suite, sans attendre la liste des photos",
-  "💾 Moins de place occupée sur le disque pendant les longues opérations",
-  "— 5.0.6 —",
-  "🔧 Diaporama : les photos rétrécissaient après plusieurs changements de forme de la vidéo (16:9, 21:9, 2:3…). Revenir à la forme de départ redonne maintenant exactement votre composition",
-  "🎞 Même image à toutes les résolutions, de 720p à 8K : mêmes tailles, mêmes places, simplement plus de points",
-  "🌫 Le flou des fonds et des photos garde la même force à toutes les résolutions",
-  "🎬 Un message annonce tout changement de forme, et les flèches du clavier ne peuvent plus la changer par mégarde",
-  "🕘 Nouveau : Fichier › Copies automatiques. Rouvrez une copie faite pendant votre travail, ou reprenez seulement la taille de ses photos en gardant vos titres et réglages"
+  "💾 Moins de place occupée sur le disque pendant les longues opérations"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.0.8/PhotoTagger.zip",
- "sha256": "3e62e76854eef4d95ab577cd8b48a1423dffc4c59356a9a46d24d9adca30d109",
- "size": 250146094,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.0.9/PhotoTagger.zip",
+ "sha256": "16f3b8a5ac7a219963b425c1896594d3db80317b1c4ac7546f70cfd593f31893",
+ "size": 250574593,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -46,7 +48,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.0.8.json.gz",
-  "sha256": "05c14dce0c4a6b45cb12e18ac9bbd83982745d9dd1c025bfacd9b96fac601af2"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.0.9.json.gz",
+  "sha256": "58bfa30b1267edd59cc4236c02d991c6af49462f913208c5e1678d800519147b"
  }
 }
