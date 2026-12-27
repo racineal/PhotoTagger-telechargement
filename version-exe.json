@@ -1,7 +1,17 @@
 {
- "version": "5.2.1",
+ "version": "5.3.0",
  "date": "27 décembre 2026",
  "notes": [
+  "— 5.3.0 —",
+  "👯 Doublons : une seule fenêtre, depuis le tableau de bord ou l'Explorer, en quatre parties : doublons purs, même photo dans une autre taille, même photo retouchée, photos très proches",
+  "⚙ Doublons : vos propres règles, dans l'ordre que vous voulez, pour choisir l'exemplaire gardé ; essai sur vos vrais doublons, export et import",
+  "💬 Doublons : la raison du choix est écrite sous chaque exemplaire",
+  "🎚 Doublons : curseur de strict à large pour les versions retouchées et les photos très proches ; rien n'y est coché d'avance",
+  "🛡 Doublons : une version plus petite n'est effacée qu'après vérification du cadrage et de l'image ; un RAW n'est jamais effacé au profit d'un JPEG",
+  "▤ Piles : dans la grille, une série de photos semblables n'occupe qu'une place, la meilleure dessus",
+  "🧩 Piles : critères combinés (temps, distance, ressemblance, dossier, versions), à garder sous un nom",
+  "✋ Piles : empiler à la main (Ctrl + G), choisir la photo du dessus, sortir une photo, défaire une pile",
+  "🎞 Rafales : des photos prises dans la même seconde, dont le nom commence par une date, ne sont plus prises pour des versions d'une même photo",
   "— 5.2.1 —",
   "▶ Tout compléter : les visages, les doublons et la recherche par le sens passent en premier, les positions en dernier ; le travail reprend tout de suite après un redémarrage",
   "👁 La barre du haut affiche toujours l'étape en cours, même pendant la préparation et la recherche des positions, avec l'avancement",
@@ -17,17 +27,11 @@
   "🔗 Livre photo : styles de texte liés ; changer la police d'une légende change toutes les légendes",
   "〰 Livre photo : texte en cercle, en vague ou en montée douce, en plus de l'arc",
   "🔠 Livre photo : typographie fine ; ligatures, variantes de lettres, petites capitales, chiffres anciens, écart réglable entre deux lettres",
-  "🔍 Zoom de l'interface : les grandes fenêtres (doublons, visages, listes) tiennent toujours dans l'écran ; le bouton « Effacer les copies » ne sort plus par le bas",
-  "— 5.1.0 —",
-  "🔄 Mise à jour ou redémarrage à distance : PhotoTagger s'installe et redémarre seul quand l'éditeur le demande, même si personne n'est devant le PC",
-  "▶ Reprise du travail : « Tout compléter », indexation, analyse par l'IA, visages, doublons… repartent là où ils en étaient",
-  "⏱ Un bandeau prévient 90 secondes avant, avec un report de 15 minutes possible ; un export ou un classement en cours va jusqu'au bout",
-  "💾 Le diaporama, le livre ou la planche contact ouvert est enregistré, puis rouvert",
-  "⚙ Paramétrer › Mises à jour : accepter ou non ces demandes, et code de ce PC"
+  "🔍 Zoom de l'interface : les grandes fenêtres (doublons, visages, listes) tiennent toujours dans l'écran ; le bouton « Effacer les copies » ne sort plus par le bas"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.2.1/PhotoTagger.zip",
- "sha256": "d381e378b17391db227c7c3867e5448f0b829291821398f862be0e8c0f1cd828",
- "size": 252704615,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.3.0/PhotoTagger.zip",
+ "sha256": "d695f44509d3a9a013bf273fbe263fd9895c0424d5ec6e15f61de16338d0b1f1",
+ "size": 256224303,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -50,7 +54,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.2.1.json.gz",
-  "sha256": "c3ef958ca88732387f1da0a6b74166d634f83d11ddd9b4157c1c3adc2f3493f1"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.3.0.json.gz",
+  "sha256": "3751eeb897af6751b837270f59dd16cf3104787ef15440d0e3beca349b9c3d82"
  }
 }
