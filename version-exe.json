@@ -1,7 +1,13 @@
 {
- "version": "5.0.9",
+ "version": "5.1.0",
  "date": "27 décembre 2026",
  "notes": [
+  "— 5.1.0 —",
+  "🔄 Mise à jour ou redémarrage à distance : PhotoTagger s'installe et redémarre seul quand l'éditeur le demande, même si personne n'est devant le PC",
+  "▶ Reprise du travail : « Tout compléter », indexation, analyse par l'IA, visages, doublons… repartent là où ils en étaient",
+  "⏱ Un bandeau prévient 90 secondes avant, avec un report de 15 minutes possible ; un export ou un classement en cours va jusqu'au bout",
+  "💾 Le diaporama, le livre ou la planche contact ouvert est enregistré, puis rouvert",
+  "⚙ Paramétrer › Mises à jour : accepter ou non ces demandes, et code de ce PC",
   "— 5.0.9 —",
   "⚡ Bien plus rapide sur les grandes photothèques : le relevé des vignettes, refait sans cesse, est maintenant gardé en mémoire. Le tableau de bord et « Photos à contrôler » s'ouvrent vite",
   "📂 Photos à contrôler : sur chaque ligne, « Voir dans l'explorateur » ouvre le bon dossier avec le fichier déjà sélectionné, dans Directory Opus ou l'Explorateur Windows",
@@ -16,16 +22,11 @@
   "📂 Montrer dans l'explorateur de fichiers, partout aussi : Directory Opus ou l'Explorateur Windows s'ouvre sur la photo",
   "🛡 PhotoTagger ne se ferme plus quand la carte graphique échoue pendant une analyse : ces calculs se font dans un petit programme à part, relancé tout seul",
   "🔧 Réglages : deux changements enregistrés au même instant ne s'effacent plus l'un l'autre, et un fichier de réglages momentanément illisible n'est plus jamais remplacé",
-  "🙂 Visages : le clic droit ouvre maintenant un menu ; « Sortir ce visage » est en tête",
-  "— 5.0.7 —",
-  "⚡ PhotoTagger ne ralentit plus au fil des heures : pendant une longue indexation, le journal de l'index grossissait sans fin (plusieurs gigaoctets) et chaque lecture devait le parcourir. Il est maintenant rangé en continu",
-  "🔎 Recherches, carte, indexation et analyses gardent la même vitesse du début à la fin d'une longue opération",
-  "🗺 Carte géographique : elle s'ouvre tout de suite, sans attendre la liste des photos",
-  "💾 Moins de place occupée sur le disque pendant les longues opérations"
+  "🙂 Visages : le clic droit ouvre maintenant un menu ; « Sortir ce visage » est en tête"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.0.9/PhotoTagger.zip",
- "sha256": "16f3b8a5ac7a219963b425c1896594d3db80317b1c4ac7546f70cfd593f31893",
- "size": 250574593,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.1.0/PhotoTagger.zip",
+ "sha256": "900d61ffad4a4af25794e07e1b792511deade196903612c4d9342784ceb867e0",
+ "size": 250818816,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -48,7 +49,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.0.9.json.gz",
-  "sha256": "58bfa30b1267edd59cc4236c02d991c6af49462f913208c5e1678d800519147b"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.1.0.json.gz",
+  "sha256": "0e1bf316640d39dac75f06316f97990d14e1803279c7845727f6db60c975ea18"
  }
 }
