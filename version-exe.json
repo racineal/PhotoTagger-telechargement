@@ -1,7 +1,13 @@
 {
- "version": "5.4.0",
+ "version": "5.4.1",
  "date": "27 décembre 2026",
  "notes": [
+  "— 5.4.1 —",
+  "❓ À nommer : un nom n'est proposé que si au moins 60 % des visages du groupe, pris un par un, désignent la même personne. Un groupe mélangé ne reçoit plus de proposition fantaisiste",
+  "🧹 Refaire les groupes sans nom : tous les visages restants sont comparés entre eux. Une personne photographiée quelques fois seulement est retrouvée, même parmi 350 000 visages",
+  "🧼 Tri d'une personne : à partir de 15 visages garantis, eux seuls servent de modèle. Le tri et la fiche donnent maintenant les mêmes visages",
+  "📊 Tableau de bord : la netteté et l'exposition ont leur barre d'avancement",
+  "👥 Personnes : fiches plus lisibles, noms entiers sous les visages, davantage de visages par ligne sur un grand écran",
   "— 5.4.0 —",
   "🙂 Visages : trois écrans clairs. « Personnes », avec un niveau de confiance ; la fiche d'une personne, qui met à part les garantis, les doutes et les erreurs probables ; « À nommer », pour les groupes sans nom",
   "✅ Garantir un visage en un clic, partout où son nom est affiché : un bouclier vert pour les garantis, gris pour les autres",
@@ -24,21 +30,11 @@
   "↕ Grille + réglette : un clic montre un mois, et lui seul ; glisser choisit une période, dessinée entre deux traits foncés avec l'histogramme au travers",
   "📅 Réglette et frise : la période remplit « Pris après le » et « Pris avant le », et ces deux dates dessinent la période",
   "🔄 Mise à jour pendant un travail : il s'arrête proprement, puis reprend tout seul après le redémarrage",
-  "⚡ Doublons et piles : la fenêtre et la grille restent rapides pendant une analyse, les gros calculs ne sont plus refaits",
-  "— 5.3.0 —",
-  "👯 Doublons : une seule fenêtre, depuis le tableau de bord ou l'Explorer, en quatre parties : doublons purs, même photo dans une autre taille, même photo retouchée, photos très proches",
-  "⚙ Doublons : vos propres règles, dans l'ordre que vous voulez, pour choisir l'exemplaire gardé ; essai sur vos vrais doublons, export et import",
-  "💬 Doublons : la raison du choix est écrite sous chaque exemplaire",
-  "🎚 Doublons : curseur de strict à large pour les versions retouchées et les photos très proches ; rien n'y est coché d'avance",
-  "🛡 Doublons : une version plus petite n'est effacée qu'après vérification du cadrage et de l'image ; un RAW n'est jamais effacé au profit d'un JPEG",
-  "▤ Piles : dans la grille, une série de photos semblables n'occupe qu'une place, la meilleure dessus",
-  "🧩 Piles : critères combinés (temps, distance, ressemblance, dossier, versions), à garder sous un nom",
-  "✋ Piles : empiler à la main (Ctrl + G), choisir la photo du dessus, sortir une photo, défaire une pile",
-  "🎞 Rafales : des photos prises dans la même seconde, dont le nom commence par une date, ne sont plus prises pour des versions d'une même photo"
+  "⚡ Doublons et piles : la fenêtre et la grille restent rapides pendant une analyse, les gros calculs ne sont plus refaits"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.4.0/PhotoTagger.zip",
- "sha256": "e16e19f719ef3cca9439cd03740c9c23fb5092380f3b0155288dfc8cc889a395",
- "size": 257409224,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.4.1/PhotoTagger.zip",
+ "sha256": "0d43caeadf0a656f4fe6d2f5b2df27ad75a1cc5ea1e8356087daa513a32dac4e",
+ "size": 257390101,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -61,7 +57,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.4.0.json.gz",
-  "sha256": "c81681c683e31a034c367c4fcb5deeec6da09cee6a5973f6245f587ce6c0a35b"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.4.1.json.gz",
+  "sha256": "9f61a25dc2f670c151595eaa47afc51611fb310396dd9883cb7d41f0b4eb81cc"
  }
 }
