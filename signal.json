@@ -1,13 +1,3 @@
 {
- "signaux": [
-  {
-   "id": "20261227-104518",
-   "action": "relance",
-   "pour": [
-    "ZZZZ-ZZZZ-ZZZZ"
-   ],
-   "le": 1798368318,
-   "jusqu": 1798370046
-  }
- ]
+ "signaux": []
 }
