@@ -1,7 +1,19 @@
 {
- "version": "5.3.0",
+ "version": "5.3.2",
  "date": "27 décembre 2026",
  "notes": [
+  "— 5.3.2 —",
+  "🛡 Doublons purs, correction importante : le contenu est comparé pour chaque copie avant de l'effacer. Dans la 5.3.0, il ne l'était que pour la première d'un lot ; les suivantes étaient comparées d'après leurs vignettes. Si vous avez effacé des doublons avec la 5.3.0, contrôlez votre corbeille avant de la vider",
+  "🗑 Effacement beaucoup plus rapide : plusieurs photos vérifiées en même temps, et envoyées dans la corbeille par paquets",
+  "✋ Glisser une photo, ou toute une sélection, vers un autre logiciel ou un dossier, comme depuis l'explorateur de fichiers : toujours une copie",
+  "📊 Avancement : « 100 % » n'apparaît que lorsque tout est fait, et le même chiffre est affiché partout",
+  "🧠 Tout compléter : les empreintes visuelles et de sens passent avant les visages, sans attendre leur tour",
+  "📅 Calendrier : dans la vue du mois, chaque jour montre de nouveau ses photos et leur nombre",
+  "📋 Clic droit › Copier, ou Ctrl + C : la photo se colle ensuite dans un dossier, un e-mail, WhatsApp ou tout autre logiciel, comme depuis l'explorateur de fichiers",
+  "↕ Grille + réglette : un clic montre un mois, et lui seul ; glisser choisit une période, dessinée entre deux traits foncés avec l'histogramme au travers",
+  "📅 Réglette et frise : la période remplit « Pris après le » et « Pris avant le », et ces deux dates dessinent la période",
+  "🔄 Mise à jour pendant un travail : il s'arrête proprement, puis reprend tout seul après le redémarrage",
+  "⚡ Doublons et piles : la fenêtre et la grille restent rapides pendant une analyse, les gros calculs ne sont plus refaits",
   "— 5.3.0 —",
   "👯 Doublons : une seule fenêtre, depuis le tableau de bord ou l'Explorer, en quatre parties : doublons purs, même photo dans une autre taille, même photo retouchée, photos très proches",
   "⚙ Doublons : vos propres règles, dans l'ordre que vous voulez, pour choisir l'exemplaire gardé ; essai sur vos vrais doublons, export et import",
@@ -14,24 +26,11 @@
   "🎞 Rafales : des photos prises dans la même seconde, dont le nom commence par une date, ne sont plus prises pour des versions d'une même photo",
   "— 5.2.1 —",
   "▶ Tout compléter : les visages, les doublons et la recherche par le sens passent en premier, les positions en dernier ; le travail reprend tout de suite après un redémarrage",
-  "👁 La barre du haut affiche toujours l'étape en cours, même pendant la préparation et la recherche des positions, avec l'avancement",
-  "— 5.2.0 —",
-  "⇲ Diaporama : changer toute une animation d'un coup ; déplacer ou agrandir l'image emporte tous ses points clés",
-  "⇄ Diaporama : inverser un mouvement en un clic, ou une vignette sur deux dans toute la sélection",
-  "⏱ Diaporama : les arrivées et les départs gardent leur durée quand la vignette change de longueur, même convertis en points clés",
-  "☰ Diaporama : titres ligne par ligne, et listes avec points, tirets, coches, étoiles ou numéros",
-  "🖌 Diaporama : chaque style de vignette a ses variantes (miroir, haut et bas, mouvement inversé, autre fond) ; thèmes et montage automatique les alternent",
-  "⚡ Export : plusieurs formats vidéo en une seule passe ; chaque photo n'est lue qu'une fois, le son n'est mixé qu'une fois",
-  "♪ Musiques : une étiquette signale les morceaux déjà utilisés, avec le nom des diaporamas ; ordre « Jamais utilisés d'abord »",
-  "🏭 Livre photo : les six formats WhiteWall, en papier jet d'encre et en papier photo à plat, avec leurs règles et l'assistant de commande",
-  "🔗 Livre photo : styles de texte liés ; changer la police d'une légende change toutes les légendes",
-  "〰 Livre photo : texte en cercle, en vague ou en montée douce, en plus de l'arc",
-  "🔠 Livre photo : typographie fine ; ligatures, variantes de lettres, petites capitales, chiffres anciens, écart réglable entre deux lettres",
-  "🔍 Zoom de l'interface : les grandes fenêtres (doublons, visages, listes) tiennent toujours dans l'écran ; le bouton « Effacer les copies » ne sort plus par le bas"
+  "👁 La barre du haut affiche toujours l'étape en cours, même pendant la préparation et la recherche des positions, avec l'avancement"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.3.0/PhotoTagger.zip",
- "sha256": "d695f44509d3a9a013bf273fbe263fd9895c0424d5ec6e15f61de16338d0b1f1",
- "size": 256224303,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.3.2/PhotoTagger.zip",
+ "sha256": "1edb536343eff3bd620ebbe39b2e845ea83e5e841deadd16990c6cb1655907f0",
+ "size": 256877199,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -54,7 +53,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.3.0.json.gz",
-  "sha256": "3751eeb897af6751b837270f59dd16cf3104787ef15440d0e3beca349b9c3d82"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.3.2.json.gz",
+  "sha256": "3ef865ed3cb5068fab0ced864667e29f1e774aa6c72004528a5385b882b9935b"
  }
 }
