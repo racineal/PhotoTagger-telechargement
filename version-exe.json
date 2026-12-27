@@ -1,7 +1,10 @@
 {
- "version": "5.2.0",
+ "version": "5.2.1",
  "date": "27 décembre 2026",
  "notes": [
+  "— 5.2.1 —",
+  "▶ Tout compléter : les visages, les doublons et la recherche par le sens passent en premier, les positions en dernier ; le travail reprend tout de suite après un redémarrage",
+  "👁 La barre du haut affiche toujours l'étape en cours, même pendant la préparation et la recherche des positions, avec l'avancement",
   "— 5.2.0 —",
   "⇲ Diaporama : changer toute une animation d'un coup ; déplacer ou agrandir l'image emporte tous ses points clés",
   "⇄ Diaporama : inverser un mouvement en un clic, ou une vignette sur deux dans toute la sélection",
@@ -20,19 +23,11 @@
   "▶ Reprise du travail : « Tout compléter », indexation, analyse par l'IA, visages, doublons… repartent là où ils en étaient",
   "⏱ Un bandeau prévient 90 secondes avant, avec un report de 15 minutes possible ; un export ou un classement en cours va jusqu'au bout",
   "💾 Le diaporama, le livre ou la planche contact ouvert est enregistré, puis rouvert",
-  "⚙ Paramétrer › Mises à jour : accepter ou non ces demandes, et code de ce PC",
-  "— 5.0.9 —",
-  "⚡ Bien plus rapide sur les grandes photothèques : le relevé des vignettes, refait sans cesse, est maintenant gardé en mémoire. Le tableau de bord et « Photos à contrôler » s'ouvrent vite",
-  "📂 Photos à contrôler : sur chaque ligne, « Voir dans l'explorateur » ouvre le bon dossier avec le fichier déjà sélectionné, dans Directory Opus ou l'Explorateur Windows",
-  "🖼 Documents Photoshop (PSD, PSB) en 16 et 32 bits, HDR et panoramas en DNG : PhotoTagger sait maintenant les afficher",
-  "🖼 Photos à contrôler : « Essayer de nouveau » rouvre les fichiers non affichables et crée leur vignette",
-  "⭕ Photos à contrôler : les fichiers vides (0 octet) sont signalés à part",
-  "✓ Tableau de bord : un dossier terminé indique « Complet », avec une barre bleue, au lieu de rester à 99,9 %",
-  "🖥 Deuxième écran : sa fenêtre ne refait plus les calculs du tableau de bord"
+  "⚙ Paramétrer › Mises à jour : accepter ou non ces demandes, et code de ce PC"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.2.0/PhotoTagger.zip",
- "sha256": "7f8272b0470c8f9df2910a9fbcab0ebe4347138528de20e5f62e70cdb248716e",
- "size": 252694954,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.2.1/PhotoTagger.zip",
+ "sha256": "d381e378b17391db227c7c3867e5448f0b829291821398f862be0e8c0f1cd828",
+ "size": 252704615,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -55,7 +50,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.2.0.json.gz",
-  "sha256": "81bfc1295128a5527acb6b60d9d60c82bd507f62dded60e5890ea56583fe5087"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.2.1.json.gz",
+  "sha256": "c3ef958ca88732387f1da0a6b74166d634f83d11ddd9b4157c1c3adc2f3493f1"
  }
 }
