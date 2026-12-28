@@ -1,7 +1,13 @@
 {
- "version": "5.4.9",
+ "version": "5.5.0",
  "date": "28 décembre 2026",
  "notes": [
+  "— 5.5.0 —",
+  "🙂 Visages › À nommer : chaque groupe reçoit un nom proposé, « Anonyme 37 ». Le numéro n'appartient qu'à ce visage et ne change jamais",
+  "✓ Garder : un clic valide le nom écrit dans la case. Un clic dans la case efface la proposition, pour taper le vrai nom",
+  "🕰️ Choisir le cercle « Perdu de vue » valide le groupe en un seul geste, sous son nom ou sous « Anonyme 37 »",
+  "✅ Corrigé : un nom en cours de frappe n'est plus validé avant la fin quand l'écran se met à jour",
+  "✅ Corrigé : le bouton qui écrit les noms des personnes dans les photos ne trouvait personne. Les « Anonyme » n'y sont jamais écrits",
   "— 5.4.9 —",
   "🎂 Visages : PhotoTagger tient compte de l'âge. Les photos de la même époque comptent davantage, celles prises à plus de 5 ans d'écart un peu moins",
   "⚙ Paramétrer › Intelligence artificielle › « Visages : tenir compte de l'âge » : deux façons de comparer, expliquées avec un exemple. L'ancienne reste disponible",
@@ -21,16 +27,11 @@
   "— 5.4.7 —",
   "🟢 Visages : « C'est bien… » est désormais un bouton vert, avec le bouclier du visage garanti",
   "🔴 Visages : « Ce n'est pas… » est un bouton rouge, avec exactement la même croix que sur les vignettes",
-  "La croix des vignettes est plus grande et plus lisible. Les mêmes signes servent partout : fiche d'une personne, photo agrandie, carrousel, groupes, détails d'une photo",
-  "— 5.4.6 —",
-  "✅ Corrigé : « Analyses sur ce PC » pouvait rester à 100 % sans jamais finir. L'opération se termine, et la recherche des positions qui suit a son propre avancement",
-  "🎨 Bien régler Capture One : PhotoTagger lit ses préférences sur ce PC, dit ce qui est bien réglé ou à changer, et pourquoi (Paramétrer › Photos et métadonnées)",
-  "✏️ Métadonnées : un avis en direct prévient si Capture One ne verra pas vos changements",
-  "📘 Manuel : les préférences de Capture One expliquées une par une, avec une capture d'écran"
+  "La croix des vignettes est plus grande et plus lisible. Les mêmes signes servent partout : fiche d'une personne, photo agrandie, carrousel, groupes, détails d'une photo"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.4.9/PhotoTagger.zip",
- "sha256": "688fd282d6949bd759c26e466d9f337b93a4dc0bf023a836d49d5cd93b967892",
- "size": 259026375,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.5.0/PhotoTagger.zip",
+ "sha256": "d68660193a55293a8513c5675f1afb5c4313b95943a0254af85c827c6c9f4076",
+ "size": 259073132,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -53,7 +54,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.4.9.json.gz",
-  "sha256": "c2cf625ce8ab9f1303e1aeec43b43fa61d3703a400dff5749e0de7aa92638cd6"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.5.0.json.gz",
+  "sha256": "07d81068b135d1f82bddcc1b05b5df77a9bedfdaa29fdd6c8e58a751008a1c0c"
  }
 }
