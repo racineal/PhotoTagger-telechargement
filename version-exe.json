@@ -1,7 +1,14 @@
 {
- "version": "5.4.8",
+ "version": "5.4.9",
  "date": "28 décembre 2026",
  "notes": [
+  "— 5.4.9 —",
+  "🎂 Visages : PhotoTagger tient compte de l'âge. Les photos de la même époque comptent davantage, celles prises à plus de 5 ans d'écart un peu moins",
+  "⚙ Paramétrer › Intelligence artificielle › « Visages : tenir compte de l'âge » : deux façons de comparer, expliquées avec un exemple. L'ancienne reste disponible",
+  "🗓 Les visages modèles d'une personne sont choisis dans toutes les périodes de sa vie : davantage de visages reconnus, moins d'erreurs",
+  "⚠ Garantis à relire : un bouton Oui et un bouton Non sous chaque visage, ou une seule réponse pour tous. Un visage confirmé n'est plus signalé",
+  "◎ Homogénéité : le chiffre et le verdict sont séparés, pour ne plus lire « 11 % disparate »",
+  "✅ « Ce n'est pas… » fonctionne aussi sur un visage garanti, et « ↶ Annuler » lui rend sa garantie",
   "— 5.4.8 —",
   "◎ Visages › À nommer : un score d'homogénéité sur chaque groupe, de « très homogène » à « disparate »",
   "↕ Les groupes se classent par taille, des moins homogènes aux plus homogènes, ou l'inverse",
@@ -19,17 +26,11 @@
   "✅ Corrigé : « Analyses sur ce PC » pouvait rester à 100 % sans jamais finir. L'opération se termine, et la recherche des positions qui suit a son propre avancement",
   "🎨 Bien régler Capture One : PhotoTagger lit ses préférences sur ce PC, dit ce qui est bien réglé ou à changer, et pourquoi (Paramétrer › Photos et métadonnées)",
   "✏️ Métadonnées : un avis en direct prévient si Capture One ne verra pas vos changements",
-  "📘 Manuel : les préférences de Capture One expliquées une par une, avec une capture d'écran",
-  "— 5.4.5 —",
-  "🖼 Sélection : le cadre lumineux des photos choisies et son halo grandissent avec l'épaisseur des cadres de couleur. Une photo choisie reste bien visible, même avec des cadres très épais",
-  "🏷 Vignettes : type de fichier, état de l'analyse, dimension, étoiles et marqueur ne sont plus cachés par un cadre de couleur épais",
-  "👁 Paramétrer › Charte graphique : l'aperçu montre aussi une photo sélectionnée",
-  "🎨 Couleur posée dans PhotoTagger : le nom et le numéro d'urgence que Capture One lui associe sont écrits ensemble, pour qu'il ne garde pas l'ancienne couleur",
-  "✅ Corrigé : sur un dossier cloud, la limite de 2 000 réglages Capture One lus par passage est bien respectée"
+  "📘 Manuel : les préférences de Capture One expliquées une par une, avec une capture d'écran"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.4.8/PhotoTagger.zip",
- "sha256": "9625c707f6e665dc0bf9045f7ecafccf25a1311f60b264c4678bdaf1be9e9701",
- "size": 258792077,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.4.9/PhotoTagger.zip",
+ "sha256": "688fd282d6949bd759c26e466d9f337b93a4dc0bf023a836d49d5cd93b967892",
+ "size": 259026375,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -52,7 +53,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.4.8.json.gz",
-  "sha256": "2204d552e9935764f4b028b398d02d150760629b835397f61b548f23062c1b6c"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.4.9.json.gz",
+  "sha256": "c2cf625ce8ab9f1303e1aeec43b43fa61d3703a400dff5749e0de7aa92638cd6"
  }
 }
