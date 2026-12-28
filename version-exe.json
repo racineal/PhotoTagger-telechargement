@@ -1,7 +1,12 @@
 {
- "version": "5.5.1",
+ "version": "5.5.2",
  "date": "28 décembre 2026",
  "notes": [
+  "— 5.5.2 —",
+  "📌 Visages : les onglets et les boutons du haut restent en place pendant que les lignes défilent",
+  "🎤 Nouveau cercle « Personne publique »",
+  "🟢 Photo agrandie d'un visage : « C'est bien… » est un bouton vert, comme partout ailleurs. « Ce n'est pas… » dit aussi le nom",
+  "✅ Corrigé : le voile sombre de la photo agrandie débordait sur les boutons et les ternissait",
   "— 5.5.1 —",
   "🧍 Visages : nouveau cercle « Lambda », pour les gens de passage. Comme « Perdu de vue », il valide le groupe en un seul geste",
   "☑ Personnes : les cercles affichés se choisissent avec des cases à cocher, toutes visibles et cumulables. Vos choix sont gardés d'une visite à l'autre",
@@ -19,20 +24,11 @@
   "🗓 Les visages modèles d'une personne sont choisis dans toutes les périodes de sa vie : davantage de visages reconnus, moins d'erreurs",
   "⚠ Garantis à relire : un bouton Oui et un bouton Non sous chaque visage, ou une seule réponse pour tous. Un visage confirmé n'est plus signalé",
   "◎ Homogénéité : le chiffre et le verdict sont séparés, pour ne plus lire « 11 % disparate »",
-  "✅ « Ce n'est pas… » fonctionne aussi sur un visage garanti, et « ↶ Annuler » lui rend sa garantie",
-  "— 5.4.8 —",
-  "◎ Visages › À nommer : un score d'homogénéité sur chaque groupe, de « très homogène » à « disparate »",
-  "↕ Les groupes se classent par taille, des moins homogènes aux plus homogènes, ou l'inverse",
-  "🗑 Défaire les disparates : tous les groupes trop mélangés défaits d'un coup, avec une limite réglable et des exemples. Tout s'annule",
-  "👥 Homonymes : un nom déjà pris propose de réunir les deux groupes, ou de garder deux personnes du même nom",
-  "🕰️ Nouveau cercle « Perdu de vue » : le groupement est validé tel quel, plus rien n'est réclamé. Le cercle se choisit aussi dans À nommer",
-  "📌 Après un nom saisi, les lignes à l'écran restent à leur place",
-  "☑ La case à cocher d'un groupe s'appelle « Choisir » et rejoint les boutons, avec une explication",
-  "↶ La barre « Dernière action » s'efface au bout de 15 secondes ; « ↶ Annuler » reste en haut de la vue Visages. Défaire un groupe s'annule aussi"
+  "✅ « Ce n'est pas… » fonctionne aussi sur un visage garanti, et « ↶ Annuler » lui rend sa garantie"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.5.1/PhotoTagger.zip",
- "sha256": "d3dfc0829df0e433a9645951d43e19792622714f1c77f0be8a7eeed5fa9513fb",
- "size": 259287742,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.5.2/PhotoTagger.zip",
+ "sha256": "0a25af4d4faf55dc4e2b7010490b47f28b0a9e2b382e9acd70b32ef2e00f51de",
+ "size": 259310995,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -55,7 +51,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.5.1.json.gz",
-  "sha256": "c51024367bc807d5d3ddb40bb4e1589cf5e8c139666ede765395b086d8c601d2"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.5.2.json.gz",
+  "sha256": "ea8be5a50c44d040b3aa527a9a715a600cf3afafbef3638e4a7903283ebab414"
  }
 }
