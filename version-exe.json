@@ -1,7 +1,11 @@
 {
- "version": "5.4.6",
+ "version": "5.4.7",
  "date": "28 décembre 2026",
  "notes": [
+  "— 5.4.7 —",
+  "🟢 Visages : « C'est bien… » est désormais un bouton vert, avec le bouclier du visage garanti",
+  "🔴 Visages : « Ce n'est pas… » est un bouton rouge, avec exactement la même croix que sur les vignettes",
+  "La croix des vignettes est plus grande et plus lisible. Les mêmes signes servent partout : fiche d'une personne, photo agrandie, carrousel, groupes, détails d'une photo",
   "— 5.4.6 —",
   "✅ Corrigé : « Analyses sur ce PC » pouvait rester à 100 % sans jamais finir. L'opération se termine, et la recherche des positions qui suit a son propre avancement",
   "🎨 Bien régler Capture One : PhotoTagger lit ses préférences sur ce PC, dit ce qui est bien réglé ou à changer, et pourquoi (Paramétrer › Photos et métadonnées)",
@@ -17,16 +21,11 @@
   "🎨 Sessions Capture One : mots-clés, titre, description, auteur, copyright, lieu et autres textes sont lus directement dans les réglages de la session, sans rien synchroniser ni exporter",
   "🔄 Un changement fait dans une session Capture One est repéré tout seul : dès le retour dans PhotoTagger, toutes les 10 minutes, et après une indexation. Les photos ne sont pas rouvertes",
   "✅ Corrigé : les étoiles et les couleurs posées dans une session Capture One récente n'étaient pas reconnues",
-  "📊 Infographie : les textes de « La photo agrandie » ne sont plus coupés",
-  "— 5.4.3 —",
-  "🙂 Visages : réunir deux fiches de la même personne en glissant l'une sur l'autre. Une fenêtre montre les deux visages, dit s'ils se ressemblent et s'ils sont ensemble sur une même photo, laisse choisir le nom qui reste, et demande votre accord",
-  "↶ Réunir deux personnes s'annule : les deux fiches reviennent exactement comme avant, avec leurs garantis et leurs refus",
-  "⚡ Photo d'un visage : « Ce n'est pas cette personne », « C'est quelqu'un d'autre » et les autres choix répondent aussitôt, l'enregistrement se fait derrière",
-  "💬 « Réunir avec… », dans une fiche, ouvre la même fenêtre"
+  "📊 Infographie : les textes de « La photo agrandie » ne sont plus coupés"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.4.6/PhotoTagger.zip",
- "sha256": "493811cb68dc3be008dc10789e2f2aeaeeee8887904ac94d4eac3579a94176b9",
- "size": 258549558,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.4.7/PhotoTagger.zip",
+ "sha256": "e5c5e36fc3843ea9c6437c17cb531426016a1d51eb5cd8b1684394a96ff6df26",
+ "size": 258524353,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -49,7 +48,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.4.6.json.gz",
-  "sha256": "f7b9551e6779020325b3ac947e9a88c6078423614f86e0bf80ca9ab4348b60d8"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.4.7.json.gz",
+  "sha256": "5e4f5288dbe4c7c09ea020bb69ec1a943ff2804987955ce95ae86eba53bd7e32"
  }
 }
