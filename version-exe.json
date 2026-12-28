@@ -1,7 +1,16 @@
 {
- "version": "5.4.7",
+ "version": "5.4.8",
  "date": "28 décembre 2026",
  "notes": [
+  "— 5.4.8 —",
+  "◎ Visages › À nommer : un score d'homogénéité sur chaque groupe, de « très homogène » à « disparate »",
+  "↕ Les groupes se classent par taille, des moins homogènes aux plus homogènes, ou l'inverse",
+  "🗑 Défaire les disparates : tous les groupes trop mélangés défaits d'un coup, avec une limite réglable et des exemples. Tout s'annule",
+  "👥 Homonymes : un nom déjà pris propose de réunir les deux groupes, ou de garder deux personnes du même nom",
+  "🕰️ Nouveau cercle « Perdu de vue » : le groupement est validé tel quel, plus rien n'est réclamé. Le cercle se choisit aussi dans À nommer",
+  "📌 Après un nom saisi, les lignes à l'écran restent à leur place",
+  "☑ La case à cocher d'un groupe s'appelle « Choisir » et rejoint les boutons, avec une explication",
+  "↶ La barre « Dernière action » s'efface au bout de 15 secondes ; « ↶ Annuler » reste en haut de la vue Visages. Défaire un groupe s'annule aussi",
   "— 5.4.7 —",
   "🟢 Visages : « C'est bien… » est désormais un bouton vert, avec le bouclier du visage garanti",
   "🔴 Visages : « Ce n'est pas… » est un bouton rouge, avec exactement la même croix que sur les vignettes",
@@ -16,16 +25,11 @@
   "🏷 Vignettes : type de fichier, état de l'analyse, dimension, étoiles et marqueur ne sont plus cachés par un cadre de couleur épais",
   "👁 Paramétrer › Charte graphique : l'aperçu montre aussi une photo sélectionnée",
   "🎨 Couleur posée dans PhotoTagger : le nom et le numéro d'urgence que Capture One lui associe sont écrits ensemble, pour qu'il ne garde pas l'ancienne couleur",
-  "✅ Corrigé : sur un dossier cloud, la limite de 2 000 réglages Capture One lus par passage est bien respectée",
-  "— 5.4.4 —",
-  "🎨 Sessions Capture One : mots-clés, titre, description, auteur, copyright, lieu et autres textes sont lus directement dans les réglages de la session, sans rien synchroniser ni exporter",
-  "🔄 Un changement fait dans une session Capture One est repéré tout seul : dès le retour dans PhotoTagger, toutes les 10 minutes, et après une indexation. Les photos ne sont pas rouvertes",
-  "✅ Corrigé : les étoiles et les couleurs posées dans une session Capture One récente n'étaient pas reconnues",
-  "📊 Infographie : les textes de « La photo agrandie » ne sont plus coupés"
+  "✅ Corrigé : sur un dossier cloud, la limite de 2 000 réglages Capture One lus par passage est bien respectée"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.4.7/PhotoTagger.zip",
- "sha256": "e5c5e36fc3843ea9c6437c17cb531426016a1d51eb5cd8b1684394a96ff6df26",
- "size": 258524353,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.4.8/PhotoTagger.zip",
+ "sha256": "9625c707f6e665dc0bf9045f7ecafccf25a1311f60b264c4678bdaf1be9e9701",
+ "size": 258792077,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -48,7 +52,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.4.7.json.gz",
-  "sha256": "5e4f5288dbe4c7c09ea020bb69ec1a943ff2804987955ce95ae86eba53bd7e32"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.4.8.json.gz",
+  "sha256": "2204d552e9935764f4b028b398d02d150760629b835397f61b548f23062c1b6c"
  }
 }
