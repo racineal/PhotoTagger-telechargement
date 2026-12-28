@@ -1,7 +1,12 @@
 {
- "version": "5.4.5",
+ "version": "5.4.6",
  "date": "28 décembre 2026",
  "notes": [
+  "— 5.4.6 —",
+  "✅ Corrigé : « Analyses sur ce PC » pouvait rester à 100 % sans jamais finir. L'opération se termine, et la recherche des positions qui suit a son propre avancement",
+  "🎨 Bien régler Capture One : PhotoTagger lit ses préférences sur ce PC, dit ce qui est bien réglé ou à changer, et pourquoi (Paramétrer › Photos et métadonnées)",
+  "✏️ Métadonnées : un avis en direct prévient si Capture One ne verra pas vos changements",
+  "📘 Manuel : les préférences de Capture One expliquées une par une, avec une capture d'écran",
   "— 5.4.5 —",
   "🖼 Sélection : le cadre lumineux des photos choisies et son halo grandissent avec l'épaisseur des cadres de couleur. Une photo choisie reste bien visible, même avec des cadres très épais",
   "🏷 Vignettes : type de fichier, état de l'analyse, dimension, étoiles et marqueur ne sont plus cachés par un cadre de couleur épais",
@@ -17,17 +22,11 @@
   "🙂 Visages : réunir deux fiches de la même personne en glissant l'une sur l'autre. Une fenêtre montre les deux visages, dit s'ils se ressemblent et s'ils sont ensemble sur une même photo, laisse choisir le nom qui reste, et demande votre accord",
   "↶ Réunir deux personnes s'annule : les deux fiches reviennent exactement comme avant, avec leurs garantis et leurs refus",
   "⚡ Photo d'un visage : « Ce n'est pas cette personne », « C'est quelqu'un d'autre » et les autres choix répondent aussitôt, l'enregistrement se fait derrière",
-  "💬 « Réunir avec… », dans une fiche, ouvre la même fenêtre",
-  "— 5.4.2 —",
-  "⚡ Visages : écran bien plus rapide avec des dizaines de milliers de groupes. Ouvrir un visage, garantir et avancer dans le carrousel ne font plus attendre",
-  "🙂 Visages : une seule barre d'actions à la fois, en bas de l'écran. Elle dit toujours ce qui est choisi, et ne passe plus par-dessus une fenêtre ouverte",
-  "✔ Des groupes cochés dans « À nommer » ne restent plus cochés quand vous ouvrez une fiche ou changez d'écran",
-  "💬 Boutons des groupes plus clairs : « Je ne les connais pas », « Défaire », « Annuler le choix »",
-  "🧼 Tri d'une personne : les visages retrouvés dans de petits groupes sans nom sont réunis dans un seul bloc, au lieu d'un bloc par visage"
+  "💬 « Réunir avec… », dans une fiche, ouvre la même fenêtre"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.4.5/PhotoTagger.zip",
- "sha256": "dd03843a669d7c150074d360e53820ea9c210e69858209bf269812b582fafd94",
- "size": 257836051,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.4.6/PhotoTagger.zip",
+ "sha256": "493811cb68dc3be008dc10789e2f2aeaeeee8887904ac94d4eac3579a94176b9",
+ "size": 258549558,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -50,7 +49,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.4.5.json.gz",
-  "sha256": "3a9181946f072dd93969a493806c5dce22578154b6930c419fd14505c8f1e3b5"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.4.6.json.gz",
+  "sha256": "f7b9551e6779020325b3ac947e9a88c6078423614f86e0bf80ca9ab4348b60d8"
  }
 }
