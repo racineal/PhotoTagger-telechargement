@@ -1,7 +1,13 @@
 {
- "version": "5.4.1",
- "date": "27 décembre 2026",
+ "version": "5.4.2",
+ "date": "28 décembre 2026",
  "notes": [
+  "— 5.4.2 —",
+  "⚡ Visages : écran bien plus rapide avec des dizaines de milliers de groupes. Ouvrir un visage, garantir et avancer dans le carrousel ne font plus attendre",
+  "🙂 Visages : une seule barre d'actions à la fois, en bas de l'écran. Elle dit toujours ce qui est choisi, et ne passe plus par-dessus une fenêtre ouverte",
+  "✔ Des groupes cochés dans « À nommer » ne restent plus cochés quand vous ouvrez une fiche ou changez d'écran",
+  "💬 Boutons des groupes plus clairs : « Je ne les connais pas », « Défaire », « Annuler le choix »",
+  "🧼 Tri d'une personne : les visages retrouvés dans de petits groupes sans nom sont réunis dans un seul bloc, au lieu d'un bloc par visage",
   "— 5.4.1 —",
   "❓ À nommer : un nom n'est proposé que si au moins 60 % des visages du groupe, pris un par un, désignent la même personne. Un groupe mélangé ne reçoit plus de proposition fantaisiste",
   "🧹 Refaire les groupes sans nom : tous les visages restants sont comparés entre eux. Une personne photographiée quelques fois seulement est retrouvée, même parmi 350 000 visages",
@@ -18,23 +24,11 @@
   "✍ Une seule écriture dans vos photos, après un écran de contrôle : dossiers à cocher, volume à renvoyer au cloud, limite par départ. Les noms des personnes restent à part",
   "📍 Deux fichiers de la même prise, dont un seul connaît le lieu : l'autre reçoit sa position",
   "▶ Tout compléter calcule aussi la netteté et l'exposition, et dit à la fin ce qui reste, et pourquoi",
-  "⇲ Diaporama : « Modifier tous les points » est placé juste après les fantômes, et les réglages animés sont réunis dans un cadre à droite",
-  "— 5.3.2 —",
-  "🛡 Doublons purs, correction importante : le contenu est comparé pour chaque copie avant de l'effacer. Dans la 5.3.0, il ne l'était que pour la première d'un lot ; les suivantes étaient comparées d'après leurs vignettes. Si vous avez effacé des doublons avec la 5.3.0, contrôlez votre corbeille avant de la vider",
-  "🗑 Effacement beaucoup plus rapide : plusieurs photos vérifiées en même temps, et envoyées dans la corbeille par paquets",
-  "✋ Glisser une photo, ou toute une sélection, vers un autre logiciel ou un dossier, comme depuis l'explorateur de fichiers : toujours une copie",
-  "📊 Avancement : « 100 % » n'apparaît que lorsque tout est fait, et le même chiffre est affiché partout",
-  "🧠 Tout compléter : les empreintes visuelles et de sens passent avant les visages, sans attendre leur tour",
-  "📅 Calendrier : dans la vue du mois, chaque jour montre de nouveau ses photos et leur nombre",
-  "📋 Clic droit › Copier, ou Ctrl + C : la photo se colle ensuite dans un dossier, un e-mail, WhatsApp ou tout autre logiciel, comme depuis l'explorateur de fichiers",
-  "↕ Grille + réglette : un clic montre un mois, et lui seul ; glisser choisit une période, dessinée entre deux traits foncés avec l'histogramme au travers",
-  "📅 Réglette et frise : la période remplit « Pris après le » et « Pris avant le », et ces deux dates dessinent la période",
-  "🔄 Mise à jour pendant un travail : il s'arrête proprement, puis reprend tout seul après le redémarrage",
-  "⚡ Doublons et piles : la fenêtre et la grille restent rapides pendant une analyse, les gros calculs ne sont plus refaits"
+  "⇲ Diaporama : « Modifier tous les points » est placé juste après les fantômes, et les réglages animés sont réunis dans un cadre à droite"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.4.1/PhotoTagger.zip",
- "sha256": "0d43caeadf0a656f4fe6d2f5b2df27ad75a1cc5ea1e8356087daa513a32dac4e",
- "size": 257390101,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.4.2/PhotoTagger.zip",
+ "sha256": "a8a4ea370c45641beb819039e33ec47c7ceafd96ced0c05554efde096906e979",
+ "size": 257416211,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -57,7 +51,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.4.1.json.gz",
-  "sha256": "9f61a25dc2f670c151595eaa47afc51611fb310396dd9883cb7d41f0b4eb81cc"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.4.2.json.gz",
+  "sha256": "940af7edf52cadab5834081c62fd80719e4d917c94db34591e5dc8908dd18647"
  }
 }
