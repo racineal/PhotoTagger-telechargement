@@ -1,7 +1,13 @@
 {
- "version": "5.4.4",
+ "version": "5.4.5",
  "date": "28 décembre 2026",
  "notes": [
+  "— 5.4.5 —",
+  "🖼 Sélection : le cadre lumineux des photos choisies et son halo grandissent avec l'épaisseur des cadres de couleur. Une photo choisie reste bien visible, même avec des cadres très épais",
+  "🏷 Vignettes : type de fichier, état de l'analyse, dimension, étoiles et marqueur ne sont plus cachés par un cadre de couleur épais",
+  "👁 Paramétrer › Charte graphique : l'aperçu montre aussi une photo sélectionnée",
+  "🎨 Couleur posée dans PhotoTagger : le nom et le numéro d'urgence que Capture One lui associe sont écrits ensemble, pour qu'il ne garde pas l'ancienne couleur",
+  "✅ Corrigé : sur un dossier cloud, la limite de 2 000 réglages Capture One lus par passage est bien respectée",
   "— 5.4.4 —",
   "🎨 Sessions Capture One : mots-clés, titre, description, auteur, copyright, lieu et autres textes sont lus directement dans les réglages de la session, sans rien synchroniser ni exporter",
   "🔄 Un changement fait dans une session Capture One est repéré tout seul : dès le retour dans PhotoTagger, toutes les 10 minutes, et après une indexation. Les photos ne sont pas rouvertes",
@@ -17,17 +23,11 @@
   "🙂 Visages : une seule barre d'actions à la fois, en bas de l'écran. Elle dit toujours ce qui est choisi, et ne passe plus par-dessus une fenêtre ouverte",
   "✔ Des groupes cochés dans « À nommer » ne restent plus cochés quand vous ouvrez une fiche ou changez d'écran",
   "💬 Boutons des groupes plus clairs : « Je ne les connais pas », « Défaire », « Annuler le choix »",
-  "🧼 Tri d'une personne : les visages retrouvés dans de petits groupes sans nom sont réunis dans un seul bloc, au lieu d'un bloc par visage",
-  "— 5.4.1 —",
-  "❓ À nommer : un nom n'est proposé que si au moins 60 % des visages du groupe, pris un par un, désignent la même personne. Un groupe mélangé ne reçoit plus de proposition fantaisiste",
-  "🧹 Refaire les groupes sans nom : tous les visages restants sont comparés entre eux. Une personne photographiée quelques fois seulement est retrouvée, même parmi 350 000 visages",
-  "🧼 Tri d'une personne : à partir de 15 visages garantis, eux seuls servent de modèle. Le tri et la fiche donnent maintenant les mêmes visages",
-  "📊 Tableau de bord : la netteté et l'exposition ont leur barre d'avancement",
-  "👥 Personnes : fiches plus lisibles, noms entiers sous les visages, davantage de visages par ligne sur un grand écran"
+  "🧼 Tri d'une personne : les visages retrouvés dans de petits groupes sans nom sont réunis dans un seul bloc, au lieu d'un bloc par visage"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.4.4/PhotoTagger.zip",
- "sha256": "94b51838340dbd7d74f320951fce8050c87d4e58628ab0c7b10e18c292fedc8c",
- "size": 257808866,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.4.5/PhotoTagger.zip",
+ "sha256": "dd03843a669d7c150074d360e53820ea9c210e69858209bf269812b582fafd94",
+ "size": 257836051,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -50,7 +50,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.4.4.json.gz",
-  "sha256": "cf8577244b24ced3b8ae2c461dd9b0619d518f384bfb554cdf8a9cc15743ad0a"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.4.5.json.gz",
+  "sha256": "3a9181946f072dd93969a493806c5dce22578154b6930c419fd14505c8f1e3b5"
  }
 }
