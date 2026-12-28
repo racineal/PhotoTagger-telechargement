@@ -1,7 +1,10 @@
 {
- "version": "5.5.3",
+ "version": "5.5.4",
  "date": "28 décembre 2026",
  "notes": [
+  "— 5.5.4 —",
+  "⚡ Effacement des doublons plus rapide dans un dossier cloud : les extraits des deux fichiers sont lus ensemble, et les photos suivantes sont vérifiées pendant que les précédentes partent dans la corbeille. Les vérifications sont les mêmes",
+  "✅ Corrigé : après une mise à jour, l'analyse par l'IA ne reprenait pas s'il ne restait qu'elle à faire",
   "— 5.5.3 —",
   "🪄 Une seule analyse par prise de vue : le RAW, le DNG, le JPEG et l'export d'une même photo ne passent plus qu'une fois devant l'IA. Les mots-clés, la note et l'avis sont recopiés sur les autres fichiers. Réglage dans le tableau de bord, coché au départ",
   "🖼 Une version recadrée, en noir et blanc ou très retouchée garde sa propre analyse, comme chaque photo d'une rafale",
@@ -16,17 +19,11 @@
   "🧍 Visages : nouveau cercle « Lambda », pour les gens de passage. Comme « Perdu de vue », il valide le groupe en un seul geste",
   "☑ Personnes : les cercles affichés se choisissent avec des cases à cocher, toutes visibles et cumulables. Vos choix sont gardés d'une visite à l'autre",
   "👪 Ranger par cercles : à gauche les personnes sans cercle, à droite les cercles. Choisissez un ou plusieurs noms et glissez-les",
-  "↶ La barre « Dernière action » ne revient plus après un simple nom saisi",
-  "— 5.5.0 —",
-  "🙂 Visages › À nommer : chaque groupe reçoit un nom proposé, « Anonyme 37 ». Le numéro n'appartient qu'à ce visage et ne change jamais",
-  "✓ Garder : un clic valide le nom écrit dans la case. Un clic dans la case efface la proposition, pour taper le vrai nom",
-  "🕰️ Choisir le cercle « Perdu de vue » valide le groupe en un seul geste, sous son nom ou sous « Anonyme 37 »",
-  "✅ Corrigé : un nom en cours de frappe n'est plus validé avant la fin quand l'écran se met à jour",
-  "✅ Corrigé : le bouton qui écrit les noms des personnes dans les photos ne trouvait personne. Les « Anonyme » n'y sont jamais écrits"
+  "↶ La barre « Dernière action » ne revient plus après un simple nom saisi"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.5.3/PhotoTagger.zip",
- "sha256": "806cde55bc5b7ae4253cb620ba1cb3c4568a12351f272d3b69b180b38824185f",
- "size": 259491797,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.5.4/PhotoTagger.zip",
+ "sha256": "35f2281f1d4141eee2e3d1c0ca964765813dd7b7d8869760bd415f6c3ed0b8c6",
+ "size": 259527228,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -49,7 +46,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.5.3.json.gz",
-  "sha256": "2781f993c8e903a0827f5b74e2dcb1453c792c96b92818b124790063b8fcf208"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.5.4.json.gz",
+  "sha256": "325361e6acecff5e2ea530e8ada9ff8838d59a1abd380c9a70c6b9524796e58e"
  }
 }
