@@ -1,7 +1,12 @@
 {
- "version": "5.4.3",
+ "version": "5.4.4",
  "date": "28 décembre 2026",
  "notes": [
+  "— 5.4.4 —",
+  "🎨 Sessions Capture One : mots-clés, titre, description, auteur, copyright, lieu et autres textes sont lus directement dans les réglages de la session, sans rien synchroniser ni exporter",
+  "🔄 Un changement fait dans une session Capture One est repéré tout seul : dès le retour dans PhotoTagger, toutes les 10 minutes, et après une indexation. Les photos ne sont pas rouvertes",
+  "✅ Corrigé : les étoiles et les couleurs posées dans une session Capture One récente n'étaient pas reconnues",
+  "📊 Infographie : les textes de « La photo agrandie » ne sont plus coupés",
   "— 5.4.3 —",
   "🙂 Visages : réunir deux fiches de la même personne en glissant l'une sur l'autre. Une fenêtre montre les deux visages, dit s'ils se ressemblent et s'ils sont ensemble sur une même photo, laisse choisir le nom qui reste, et demande votre accord",
   "↶ Réunir deux personnes s'annule : les deux fiches reviennent exactement comme avant, avec leurs garantis et leurs refus",
@@ -18,22 +23,11 @@
   "🧹 Refaire les groupes sans nom : tous les visages restants sont comparés entre eux. Une personne photographiée quelques fois seulement est retrouvée, même parmi 350 000 visages",
   "🧼 Tri d'une personne : à partir de 15 visages garantis, eux seuls servent de modèle. Le tri et la fiche donnent maintenant les mêmes visages",
   "📊 Tableau de bord : la netteté et l'exposition ont leur barre d'avancement",
-  "👥 Personnes : fiches plus lisibles, noms entiers sous les visages, davantage de visages par ligne sur un grand écran",
-  "— 5.4.0 —",
-  "🙂 Visages : trois écrans clairs. « Personnes », avec un niveau de confiance ; la fiche d'une personne, qui met à part les garantis, les doutes et les erreurs probables ; « À nommer », pour les groupes sans nom",
-  "✅ Garantir un visage en un clic, partout où son nom est affiché : un bouclier vert pour les garantis, gris pour les autres",
-  "✕ Un visage écarté repousse ceux qui lui ressemblent. Un refus est retenu tout de suite, et après trois refus dans un groupe sans nom, plus rien de ce groupe n'est proposé pour cette personne",
-  "🎠 Carrousel plus grand : à gauche ce que vous venez de voir, avec vos réponses ; à droite ce qui arrive. L'ordre ne change plus, un même cliché n'est montré qu'une fois, et une réponse se change d'un clic",
-  "🧹 Refaire les groupes sans nom : tous les « Visage 12 » sont défaits d'un coup, puis reformés plus strictement. Les personnes nommées ne bougent pas, et tout s'annule",
-  "💬 Des boutons en phrases claires : « C'est bien elle », « Ce n'est pas elle », « C'est quelqu'un d'autre »",
-  "✍ Une seule écriture dans vos photos, après un écran de contrôle : dossiers à cocher, volume à renvoyer au cloud, limite par départ. Les noms des personnes restent à part",
-  "📍 Deux fichiers de la même prise, dont un seul connaît le lieu : l'autre reçoit sa position",
-  "▶ Tout compléter calcule aussi la netteté et l'exposition, et dit à la fin ce qui reste, et pourquoi",
-  "⇲ Diaporama : « Modifier tous les points » est placé juste après les fantômes, et les réglages animés sont réunis dans un cadre à droite"
+  "👥 Personnes : fiches plus lisibles, noms entiers sous les visages, davantage de visages par ligne sur un grand écran"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.4.3/PhotoTagger.zip",
- "sha256": "f1a416cb481ea77b8638b21c4a6e468ecf0270b806cc7f18815757f443536060",
- "size": 257581853,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.4.4/PhotoTagger.zip",
+ "sha256": "94b51838340dbd7d74f320951fce8050c87d4e58628ab0c7b10e18c292fedc8c",
+ "size": 257808866,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -56,7 +50,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.4.3.json.gz",
-  "sha256": "1f9a0eb2c799c46fb31936017597eb5c453ac178a403897879a553ecbce6874d"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.4.4.json.gz",
+  "sha256": "cf8577244b24ced3b8ae2c461dd9b0619d518f384bfb554cdf8a9cc15743ad0a"
  }
 }
