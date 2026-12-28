@@ -1,7 +1,11 @@
 {
- "version": "5.5.4",
- "date": "28 décembre 2026",
+ "version": "5.5.5",
+ "date": "29 décembre 2026",
  "notes": [
+  "— 5.5.5 —",
+  "📚 Ajouter à une collection depuis n'importe quelle photo : clic droit dans la grille, la photo agrandie, les Visages, la carte, le diaporama, le livre photo… ou onglet Actions. Si la collection n'existe pas, elle se crée au même endroit",
+  "🎞 RAW d'origine : clic droit sur un JPEG, un TIFF ou un export, et PhotoTagger retrouve le CR3, CR2, NEF ou DNG dont il vient. Tous les exemplaires sont montrés, avec leur dossier, et s'ajoutent à une collection. S'il est introuvable, PhotoTagger le dit",
+  "🙂 Visages choisis : nouveau bouton « Collection… » dans la barre du bas",
   "— 5.5.4 —",
   "⚡ Effacement des doublons plus rapide dans un dossier cloud : les extraits des deux fichiers sont lus ensemble, et les photos suivantes sont vérifiées pendant que les précédentes partent dans la corbeille. Les vérifications sont les mêmes",
   "✅ Corrigé : après une mise à jour, l'analyse par l'IA ne reprenait pas s'il ne restait qu'elle à faire",
@@ -14,16 +18,11 @@
   "📌 Visages : les onglets et les boutons du haut restent en place pendant que les lignes défilent",
   "🎤 Nouveau cercle « Personne publique »",
   "🟢 Photo agrandie d'un visage : « C'est bien… » est un bouton vert, comme partout ailleurs. « Ce n'est pas… » dit aussi le nom",
-  "✅ Corrigé : le voile sombre de la photo agrandie débordait sur les boutons et les ternissait",
-  "— 5.5.1 —",
-  "🧍 Visages : nouveau cercle « Lambda », pour les gens de passage. Comme « Perdu de vue », il valide le groupe en un seul geste",
-  "☑ Personnes : les cercles affichés se choisissent avec des cases à cocher, toutes visibles et cumulables. Vos choix sont gardés d'une visite à l'autre",
-  "👪 Ranger par cercles : à gauche les personnes sans cercle, à droite les cercles. Choisissez un ou plusieurs noms et glissez-les",
-  "↶ La barre « Dernière action » ne revient plus après un simple nom saisi"
+  "✅ Corrigé : le voile sombre de la photo agrandie débordait sur les boutons et les ternissait"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.5.4/PhotoTagger.zip",
- "sha256": "35f2281f1d4141eee2e3d1c0ca964765813dd7b7d8869760bd415f6c3ed0b8c6",
- "size": 259527228,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.5.5/PhotoTagger.zip",
+ "sha256": "d5220f6fb3c81e505bb95db808f879eba2017ccdf7582fc6f09cd2ded5bdab3e",
+ "size": 259676078,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -46,7 +45,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.5.4.json.gz",
-  "sha256": "325361e6acecff5e2ea530e8ada9ff8838d59a1abd380c9a70c6b9524796e58e"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.5.5.json.gz",
+  "sha256": "0ee9f6a699adf9f1752ce3f83ead9c60705d22ffb75cb1f05023862ff85998b1"
  }
 }
