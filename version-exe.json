@@ -1,7 +1,12 @@
 {
- "version": "5.5.0",
+ "version": "5.5.1",
  "date": "28 décembre 2026",
  "notes": [
+  "— 5.5.1 —",
+  "🧍 Visages : nouveau cercle « Lambda », pour les gens de passage. Comme « Perdu de vue », il valide le groupe en un seul geste",
+  "☑ Personnes : les cercles affichés se choisissent avec des cases à cocher, toutes visibles et cumulables. Vos choix sont gardés d'une visite à l'autre",
+  "👪 Ranger par cercles : à gauche les personnes sans cercle, à droite les cercles. Choisissez un ou plusieurs noms et glissez-les",
+  "↶ La barre « Dernière action » ne revient plus après un simple nom saisi",
   "— 5.5.0 —",
   "🙂 Visages › À nommer : chaque groupe reçoit un nom proposé, « Anonyme 37 ». Le numéro n'appartient qu'à ce visage et ne change jamais",
   "✓ Garder : un clic valide le nom écrit dans la case. Un clic dans la case efface la proposition, pour taper le vrai nom",
@@ -23,15 +28,11 @@
   "🕰️ Nouveau cercle « Perdu de vue » : le groupement est validé tel quel, plus rien n'est réclamé. Le cercle se choisit aussi dans À nommer",
   "📌 Après un nom saisi, les lignes à l'écran restent à leur place",
   "☑ La case à cocher d'un groupe s'appelle « Choisir » et rejoint les boutons, avec une explication",
-  "↶ La barre « Dernière action » s'efface au bout de 15 secondes ; « ↶ Annuler » reste en haut de la vue Visages. Défaire un groupe s'annule aussi",
-  "— 5.4.7 —",
-  "🟢 Visages : « C'est bien… » est désormais un bouton vert, avec le bouclier du visage garanti",
-  "🔴 Visages : « Ce n'est pas… » est un bouton rouge, avec exactement la même croix que sur les vignettes",
-  "La croix des vignettes est plus grande et plus lisible. Les mêmes signes servent partout : fiche d'une personne, photo agrandie, carrousel, groupes, détails d'une photo"
+  "↶ La barre « Dernière action » s'efface au bout de 15 secondes ; « ↶ Annuler » reste en haut de la vue Visages. Défaire un groupe s'annule aussi"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.5.0/PhotoTagger.zip",
- "sha256": "d68660193a55293a8513c5675f1afb5c4313b95943a0254af85c827c6c9f4076",
- "size": 259073132,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.5.1/PhotoTagger.zip",
+ "sha256": "d3dfc0829df0e433a9645951d43e19792622714f1c77f0be8a7eeed5fa9513fb",
+ "size": 259287742,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -54,7 +55,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.5.0.json.gz",
-  "sha256": "07d81068b135d1f82bddcc1b05b5df77a9bedfdaa29fdd6c8e58a751008a1c0c"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.5.1.json.gz",
+  "sha256": "c51024367bc807d5d3ddb40bb4e1589cf5e8c139666ede765395b086d8c601d2"
  }
 }
