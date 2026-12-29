@@ -1,7 +1,14 @@
 {
- "version": "5.8.3",
+ "version": "5.8.4",
  "date": "29 décembre 2026",
  "notes": [
+  "— 5.8.4 —",
+  "👤 Retrouver ce visage : dans la photo agrandie, cliquez sur le petit portrait d'une personne, même « sans nom ». PhotoTagger la cherche parmi tous les visages déjà trouvés",
+  "✓ Donnez-lui un nom, ou choisissez une personne proposée : tous les visages cochés la rejoignent d'un coup",
+  "🔁 Chercher plus loin avec les cochés : pour retrouver aussi la personne à d'autres âges ou sous d'autres angles",
+  "👥 Voir dans la vue Visages : ouvre directement son groupe, avec le visage mis en évidence",
+  "⏫ Ordre des analyses : la bulle d'aide détaille exactement ce que sont les « photos importantes », dans quel ordre elles passent, et combien il en reste chez vous",
+  "Corrigé : un lien bleu foncé peu lisible dans la fenêtre « Écriture dans les photos »",
   "— 5.8.3 —",
   "🔄 Mettre à jour l'indexation reprend aussitôt les couleurs, les étoiles, les mots-clés et les textes changés dans Capture One ou dans un fichier .xmp",
   "↪ La fenêtre explique d'abord que les photos déplacées ou renommées sont suivies toutes seules, avec leurs notes, leurs visages et leurs collections",
@@ -30,20 +37,11 @@
   "💬 Bulles : toutes ont maintenant le même aspect, sur chaque bouton. L'épaisseur du liseré et son halo lumineux se règlent",
   "📊 Statistiques : un clic sur un format montre ses photos",
   "Corrigé : une photo disparue puis revenue pouvait rester masquée",
-  "Corrigé : dans Paramétrer, un exemple de vignette pouvait recouvrir les boutons du bandeau",
-  "— 5.8.0 —",
-  "💬 Bulles et listes : une ombre large et un fin liseré fluorescent les détachent nettement du fond. Six couleurs au choix",
-  "✨ Les fenêtres sortent du bouton que vous cliquez ou survolez. L'animation se coupe dans Paramétrer, Charte graphique, Bulles et fenêtres",
-  "🙂 Recherche par nom : la case de recherche trouve les noms donnés aux visages et aux collections. L'ordre des mots, les accents et les majuscules ne comptent pas",
-  "📚 Filtre Collections en cascade : une première liste courte ; restez un instant sur « Visages », la liste des personnes s'ouvre à côté",
-  "🔎 Photo agrandie : la même fenêtre partout, depuis les visages, les doublons, les photos ressemblantes ou la planche contact. Les flèches suivent les photos de l'endroit d'où vous venez",
-  "📋 Fiche d'une photo : Copier le chemin, poids, type, dimensions, date de modification, et tout ce que contient le fichier",
-  "🛡 « J'ai vérifié tous ses visages » : un bouton vert à bouclier, comme les autres garanties, et une vraie fenêtre de confirmation",
-  "Les questions intitulées « 127.0.0.1 indique » ont disparu : ce sont maintenant des fenêtres de PhotoTagger"
+  "Corrigé : dans Paramétrer, un exemple de vignette pouvait recouvrir les boutons du bandeau"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.8.3/PhotoTagger.zip",
- "sha256": "e40c7482039c8a3734e89bc6842ce5e55b319685ccf74f67011c11a4c488524d",
- "size": 268125094,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.8.4/PhotoTagger.zip",
+ "sha256": "5feef1fb85c306e8c8fdb0098b8a0cb6d3cb45ea349383072c75d7a317f1245e",
+ "size": 268817045,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -66,7 +64,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.8.3.json.gz",
-  "sha256": "44e613b40577b77e20fdb53a856d14d52eafe9cf60ecbb71cd96e5abdd718eaa"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.8.4.json.gz",
+  "sha256": "73d9db26c82723f33e67ed30e364757cb4660f74fab9afac4423c52816272941"
  }
 }
