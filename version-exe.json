@@ -1,7 +1,19 @@
 {
- "version": "5.6.1",
+ "version": "5.7.0",
  "date": "29 décembre 2026",
  "notes": [
+  "— 5.7.0 —",
+  "🌱 Interface simple ou complète : PhotoTagger vous demande une fois ce que vous préférez. Ensuite, un interrupteur en haut à droite passe de l'une à l'autre",
+  "📊 Bandeau du haut allégé : les compteurs laissent la place à un bouton Statistiques. Survolez-le, tous les chiffres s'affichent au centre. Un clic garde la fenêtre ouverte",
+  "▦ Modes d'affichage : la liste à gauche, une explication complète à droite, toujours à la même place. À quoi sert chaque mode, ce qu'on y voit, ce qu'on peut y faire, un exemple",
+  "⏫ Tagage par l'IA : vos photos retenues, vos collections et vos séances récentes passent d'abord. Le reste suit, du plus récent au plus ancien. Bouton « Analyser en premier » pour une sélection",
+  "≈ Mots équivalents : « maternité » trouve aussi « grossesse ». Plus de 170 groupes fournis, et les vôtres. Vos photos ne sont pas modifiées",
+  "🏷 Collections dans les photos : au choix, collection par collection, pour les retrouver dans Lightroom et Capture One",
+  "✕ Filtres actifs en étiquettes, au-dessus des vignettes : un clic en retire un",
+  "✓ Contrôle après export : chaque fichier créé est relu. Format, taille, profil et couleurs sont comparés à votre demande",
+  "Aa Taille du texte et de l'interface, d'un geste, avec un réglage proposé pour votre écran",
+  "🔍 Paramétrer : la recherche d'un réglage est plus grande, comprend des mots proches, surligne et va à la bonne carte. Ctrl + F y mène",
+  "Corrigé : la case « Envoyer des statistiques d'utilisation anonymes » ne se décochait pas vraiment. Votre choix est maintenant respecté",
   "— 5.6.1 —",
   "🎨 Couleurs justes à l'écran : PhotoTagger suit le profil de couleur de chaque écran. Sur un écran à large gamme, les peaux ne tirent plus vers le rouge. Vos fichiers et vos exports ne changent pas",
   "🎨 Nouvelle liste Créations, en haut : diaporama, planche contact et livre photo, chacun avec une bulle détaillée",
@@ -23,16 +35,11 @@
   "— 5.5.7 —",
   "🔁 L'IA gratuite (Ollama) ne s'arrête plus à la première panne : PhotoTagger patiente, réessaie, recharge le modèle au besoin, et reprend tout seul",
   "✅ Corrigé : Ollama était interrogé à chaque petit paquet de photos, des milliers de fois. Une fois toutes les 30 secondes suffit",
-  "✅ Corrigé : une photo déjà taguée dont la note échouait passait en erreur. Elle garde maintenant ses mots-clés",
-  "— 5.5.6 —",
-  "🌙 « Tout compléter » avec Claude : les photos partent par lots, au tarif différé, à moitié prix. Une photo déjà envoyée n'est jamais payée deux fois",
-  "✅ Corrigé : le prix annoncé était calculé à moitié prix alors que les photos partaient au tarif normal. Les deux concordent maintenant",
-  "🔒 L'IA payante ne démarre jamais sans votre accord, même si vous changez de service pendant le travail",
-  "✅ Corrigé : l'avancement disait « photos confiées à l'IA » alors qu'aucune ne l'était"
+  "✅ Corrigé : une photo déjà taguée dont la note échouait passait en erreur. Elle garde maintenant ses mots-clés"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.6.1/PhotoTagger.zip",
- "sha256": "66e75daf26c3510437663062e24289614af9125c5fa1f25b1fd0e5f835736902",
- "size": 262212543,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.7.0/PhotoTagger.zip",
+ "sha256": "7da19010e7217b41a1050a697898b750f8b8928658e230c9ee379c52a723197f",
+ "size": 264658371,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -55,7 +62,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.6.1.json.gz",
-  "sha256": "9a365611e8d76e8e0699f215b7c979ccca89fbf2bd96999be4bd9316a48a4481"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.7.0.json.gz",
+  "sha256": "a0c4ed45c8f5fdfd0b93b3f943448d3b35cdb6f00b05ff2e8d7a9853923f6612"
  }
 }
