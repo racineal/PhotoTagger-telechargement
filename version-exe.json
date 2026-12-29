@@ -1,7 +1,15 @@
 {
- "version": "5.5.7",
+ "version": "5.6.0",
  "date": "29 décembre 2026",
  "notes": [
+  "— 5.6.0 —",
+  "🎯 Nouveau : Choisir pour… Décrivez un usage (concours, portfolio, site, magazine, client, exposition…), l'IA classe vos photos de la plus adaptée à la moins adaptée et explique chaque place",
+  "📚 Au départ : une sélection, une ou plusieurs collections, un groupe, ou les photos affichées. Quatorze usages prêts à l'emploi, une demande libre, et vos propres usages",
+  "⏳ Pendant que l'IA réfléchit : une fenêtre avec barre de progression, étapes et temps restant. Rien d'autre ne peut être lancé, et le tagage gratuit reprend ensuite tout seul",
+  "🏅 Vous gardez la main : retirer, ajouter, changer l'ordre, repêcher une photo laissée de côté, ou préciser votre demande pour reclasser",
+  "📋 Ensuite : copier les fichiers (numérotés si vous voulez), nouvelle collection, export, explications en PDF, livre photo, diaporama, planche contact, RAW d'origine",
+  "✅ Exports prudents : une photo déjà dans le format de sortie (fichier, taille, profondeur, couleurs) est simplement copiée. Son image n'est plus jamais recompressée",
+  "💬 Chaque fenêtre d'export annonce combien de photos seront copiées, combien seront converties, et lesquelles. Aussi pour les galeries client",
   "— 5.5.7 —",
   "🔁 L'IA gratuite (Ollama) ne s'arrête plus à la première panne : PhotoTagger patiente, réessaie, recharge le modèle au besoin, et reprend tout seul",
   "✅ Corrigé : Ollama était interrogé à chaque petit paquet de photos, des milliers de fois. Une fois toutes les 30 secondes suffit",
@@ -14,14 +22,11 @@
   "— 5.5.5 —",
   "📚 Ajouter à une collection depuis n'importe quelle photo : clic droit dans la grille, la photo agrandie, les Visages, la carte, le diaporama, le livre photo… ou onglet Actions. Si la collection n'existe pas, elle se crée au même endroit",
   "🎞 RAW d'origine : clic droit sur un JPEG, un TIFF ou un export, et PhotoTagger retrouve le CR3, CR2, NEF ou DNG dont il vient. Tous les exemplaires sont montrés, avec leur dossier, et s'ajoutent à une collection. S'il est introuvable, PhotoTagger le dit",
-  "🙂 Visages choisis : nouveau bouton « Collection… » dans la barre du bas",
-  "— 5.5.4 —",
-  "⚡ Effacement des doublons plus rapide dans un dossier cloud : les extraits des deux fichiers sont lus ensemble, et les photos suivantes sont vérifiées pendant que les précédentes partent dans la corbeille. Les vérifications sont les mêmes",
-  "✅ Corrigé : après une mise à jour, l'analyse par l'IA ne reprenait pas s'il ne restait qu'elle à faire"
+  "🙂 Visages choisis : nouveau bouton « Collection… » dans la barre du bas"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.5.7/PhotoTagger.zip",
- "sha256": "1c4a2398a458cf06cfc65a3b099dabdd68648a96680def41fd0b8ad02ded6534",
- "size": 259749049,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.6.0/PhotoTagger.zip",
+ "sha256": "cf6df9799ab15472dae9ddca46b029e31cd422d18846f1b41954e94273987c18",
+ "size": 261321146,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -44,7 +49,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.5.7.json.gz",
-  "sha256": "36e64e3fbf95566c380b8c7a1e22e81afedbed3b75c8fd687dbc87d72b113f44"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.6.0.json.gz",
+  "sha256": "5fea2c2083f0a7f413156ab4fa1d1604f5326021478b64b5f50b26f56207348c"
  }
 }
