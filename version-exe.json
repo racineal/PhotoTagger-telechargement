@@ -1,7 +1,17 @@
 {
- "version": "5.8.0",
+ "version": "5.8.1",
  "date": "29 décembre 2026",
  "notes": [
+  "— 5.8.1 —",
+  "☁ Google Photos : envoi direct dans votre compte, en pleine définition et en qualité maximale. Album au choix. Un guide vous aide à relier votre compte, une seule fois",
+  "☁ Toutes les fenêtres d'export proposent « Envoyer aussi vers Google Photos » : photos, planche contact, livre photo en images, vidéos, galerie client",
+  "🔄 Mettre à jour l'indexation, d'un seul dossier ou de toute la photothèque : photos nouvelles, modifiées, déplacées, renommées, réapparues et disparues. Un bilan montre tout ce qui a changé",
+  "📁 Vue Par dossier : le nombre de photos et la taille de chaque dossier, sous-dossiers compris. Le tri par taille montre où part la place",
+  "🗑 Sauvegardes : une corbeille pour effacer celles dont vous n'avez plus besoin, avec un avertissement et une case à cocher",
+  "💬 Bulles : toutes ont maintenant le même aspect, sur chaque bouton. L'épaisseur du liseré et son halo lumineux se règlent",
+  "📊 Statistiques : un clic sur un format montre ses photos",
+  "Corrigé : une photo disparue puis revenue pouvait rester masquée",
+  "Corrigé : dans Paramétrer, un exemple de vignette pouvait recouvrir les boutons du bandeau",
   "— 5.8.0 —",
   "💬 Bulles et listes : une ombre large et un fin liseré fluorescent les détachent nettement du fond. Six couleurs au choix",
   "✨ Les fenêtres sortent du bouton que vous cliquez ou survolez. L'animation se coupe dans Paramétrer, Charte graphique, Bulles et fenêtres",
@@ -32,19 +42,11 @@
   "⠿ Affiner rapidement : glissez les critères pour les ranger dans votre ordre",
   "✕ Fenêtres : une seule croix, la même partout. Cliquer à côté ne ferme plus rien. Les affichages en pleine page se quittent par ← Retour",
   "🎤 Corrigé : après un silence, la dictée n'écrivait plus rien et son bouton restait rouge. Elle reprend maintenant toute seule, et un clic l'arrête toujours",
-  "🖼 Fenêtre d'attente de l'IA : les vignettes en tête montrent la photo entière",
-  "— 5.6.0 —",
-  "🎯 Nouveau : Choisir pour… Décrivez un usage (concours, portfolio, site, magazine, client, exposition…), l'IA classe vos photos de la plus adaptée à la moins adaptée et explique chaque place",
-  "📚 Au départ : une sélection, une ou plusieurs collections, un groupe, ou les photos affichées. Quatorze usages prêts à l'emploi, une demande libre, et vos propres usages",
-  "⏳ Pendant que l'IA réfléchit : une fenêtre avec barre de progression, étapes et temps restant. Rien d'autre ne peut être lancé, et le tagage gratuit reprend ensuite tout seul",
-  "🏅 Vous gardez la main : retirer, ajouter, changer l'ordre, repêcher une photo laissée de côté, ou préciser votre demande pour reclasser",
-  "📋 Ensuite : copier les fichiers (numérotés si vous voulez), nouvelle collection, export, explications en PDF, livre photo, diaporama, planche contact, RAW d'origine",
-  "✅ Exports prudents : une photo déjà dans le format de sortie (fichier, taille, profondeur, couleurs) est simplement copiée. Son image n'est plus jamais recompressée",
-  "💬 Chaque fenêtre d'export annonce combien de photos seront copiées, combien seront converties, et lesquelles. Aussi pour les galeries client"
+  "🖼 Fenêtre d'attente de l'IA : les vignettes en tête montrent la photo entière"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.8.0/PhotoTagger.zip",
- "sha256": "c13ea328b590b0a70360481e9a453ebbad2b61da8a0681bdac0c471bb596502d",
- "size": 265315325,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.8.1/PhotoTagger.zip",
+ "sha256": "9530488d6289224f92ed2ba505adf557e6da95c60f16bee90faff780c94698b6",
+ "size": 267188499,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -67,7 +69,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.8.0.json.gz",
-  "sha256": "a58755fc48ab2de38ae55d47d44c3e8c26c601d9544a85166dd01f8aeec541c8"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.8.1.json.gz",
+  "sha256": "5a920f4150565c801b6d5f8de561b98de250893695b6da775334826752293893"
  }
 }
