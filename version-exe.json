@@ -1,7 +1,12 @@
 {
- "version": "5.5.5",
+ "version": "5.5.6",
  "date": "29 décembre 2026",
  "notes": [
+  "— 5.5.6 —",
+  "🌙 « Tout compléter » avec Claude : les photos partent par lots, au tarif différé, à moitié prix. Une photo déjà envoyée n'est jamais payée deux fois",
+  "✅ Corrigé : le prix annoncé était calculé à moitié prix alors que les photos partaient au tarif normal. Les deux concordent maintenant",
+  "🔒 L'IA payante ne démarre jamais sans votre accord, même si vous changez de service pendant le travail",
+  "✅ Corrigé : l'avancement disait « photos confiées à l'IA » alors qu'aucune ne l'était",
   "— 5.5.5 —",
   "📚 Ajouter à une collection depuis n'importe quelle photo : clic droit dans la grille, la photo agrandie, les Visages, la carte, le diaporama, le livre photo… ou onglet Actions. Si la collection n'existe pas, elle se crée au même endroit",
   "🎞 RAW d'origine : clic droit sur un JPEG, un TIFF ou un export, et PhotoTagger retrouve le CR3, CR2, NEF ou DNG dont il vient. Tous les exemplaires sont montrés, avec leur dossier, et s'ajoutent à une collection. S'il est introuvable, PhotoTagger le dit",
@@ -13,16 +18,11 @@
   "🪄 Une seule analyse par prise de vue : le RAW, le DNG, le JPEG et l'export d'une même photo ne passent plus qu'une fois devant l'IA. Les mots-clés, la note et l'avis sont recopiés sur les autres fichiers. Réglage dans le tableau de bord, coché au départ",
   "🖼 Une version recadrée, en noir et blanc ou très retouchée garde sa propre analyse, comme chaque photo d'une rafale",
   "⏳ « Tout compléter » : le vrai total est affiché dès le départ, et le temps restant suit la vitesse du moment, en jours s'il le faut",
-  "🎭 Nouveau cercle « Artiste » pour les visages",
-  "— 5.5.2 —",
-  "📌 Visages : les onglets et les boutons du haut restent en place pendant que les lignes défilent",
-  "🎤 Nouveau cercle « Personne publique »",
-  "🟢 Photo agrandie d'un visage : « C'est bien… » est un bouton vert, comme partout ailleurs. « Ce n'est pas… » dit aussi le nom",
-  "✅ Corrigé : le voile sombre de la photo agrandie débordait sur les boutons et les ternissait"
+  "🎭 Nouveau cercle « Artiste » pour les visages"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.5.5/PhotoTagger.zip",
- "sha256": "d5220f6fb3c81e505bb95db808f879eba2017ccdf7582fc6f09cd2ded5bdab3e",
- "size": 259676078,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.5.6/PhotoTagger.zip",
+ "sha256": "d4f776caed2192ae3c8d206b6087f87d05cf9b49696c7e6d468a0f378c49742a",
+ "size": 259736138,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -45,7 +45,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.5.5.json.gz",
-  "sha256": "0ee9f6a699adf9f1752ce3f83ead9c60705d22ffb75cb1f05023862ff85998b1"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.5.6.json.gz",
+  "sha256": "f2603211d7ef063586ef6dbc597b15164b844cdd413788eaef61a8da54540e2a"
  }
 }
