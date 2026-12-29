@@ -1,7 +1,16 @@
 {
- "version": "5.7.0",
+ "version": "5.8.0",
  "date": "29 décembre 2026",
  "notes": [
+  "— 5.8.0 —",
+  "💬 Bulles et listes : une ombre large et un fin liseré fluorescent les détachent nettement du fond. Six couleurs au choix",
+  "✨ Les fenêtres sortent du bouton que vous cliquez ou survolez. L'animation se coupe dans Paramétrer, Charte graphique, Bulles et fenêtres",
+  "🙂 Recherche par nom : la case de recherche trouve les noms donnés aux visages et aux collections. L'ordre des mots, les accents et les majuscules ne comptent pas",
+  "📚 Filtre Collections en cascade : une première liste courte ; restez un instant sur « Visages », la liste des personnes s'ouvre à côté",
+  "🔎 Photo agrandie : la même fenêtre partout, depuis les visages, les doublons, les photos ressemblantes ou la planche contact. Les flèches suivent les photos de l'endroit d'où vous venez",
+  "📋 Fiche d'une photo : Copier le chemin, poids, type, dimensions, date de modification, et tout ce que contient le fichier",
+  "🛡 « J'ai vérifié tous ses visages » : un bouton vert à bouclier, comme les autres garanties, et une vraie fenêtre de confirmation",
+  "Les questions intitulées « 127.0.0.1 indique » ont disparu : ce sont maintenant des fenêtres de PhotoTagger",
   "— 5.7.0 —",
   "🌱 Interface simple ou complète : PhotoTagger vous demande une fois ce que vous préférez. Ensuite, un interrupteur en haut à droite passe de l'une à l'autre",
   "📊 Bandeau du haut allégé : les compteurs laissent la place à un bouton Statistiques. Survolez-le, tous les chiffres s'affichent au centre. Un clic garde la fenêtre ouverte",
@@ -31,15 +40,11 @@
   "🏅 Vous gardez la main : retirer, ajouter, changer l'ordre, repêcher une photo laissée de côté, ou préciser votre demande pour reclasser",
   "📋 Ensuite : copier les fichiers (numérotés si vous voulez), nouvelle collection, export, explications en PDF, livre photo, diaporama, planche contact, RAW d'origine",
   "✅ Exports prudents : une photo déjà dans le format de sortie (fichier, taille, profondeur, couleurs) est simplement copiée. Son image n'est plus jamais recompressée",
-  "💬 Chaque fenêtre d'export annonce combien de photos seront copiées, combien seront converties, et lesquelles. Aussi pour les galeries client",
-  "— 5.5.7 —",
-  "🔁 L'IA gratuite (Ollama) ne s'arrête plus à la première panne : PhotoTagger patiente, réessaie, recharge le modèle au besoin, et reprend tout seul",
-  "✅ Corrigé : Ollama était interrogé à chaque petit paquet de photos, des milliers de fois. Une fois toutes les 30 secondes suffit",
-  "✅ Corrigé : une photo déjà taguée dont la note échouait passait en erreur. Elle garde maintenant ses mots-clés"
+  "💬 Chaque fenêtre d'export annonce combien de photos seront copiées, combien seront converties, et lesquelles. Aussi pour les galeries client"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.7.0/PhotoTagger.zip",
- "sha256": "7da19010e7217b41a1050a697898b750f8b8928658e230c9ee379c52a723197f",
- "size": 264658371,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.8.0/PhotoTagger.zip",
+ "sha256": "c13ea328b590b0a70360481e9a453ebbad2b61da8a0681bdac0c471bb596502d",
+ "size": 265315325,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -62,7 +67,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.7.0.json.gz",
-  "sha256": "a0c4ed45c8f5fdfd0b93b3f943448d3b35cdb6f00b05ff2e8d7a9853923f6612"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.8.0.json.gz",
+  "sha256": "a58755fc48ab2de38ae55d47d44c3e8c26c601d9544a85166dd01f8aeec541c8"
  }
 }
