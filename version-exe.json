@@ -1,7 +1,17 @@
 {
- "version": "5.6.0",
+ "version": "5.6.1",
  "date": "29 décembre 2026",
  "notes": [
+  "— 5.6.1 —",
+  "🎨 Couleurs justes à l'écran : PhotoTagger suit le profil de couleur de chaque écran. Sur un écran à large gamme, les peaux ne tirent plus vers le rouge. Vos fichiers et vos exports ne changent pas",
+  "🎨 Nouvelle liste Créations, en haut : diaporama, planche contact et livre photo, chacun avec une bulle détaillée",
+  "🎯 Nouvelle liste Aide au choix, à côté : les sept outils sortent de la liste des modes d'affichage, avec une bulle détaillée pour chacun",
+  "📸 Choisir pour… : ajoutez une ou plusieurs séances. Un signe 🎯 est aussi posé sur chaque séance",
+  "⚡ Corrigé : la liste des collections mettait très longtemps à s'ouvrir quand la photothèque contient beaucoup de visages. Elle est maintenant immédiate, partout",
+  "⠿ Affiner rapidement : glissez les critères pour les ranger dans votre ordre",
+  "✕ Fenêtres : une seule croix, la même partout. Cliquer à côté ne ferme plus rien. Les affichages en pleine page se quittent par ← Retour",
+  "🎤 Corrigé : après un silence, la dictée n'écrivait plus rien et son bouton restait rouge. Elle reprend maintenant toute seule, et un clic l'arrête toujours",
+  "🖼 Fenêtre d'attente de l'IA : les vignettes en tête montrent la photo entière",
   "— 5.6.0 —",
   "🎯 Nouveau : Choisir pour… Décrivez un usage (concours, portfolio, site, magazine, client, exposition…), l'IA classe vos photos de la plus adaptée à la moins adaptée et explique chaque place",
   "📚 Au départ : une sélection, une ou plusieurs collections, un groupe, ou les photos affichées. Quatorze usages prêts à l'emploi, une demande libre, et vos propres usages",
@@ -18,15 +28,11 @@
   "🌙 « Tout compléter » avec Claude : les photos partent par lots, au tarif différé, à moitié prix. Une photo déjà envoyée n'est jamais payée deux fois",
   "✅ Corrigé : le prix annoncé était calculé à moitié prix alors que les photos partaient au tarif normal. Les deux concordent maintenant",
   "🔒 L'IA payante ne démarre jamais sans votre accord, même si vous changez de service pendant le travail",
-  "✅ Corrigé : l'avancement disait « photos confiées à l'IA » alors qu'aucune ne l'était",
-  "— 5.5.5 —",
-  "📚 Ajouter à une collection depuis n'importe quelle photo : clic droit dans la grille, la photo agrandie, les Visages, la carte, le diaporama, le livre photo… ou onglet Actions. Si la collection n'existe pas, elle se crée au même endroit",
-  "🎞 RAW d'origine : clic droit sur un JPEG, un TIFF ou un export, et PhotoTagger retrouve le CR3, CR2, NEF ou DNG dont il vient. Tous les exemplaires sont montrés, avec leur dossier, et s'ajoutent à une collection. S'il est introuvable, PhotoTagger le dit",
-  "🙂 Visages choisis : nouveau bouton « Collection… » dans la barre du bas"
+  "✅ Corrigé : l'avancement disait « photos confiées à l'IA » alors qu'aucune ne l'était"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.6.0/PhotoTagger.zip",
- "sha256": "cf6df9799ab15472dae9ddca46b029e31cd422d18846f1b41954e94273987c18",
- "size": 261321146,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.6.1/PhotoTagger.zip",
+ "sha256": "66e75daf26c3510437663062e24289614af9125c5fa1f25b1fd0e5f835736902",
+ "size": 262212543,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -49,7 +55,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.6.0.json.gz",
-  "sha256": "5fea2c2083f0a7f413156ab4fa1d1604f5326021478b64b5f50b26f56207348c"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.6.1.json.gz",
+  "sha256": "9a365611e8d76e8e0699f215b7c979ccca89fbf2bd96999be4bd9316a48a4481"
  }
 }
