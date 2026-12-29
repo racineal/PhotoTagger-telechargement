@@ -1,7 +1,17 @@
 {
- "version": "5.8.2",
+ "version": "5.8.3",
  "date": "29 décembre 2026",
  "notes": [
+  "— 5.8.3 —",
+  "🔄 Mettre à jour l'indexation reprend aussitôt les couleurs, les étoiles, les mots-clés et les textes changés dans Capture One ou dans un fichier .xmp",
+  "↪ La fenêtre explique d'abord que les photos déplacées ou renommées sont suivies toutes seules, avec leurs notes, leurs visages et leurs collections",
+  "📋 Le compte rendu dit clairement que le travail est fait, et qu'il n'y a rien à valider. Il montre d'où vers où les photos sont parties, et ce qui a changé pour chacune",
+  "🛡 Les photos introuvables sont masquées par défaut, et non plus retirées de l'index",
+  "🔗 Collections Google Photos : un maillon à côté du nom, vert si le lien est là, rouge s'il manque. Un clic suffit pour mettre le lien de partage après coup, le modifier, le copier ou le retirer",
+  "💬 Une bulle d'aide complète sur le bouton 🔄 de chaque dossier",
+  "Corrigé : dans la vue Par dossier, la liste « Trier par » pouvait rester vide",
+  "Corrigé : le rappel « Filtres retirés pour montrer cette photo » restait affiché. Il s'efface maintenant au premier clic ailleurs, ou seul après dix secondes",
+  "Corrigé : deux photos de même taille prises à la même seconde pouvaient être confondues si l'une était effacée",
   "— 5.8.2 —",
   "☁ Google Photos : une fenêtre confirme que tout est arrivé, avec un bouton pour ouvrir l'album",
   "🔗 Partager un album avec vos amis : la marche à suivre pas à pas, avec ou sans collaboration. PhotoTagger garde le lien et l'envoie par e-mail, WhatsApp ou QR code",
@@ -29,23 +39,11 @@
   "🔎 Photo agrandie : la même fenêtre partout, depuis les visages, les doublons, les photos ressemblantes ou la planche contact. Les flèches suivent les photos de l'endroit d'où vous venez",
   "📋 Fiche d'une photo : Copier le chemin, poids, type, dimensions, date de modification, et tout ce que contient le fichier",
   "🛡 « J'ai vérifié tous ses visages » : un bouton vert à bouclier, comme les autres garanties, et une vraie fenêtre de confirmation",
-  "Les questions intitulées « 127.0.0.1 indique » ont disparu : ce sont maintenant des fenêtres de PhotoTagger",
-  "— 5.7.0 —",
-  "🌱 Interface simple ou complète : PhotoTagger vous demande une fois ce que vous préférez. Ensuite, un interrupteur en haut à droite passe de l'une à l'autre",
-  "📊 Bandeau du haut allégé : les compteurs laissent la place à un bouton Statistiques. Survolez-le, tous les chiffres s'affichent au centre. Un clic garde la fenêtre ouverte",
-  "▦ Modes d'affichage : la liste à gauche, une explication complète à droite, toujours à la même place. À quoi sert chaque mode, ce qu'on y voit, ce qu'on peut y faire, un exemple",
-  "⏫ Tagage par l'IA : vos photos retenues, vos collections et vos séances récentes passent d'abord. Le reste suit, du plus récent au plus ancien. Bouton « Analyser en premier » pour une sélection",
-  "≈ Mots équivalents : « maternité » trouve aussi « grossesse ». Plus de 170 groupes fournis, et les vôtres. Vos photos ne sont pas modifiées",
-  "🏷 Collections dans les photos : au choix, collection par collection, pour les retrouver dans Lightroom et Capture One",
-  "✕ Filtres actifs en étiquettes, au-dessus des vignettes : un clic en retire un",
-  "✓ Contrôle après export : chaque fichier créé est relu. Format, taille, profil et couleurs sont comparés à votre demande",
-  "Aa Taille du texte et de l'interface, d'un geste, avec un réglage proposé pour votre écran",
-  "🔍 Paramétrer : la recherche d'un réglage est plus grande, comprend des mots proches, surligne et va à la bonne carte. Ctrl + F y mène",
-  "Corrigé : la case « Envoyer des statistiques d'utilisation anonymes » ne se décochait pas vraiment. Votre choix est maintenant respecté"
+  "Les questions intitulées « 127.0.0.1 indique » ont disparu : ce sont maintenant des fenêtres de PhotoTagger"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.8.2/PhotoTagger.zip",
- "sha256": "d890263a549da65e704e0cc003cfd9840e897e89026798f7c2300048a66c0fae",
- "size": 267881113,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.8.3/PhotoTagger.zip",
+ "sha256": "e40c7482039c8a3734e89bc6842ce5e55b319685ccf74f67011c11a4c488524d",
+ "size": 268125094,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -68,7 +66,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.8.2.json.gz",
-  "sha256": "3bd9a69c15c06cca52f770e58ea83699cdf229e3d819f6e6a410a7f212701b91"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.8.3.json.gz",
+  "sha256": "44e613b40577b77e20fdb53a856d14d52eafe9cf60ecbb71cd96e5abdd718eaa"
  }
 }
