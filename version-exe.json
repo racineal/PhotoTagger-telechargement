@@ -1,7 +1,14 @@
 {
- "version": "5.9.1",
+ "version": "5.9.2",
  "date": "30 décembre 2026",
  "notes": [
+  "— 5.9.2 —",
+  "⇅ Tous les tris s'inversent, avec le même bouton : dossiers, collections, lieux, visages, mots-clés, musiques, photos du diaporama, livre photo, planche contact, « Choisir pour… »",
+  "👥 Nouveau tri des photos : nombre de personnes reconnues",
+  "👥 Nouveau tri des photos : pourcentage de visages reconnus ; inversé, il montre d'abord les photos où il reste des visages à nommer",
+  "Les photos sans visage, ou sans note, restent à la fin quand le tri est inversé",
+  "📖 Livre automatique : du plus récent au plus ancien, ou l'ordre de la source à l'envers",
+  "🔎 Une recherche enregistrée retient aussi le sens du tri",
   "— 5.9.1 —",
   "🏆 Scène › Concours : contrôle avant envoi (objet coupé, intrus près du bord, objet collé à une tête, mer penchée), poids du sujet et ce qui le concurrence, détachement du fond",
   "🖼 Scène › Expo et série : les photos qui sortent du lot, avec la raison, et un ordre d'accrochage, en douceur ou en rythme",
@@ -21,18 +28,11 @@
   "🎨 Ordre des analyses : les photos qui ont un libellé de couleur (rouge, jaune, vert, bleu, violet…) passent avant celles qui n'en ont pas, juste après les photos retenues ⚑ ou de 4 et 5 étoiles",
   "Les couleurs données dans PhotoTagger, Lightroom ou Capture One comptent, quelle que soit la langue du logiciel. Un libellé qui n'est pas une couleur ne compte pas",
   "Donnez une couleur à une photo pendant le travail : elle passe devant dans la minute",
-  "💬 La bulle d'aide et le compte des photos importantes, dans ⚙ Paramétrer › Intelligence artificielle, montrent ce nouveau niveau",
-  "— 5.8.4 —",
-  "👤 Retrouver ce visage : dans la photo agrandie, cliquez sur le petit portrait d'une personne, même « sans nom ». PhotoTagger la cherche parmi tous les visages déjà trouvés",
-  "✓ Donnez-lui un nom, ou choisissez une personne proposée : tous les visages cochés la rejoignent d'un coup",
-  "🔁 Chercher plus loin avec les cochés : pour retrouver aussi la personne à d'autres âges ou sous d'autres angles",
-  "👥 Voir dans la vue Visages : ouvre directement son groupe, avec le visage mis en évidence",
-  "⏫ Ordre des analyses : la bulle d'aide détaille exactement ce que sont les « photos importantes », dans quel ordre elles passent, et combien il en reste chez vous",
-  "Corrigé : un lien bleu foncé peu lisible dans la fenêtre « Écriture dans les photos »"
+  "💬 La bulle d'aide et le compte des photos importantes, dans ⚙ Paramétrer › Intelligence artificielle, montrent ce nouveau niveau"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.9.1/PhotoTagger.zip",
- "sha256": "8fc786cb3841b98c38774c786ed6e03b11b9144b31ccdefce9070e55c4c28e51",
- "size": 273361874,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.9.2/PhotoTagger.zip",
+ "sha256": "522b18cd0c69c7fd813f8ddce1f799508ae4b10086299efb5ddc25ecc727f520",
+ "size": 273495136,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -55,7 +55,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.9.1.json.gz",
-  "sha256": "dfbbcdd57564bf5e769a9a2eb21da32a229accf1891e31389746fbe4233dbd71"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.9.2.json.gz",
+  "sha256": "bae3d916992739e9f6fc0344e9478b964c7383835ed94fc5fca1cc16773aa1aa"
  }
 }
