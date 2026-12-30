@@ -1,7 +1,14 @@
 {
- "version": "5.8.5",
+ "version": "5.9.0",
  "date": "30 décembre 2026",
  "notes": [
+  "— 5.9.0 —",
+  "🧩 Scène, nouvel onglet de la photo agrandie : chaque élément de la photo (ciel, mer, personne, arbre, chaise, tasse…) est colorié dans sa propre couleur",
+  "📋 La liste associe chaque couleur à son nom, et dit quelle place chaque élément prend dans l'image",
+  "👆 Survolez un nom : cet élément seul reste allumé dans la photo. Survolez la photo : le nom s'affiche sous la souris",
+  "🎨 Une couleur par objet (Personne 1, Personne 2…) ou une couleur par sorte (Personne × 12). Noms, contours et force des couleurs se règlent",
+  "💻 Tout se calcule sur votre PC, gratuitement, sans envoyer ni modifier vos photos. Le modèle d'IA (634 Mo) s'installe d'un clic, une seule fois",
+  "📄 Le rapport complet d'une photo contient aussi sa scène en couleurs",
   "— 5.8.5 —",
   "🎨 Ordre des analyses : les photos qui ont un libellé de couleur (rouge, jaune, vert, bleu, violet…) passent avant celles qui n'en ont pas, juste après les photos retenues ⚑ ou de 4 et 5 étoiles",
   "Les couleurs données dans PhotoTagger, Lightroom ou Capture One comptent, quelle que soit la langue du logiciel. Un libellé qui n'est pas une couleur ne compte pas",
@@ -23,20 +30,11 @@
   "💬 Une bulle d'aide complète sur le bouton 🔄 de chaque dossier",
   "Corrigé : dans la vue Par dossier, la liste « Trier par » pouvait rester vide",
   "Corrigé : le rappel « Filtres retirés pour montrer cette photo » restait affiché. Il s'efface maintenant au premier clic ailleurs, ou seul après dix secondes",
-  "Corrigé : deux photos de même taille prises à la même seconde pouvaient être confondues si l'une était effacée",
-  "— 5.8.2 —",
-  "☁ Google Photos : une fenêtre confirme que tout est arrivé, avec un bouton pour ouvrir l'album",
-  "🔗 Partager un album avec vos amis : la marche à suivre pas à pas, avec ou sans collaboration. PhotoTagger garde le lien et l'envoie par e-mail, WhatsApp ou QR code",
-  "📚 Chaque envoi vers Google Photos laisse une collection, dans le groupe « Google Photos Collections », avec son lien de partage. Ouvrez-la pour renvoyer le lien",
-  "☁ Dans les collections : un bouton pour envoyer une collection vers un album du même nom",
-  "🗑 Photos manquantes : purgez toute la liste, quelques dossiers ou quelques photos. Celles qui ont été déplacées ou renommées sont d'abord retrouvées, avec leurs notes, leurs visages et leurs collections",
-  "🔄 Mettre à jour l'indexation retrouve aussi les photos renommées puis indexées une seconde fois. Au-delà de 100 photos disparues, votre accord est demandé",
-  "🔑 Le guide pour relier Google Photos est complété : bouton « Publier » grisé, « Accès bloqué », solution sans site web",
-  "Corrigé : une bulle d'aide pouvait recouvrir une liste ouverte, par exemple celle des formats"
+  "Corrigé : deux photos de même taille prises à la même seconde pouvaient être confondues si l'une était effacée"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.8.5/PhotoTagger.zip",
- "sha256": "6a49f87aa17587c0f1f71db02ada997a353474002d4aff8569acb5d0798f1ddc",
- "size": 268849300,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.9.0/PhotoTagger.zip",
+ "sha256": "7a830a9130d33fbaa4981550395e0c65bd825854f73661a4514104454a2281d3",
+ "size": 270385186,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -59,7 +57,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.8.5.json.gz",
-  "sha256": "1042a42a454b2a7e2f9caf855f216a72b295f2db2ab27d1ee2473c79b34ea731"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.9.0.json.gz",
+  "sha256": "0d198b2fc1b644ae6c46698e73149d0f15d4945a7703289e47741004efed4a3c"
  }
 }
