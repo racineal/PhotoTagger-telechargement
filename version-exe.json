@@ -1,7 +1,15 @@
 {
- "version": "5.9.0",
+ "version": "5.9.1",
  "date": "30 décembre 2026",
  "notes": [
+  "— 5.9.1 —",
+  "🏆 Scène › Concours : contrôle avant envoi (objet coupé, intrus près du bord, objet collé à une tête, mer penchée), poids du sujet et ce qui le concurrence, détachement du fond",
+  "🖼 Scène › Expo et série : les photos qui sortent du lot, avec la raison, et un ordre d'accrochage, en douceur ou en rythme",
+  "📰 Scène › Publication : la meilleure place pour un titre et la couleur de texte qui s'y lit, et la recherche par composition (« personne de moins de 10 % et eau de plus de 40 % »)",
+  "📱 Scène › Réseaux : recadrages sûrs en 4:5, 1:1 et 9:16, grille Instagram équilibrée, texte de description pour les personnes malvoyantes",
+  "⚡ L'analyse de nombreuses photos se fait d'après leurs vignettes : aucune photo n'est ouverte, ni téléchargée du dossier cloud",
+  "📤 Nouveau type d'export : TIFF 16 bits (ProPhoto RVB), en pleine taille",
+  "⠿ L'ordre des types d'export se change en les glissant par leur poignée, à la place des flèches",
   "— 5.9.0 —",
   "🧩 Scène, nouvel onglet de la photo agrandie : chaque élément de la photo (ciel, mer, personne, arbre, chaise, tasse…) est colorié dans sa propre couleur",
   "📋 La liste associe chaque couleur à son nom, et dit quelle place chaque élément prend dans l'image",
@@ -20,21 +28,11 @@
   "🔁 Chercher plus loin avec les cochés : pour retrouver aussi la personne à d'autres âges ou sous d'autres angles",
   "👥 Voir dans la vue Visages : ouvre directement son groupe, avec le visage mis en évidence",
   "⏫ Ordre des analyses : la bulle d'aide détaille exactement ce que sont les « photos importantes », dans quel ordre elles passent, et combien il en reste chez vous",
-  "Corrigé : un lien bleu foncé peu lisible dans la fenêtre « Écriture dans les photos »",
-  "— 5.8.3 —",
-  "🔄 Mettre à jour l'indexation reprend aussitôt les couleurs, les étoiles, les mots-clés et les textes changés dans Capture One ou dans un fichier .xmp",
-  "↪ La fenêtre explique d'abord que les photos déplacées ou renommées sont suivies toutes seules, avec leurs notes, leurs visages et leurs collections",
-  "📋 Le compte rendu dit clairement que le travail est fait, et qu'il n'y a rien à valider. Il montre d'où vers où les photos sont parties, et ce qui a changé pour chacune",
-  "🛡 Les photos introuvables sont masquées par défaut, et non plus retirées de l'index",
-  "🔗 Collections Google Photos : un maillon à côté du nom, vert si le lien est là, rouge s'il manque. Un clic suffit pour mettre le lien de partage après coup, le modifier, le copier ou le retirer",
-  "💬 Une bulle d'aide complète sur le bouton 🔄 de chaque dossier",
-  "Corrigé : dans la vue Par dossier, la liste « Trier par » pouvait rester vide",
-  "Corrigé : le rappel « Filtres retirés pour montrer cette photo » restait affiché. Il s'efface maintenant au premier clic ailleurs, ou seul après dix secondes",
-  "Corrigé : deux photos de même taille prises à la même seconde pouvaient être confondues si l'une était effacée"
+  "Corrigé : un lien bleu foncé peu lisible dans la fenêtre « Écriture dans les photos »"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.9.0/PhotoTagger.zip",
- "sha256": "7a830a9130d33fbaa4981550395e0c65bd825854f73661a4514104454a2281d3",
- "size": 270385186,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.9.1/PhotoTagger.zip",
+ "sha256": "8fc786cb3841b98c38774c786ed6e03b11b9144b31ccdefce9070e55c4c28e51",
+ "size": 273361874,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -57,7 +55,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.9.0.json.gz",
-  "sha256": "0d198b2fc1b644ae6c46698e73149d0f15d4945a7703289e47741004efed4a3c"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.9.1.json.gz",
+  "sha256": "dfbbcdd57564bf5e769a9a2eb21da32a229accf1891e31389746fbe4233dbd71"
  }
 }
