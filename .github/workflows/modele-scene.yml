@@ -37,9 +37,16 @@ jobs:
           with torch.no_grad():
               torch.onnx.export(w, (x,), "brut.onnx", input_names=["image"], output_names=["masques", "classes"], opset_version=17, do_constant_folding=True, dynamo=False)
           g = onnx.load("brut.onnx")
-          from onnxruntime.transformers.float16 import convert_float_to_float16
-          h = convert_float_to_float16(g, keep_io_types=True, disable_shape_infer=False)
-          onnx.save(h, "sortie/scene.onnx"); print("taille", os.path.getsize("sortie/scene.onnx"))
+          # poids rangés en demi-précision, calculs en précision simple : fichier deux fois plus petit, même vitesse et même résultat sur tous les processeurs
+          from onnx import numpy_helper as nh, helper, TensorProto as T
+          N = []; garde = []
+          for i in list(g.graph.initializer):
+              if i.data_type == T.FLOAT and np.prod(i.dims) > 256:
+                  v = nh.to_array(i); u = v.astype("f2"); assert np.isfinite(u).all(), i.name
+                  garde.append(nh.from_array(u, i.name + "_h")); N.append(helper.make_node("Cast", [i.name + "_h"], [i.name], to=T.FLOAT, name="poids_" + i.name))
+              else: garde.append(i)
+          del g.graph.initializer[:]; g.graph.initializer.extend(garde); L = list(g.graph.node); del g.graph.node[:]; g.graph.node.extend(N + L)
+          onnx.checker.check_model(g); onnx.save(g, "sortie/scene.onnx"); print("taille", os.path.getsize("sortie/scene.onnx"), "poids convertis", len(N))
           json.dump({"id": ID, "labels": {int(k): v for k, v in m.config.id2label.items()}, "proc": json.loads(proc.to_json_string())}, open("essai/infos.json", "w"), indent=1, default=str)
           import skimage.data as D; from sklearn.datasets import load_sample_images
           I = {"cafe": D.coffee(), "chat": D.chelsea(), "astronaute": D.astronaut(), "temple": load_sample_images().images[0], "fleur": load_sample_images().images[1]}
