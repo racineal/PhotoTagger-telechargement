@@ -1,7 +1,12 @@
 {
- "version": "5.8.4",
- "date": "29 décembre 2026",
+ "version": "5.8.5",
+ "date": "30 décembre 2026",
  "notes": [
+  "— 5.8.5 —",
+  "🎨 Ordre des analyses : les photos qui ont un libellé de couleur (rouge, jaune, vert, bleu, violet…) passent avant celles qui n'en ont pas, juste après les photos retenues ⚑ ou de 4 et 5 étoiles",
+  "Les couleurs données dans PhotoTagger, Lightroom ou Capture One comptent, quelle que soit la langue du logiciel. Un libellé qui n'est pas une couleur ne compte pas",
+  "Donnez une couleur à une photo pendant le travail : elle passe devant dans la minute",
+  "💬 La bulle d'aide et le compte des photos importantes, dans ⚙ Paramétrer › Intelligence artificielle, montrent ce nouveau niveau",
   "— 5.8.4 —",
   "👤 Retrouver ce visage : dans la photo agrandie, cliquez sur le petit portrait d'une personne, même « sans nom ». PhotoTagger la cherche parmi tous les visages déjà trouvés",
   "✓ Donnez-lui un nom, ou choisissez une personne proposée : tous les visages cochés la rejoignent d'un coup",
@@ -27,21 +32,11 @@
   "🗑 Photos manquantes : purgez toute la liste, quelques dossiers ou quelques photos. Celles qui ont été déplacées ou renommées sont d'abord retrouvées, avec leurs notes, leurs visages et leurs collections",
   "🔄 Mettre à jour l'indexation retrouve aussi les photos renommées puis indexées une seconde fois. Au-delà de 100 photos disparues, votre accord est demandé",
   "🔑 Le guide pour relier Google Photos est complété : bouton « Publier » grisé, « Accès bloqué », solution sans site web",
-  "Corrigé : une bulle d'aide pouvait recouvrir une liste ouverte, par exemple celle des formats",
-  "— 5.8.1 —",
-  "☁ Google Photos : envoi direct dans votre compte, en pleine définition et en qualité maximale. Album au choix. Un guide vous aide à relier votre compte, une seule fois",
-  "☁ Toutes les fenêtres d'export proposent « Envoyer aussi vers Google Photos » : photos, planche contact, livre photo en images, vidéos, galerie client",
-  "🔄 Mettre à jour l'indexation, d'un seul dossier ou de toute la photothèque : photos nouvelles, modifiées, déplacées, renommées, réapparues et disparues. Un bilan montre tout ce qui a changé",
-  "📁 Vue Par dossier : le nombre de photos et la taille de chaque dossier, sous-dossiers compris. Le tri par taille montre où part la place",
-  "🗑 Sauvegardes : une corbeille pour effacer celles dont vous n'avez plus besoin, avec un avertissement et une case à cocher",
-  "💬 Bulles : toutes ont maintenant le même aspect, sur chaque bouton. L'épaisseur du liseré et son halo lumineux se règlent",
-  "📊 Statistiques : un clic sur un format montre ses photos",
-  "Corrigé : une photo disparue puis revenue pouvait rester masquée",
-  "Corrigé : dans Paramétrer, un exemple de vignette pouvait recouvrir les boutons du bandeau"
+  "Corrigé : une bulle d'aide pouvait recouvrir une liste ouverte, par exemple celle des formats"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.8.4/PhotoTagger.zip",
- "sha256": "5feef1fb85c306e8c8fdb0098b8a0cb6d3cb45ea349383072c75d7a317f1245e",
- "size": 268817045,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.8.5/PhotoTagger.zip",
+ "sha256": "6a49f87aa17587c0f1f71db02ada997a353474002d4aff8569acb5d0798f1ddc",
+ "size": 268849300,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -64,7 +59,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.8.4.json.gz",
-  "sha256": "73d9db26c82723f33e67ed30e364757cb4660f74fab9afac4423c52816272941"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.8.5.json.gz",
+  "sha256": "1042a42a454b2a7e2f9caf855f216a72b295f2db2ab27d1ee2473c79b34ea731"
  }
 }
