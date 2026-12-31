@@ -1,7 +1,14 @@
 {
- "version": "5.9.2",
- "date": "30 décembre 2026",
+ "version": "5.9.3",
+ "date": "31 décembre 2026",
  "notes": [
+  "— 5.9.3 —",
+  "👤 Visages : une même personne n'est plus proposée qu'une fois par photo, avec le visage le plus ressemblant. Un vrai reflet (miroir, vitre, collage) reste accepté",
+  "👤 Nouveau bouton « Une fois par photo » : il corrige d'un coup les visages déjà rangés plusieurs fois sur la même photo, avec des exemples et une annulation",
+  "📘 Menu Aide réorganisé en cinq sous-menus : J'ai une question, J'apprends à m'en servir, Je découvre ce qu'il sait faire, Je veux aller plus vite, J'ai un problème ou une idée",
+  "🔢 Nouveau document : la liste des fonctionnalités, classée et numérotée, dans 📘 Aide › Je découvre ce qu'il sait faire",
+  "⌨ Les documents et l'aide se trouvent aussi avec Ctrl + K",
+  "Correction : dans ⚙ Paramétrer, le menu Aide n'est plus caché en partie par la barre des rubriques",
   "— 5.9.2 —",
   "⇅ Tous les tris s'inversent, avec le même bouton : dossiers, collections, lieux, visages, mots-clés, musiques, photos du diaporama, livre photo, planche contact, « Choisir pour… »",
   "👥 Nouveau tri des photos : nombre de personnes reconnues",
@@ -23,16 +30,11 @@
   "👆 Survolez un nom : cet élément seul reste allumé dans la photo. Survolez la photo : le nom s'affiche sous la souris",
   "🎨 Une couleur par objet (Personne 1, Personne 2…) ou une couleur par sorte (Personne × 12). Noms, contours et force des couleurs se règlent",
   "💻 Tout se calcule sur votre PC, gratuitement, sans envoyer ni modifier vos photos. Le modèle d'IA (634 Mo) s'installe d'un clic, une seule fois",
-  "📄 Le rapport complet d'une photo contient aussi sa scène en couleurs",
-  "— 5.8.5 —",
-  "🎨 Ordre des analyses : les photos qui ont un libellé de couleur (rouge, jaune, vert, bleu, violet…) passent avant celles qui n'en ont pas, juste après les photos retenues ⚑ ou de 4 et 5 étoiles",
-  "Les couleurs données dans PhotoTagger, Lightroom ou Capture One comptent, quelle que soit la langue du logiciel. Un libellé qui n'est pas une couleur ne compte pas",
-  "Donnez une couleur à une photo pendant le travail : elle passe devant dans la minute",
-  "💬 La bulle d'aide et le compte des photos importantes, dans ⚙ Paramétrer › Intelligence artificielle, montrent ce nouveau niveau"
+  "📄 Le rapport complet d'une photo contient aussi sa scène en couleurs"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.9.2/PhotoTagger.zip",
- "sha256": "522b18cd0c69c7fd813f8ddce1f799508ae4b10086299efb5ddc25ecc727f520",
- "size": 273495136,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.9.3/PhotoTagger.zip",
+ "sha256": "7efe7fc473ad5d81dcf74e1ae3fd7c72d1843af8991283c4267e5317fa73b731",
+ "size": 274726413,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -55,7 +57,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.9.2.json.gz",
-  "sha256": "bae3d916992739e9f6fc0344e9478b964c7383835ed94fc5fca1cc16773aa1aa"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.9.3.json.gz",
+  "sha256": "7108f9778005a58da47fcd98fa7c113e7c604695bed335fb18e6179d22afb800"
  }
 }
