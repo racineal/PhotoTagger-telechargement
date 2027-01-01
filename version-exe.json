@@ -1,7 +1,14 @@
 {
- "version": "5.9.3",
+ "version": "5.9.4",
  "date": "31 décembre 2026",
  "notes": [
+  "— 5.9.4 —",
+  "❓ Lequel est-ce ? Quand deux visages d'une même photo ressemblent autant à une personne, PhotoTagger vous montre la photo et vous choisissez, au lieu de deviner",
+  "🪞 Reflets : une personne n'est acceptée deux fois sur une photo que si le visage et les vêtements sont tous les deux très proches",
+  "🧠 Noms plus justes : tous les visages d'une photo sont décidés ensemble, ce qui aide à séparer des frères et sœurs. Les photos prises au même moment et les personnes souvent ensemble servent à départager",
+  "🌫 Les visages minuscules ou flous du fond ne sont plus nommés tout seuls. Réglable dans ⚙ Paramétrer",
+  "🟣 Ouvrir la session Capture One d'une photo : clic droit, fenêtre d'une sélection, ou photo agrandie. Le nom de la photo est copié pour la retrouver",
+  "💬 La fiche complète d'une photo s'affiche au survol partout où elle est montrée seule : toutes les vues du calendrier, photo agrandie, thèmes, doublons, carte, livre photo, planche contact",
   "— 5.9.3 —",
   "👤 Visages : une même personne n'est plus proposée qu'une fois par photo, avec le visage le plus ressemblant. Un vrai reflet (miroir, vitre, collage) reste accepté",
   "👤 Nouveau bouton « Une fois par photo » : il corrige d'un coup les visages déjà rangés plusieurs fois sur la même photo, avec des exemples et une annulation",
@@ -23,18 +30,11 @@
   "📱 Scène › Réseaux : recadrages sûrs en 4:5, 1:1 et 9:16, grille Instagram équilibrée, texte de description pour les personnes malvoyantes",
   "⚡ L'analyse de nombreuses photos se fait d'après leurs vignettes : aucune photo n'est ouverte, ni téléchargée du dossier cloud",
   "📤 Nouveau type d'export : TIFF 16 bits (ProPhoto RVB), en pleine taille",
-  "⠿ L'ordre des types d'export se change en les glissant par leur poignée, à la place des flèches",
-  "— 5.9.0 —",
-  "🧩 Scène, nouvel onglet de la photo agrandie : chaque élément de la photo (ciel, mer, personne, arbre, chaise, tasse…) est colorié dans sa propre couleur",
-  "📋 La liste associe chaque couleur à son nom, et dit quelle place chaque élément prend dans l'image",
-  "👆 Survolez un nom : cet élément seul reste allumé dans la photo. Survolez la photo : le nom s'affiche sous la souris",
-  "🎨 Une couleur par objet (Personne 1, Personne 2…) ou une couleur par sorte (Personne × 12). Noms, contours et force des couleurs se règlent",
-  "💻 Tout se calcule sur votre PC, gratuitement, sans envoyer ni modifier vos photos. Le modèle d'IA (634 Mo) s'installe d'un clic, une seule fois",
-  "📄 Le rapport complet d'une photo contient aussi sa scène en couleurs"
+  "⠿ L'ordre des types d'export se change en les glissant par leur poignée, à la place des flèches"
  ],
- "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.9.3/PhotoTagger.zip",
- "sha256": "7efe7fc473ad5d81dcf74e1ae3fd7c72d1843af8991283c4267e5317fa73b731",
- "size": 274726413,
+ "zip_url": "https://github.com/racineal/PhotoTagger-telechargement/releases/download/v5.9.4/PhotoTagger.zip",
+ "sha256": "92f8f176f8fe60c2d67b702bac2aafa18f83041bbed710a7ae2ad31333dd5a90",
+ "size": 275595085,
  "stats_url": "https://script.google.com/macros/s/AKfycby1FlsKq-9C7pke6Lzaeodmkwb1C9xsl0dbew_yu4V2gN8h6eHkl8qDcDqOLs7fU6Y/exec",
  "models": [
   {
@@ -57,7 +57,7 @@
   }
  ],
  "fichiers": {
-  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.9.3.json.gz",
-  "sha256": "7108f9778005a58da47fcd98fa7c113e7c604695bed335fb18e6179d22afb800"
+  "url": "https://raw.githubusercontent.com/racineal/PhotoTagger-telechargement/main/fichiers-5.9.4.json.gz",
+  "sha256": "24f3dcf626040ea4e9f234958839ed47257228adc1d29db47d57e5f213517770"
  }
 }
